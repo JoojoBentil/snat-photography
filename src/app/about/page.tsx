@@ -50,16 +50,17 @@ export default function AboutPage() {
                   <div className="aspect-[4/5] relative">
                     <Image
                       src={founderPortrait}
-                      alt={`${SITE_CONFIG.founder}, Founder of SNAT Photography`}
+                      alt={`${SITE_CONFIG.founder}, Founder & Creative Director of ${SITE_CONFIG.brandName}`}
                       fill
+                      priority
                       sizes="(max-width: 1024px) 100vw, 40vw"
-                      className="object-cover"
+                      className="object-cover object-top"
                     />
                   </div>
                   <div className="p-5 bg-ivory border-t border-hairline">
                     <p className="font-serif text-2xl text-obsidian">{SITE_CONFIG.founder}</p>
                     <p className="text-xs uppercase tracking-[0.2em] text-bronze mt-1">
-                      Founder &amp; Lead Photographer
+                      Founder &amp; Creative Director · {SITE_CONFIG.brandName}
                     </p>
                   </div>
                 </div>

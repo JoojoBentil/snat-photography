@@ -279,10 +279,11 @@ export function getOfficialPackageImages(): Record<ServiceCategory, PackageSheet
 }
 
 /**
- * Checks if a dedicated founder portrait has been placed in public/images/portraits/.
+ * Checks if a dedicated founder portrait is available.
  */
 export function getFounderPortrait(): string | null {
   const candidates = [
+    "/images/logo/boss.jpeg",
     "/images/portraits/founder-shadrack.webp",
     "/images/portraits/founder-shadrack.jpg",
     "/images/portraits/founder-shadrack.png",
