@@ -1,0 +1,2223 @@
+{
+  "generatedAt": "2026-12-09T17:14:18.353Z",
+  "sourceRoot": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted",
+  "destRoot": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images",
+  "summary": {
+    "total": 221,
+    "new_unique": 18,
+    "exact_duplicate": 192,
+    "name_collision": 11
+  },
+  "files": [
+    {
+      "status": "exact_duplicate",
+      "note": "Hash ca871ad0de5bc9b1c279dd706311b9f0 already exists at: couple shoot/012fc36193825f69b455f693ed2721c9.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\012fc36193825f69b455f693ed2721c9.webp",
+      "relSourcePath": "couple shoot/012fc36193825f69b455f693ed2721c9.webp",
+      "relDestPath": "couple shoot/012fc36193825f69b455f693ed2721c9.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\012fc36193825f69b455f693ed2721c9.webp",
+      "md5": "ca871ad0de5bc9b1c279dd706311b9f0",
+      "sizeBytes": 54432
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 220361ac567b0e1dee04db1656f3d77e already exists at: couple shoot/324f7f75bc2516d6518d0c37ec40c170.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\324f7f75bc2516d6518d0c37ec40c170.webp",
+      "relSourcePath": "couple shoot/324f7f75bc2516d6518d0c37ec40c170.webp",
+      "relDestPath": "couple shoot/324f7f75bc2516d6518d0c37ec40c170.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\324f7f75bc2516d6518d0c37ec40c170.webp",
+      "md5": "220361ac567b0e1dee04db1656f3d77e",
+      "sizeBytes": 23802
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 3d7d462aa3b1b7ba45a35107a4b6285c already exists at: couple shoot/3b0a622fb64c8afaf43c06b199ff332f.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\3b0a622fb64c8afaf43c06b199ff332f.webp",
+      "relSourcePath": "couple shoot/3b0a622fb64c8afaf43c06b199ff332f.webp",
+      "relDestPath": "couple shoot/3b0a622fb64c8afaf43c06b199ff332f.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\3b0a622fb64c8afaf43c06b199ff332f.webp",
+      "md5": "3d7d462aa3b1b7ba45a35107a4b6285c",
+      "sizeBytes": 45180
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash b3a919f7a5fc941aee202cdd2d4852ba already exists at: couple shoot/3c1cc97974502f57dd902e5a1aedb128.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\3c1cc97974502f57dd902e5a1aedb128.webp",
+      "relSourcePath": "couple shoot/3c1cc97974502f57dd902e5a1aedb128.webp",
+      "relDestPath": "couple shoot/3c1cc97974502f57dd902e5a1aedb128.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\3c1cc97974502f57dd902e5a1aedb128.webp",
+      "md5": "b3a919f7a5fc941aee202cdd2d4852ba",
+      "sizeBytes": 56820
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 34b222d3aea39c0061314f6e32941887 already exists at: couple shoot/436e5d91a37387770c453f7a30a4bc64.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\436e5d91a37387770c453f7a30a4bc64.webp",
+      "relSourcePath": "couple shoot/436e5d91a37387770c453f7a30a4bc64.webp",
+      "relDestPath": "couple shoot/436e5d91a37387770c453f7a30a4bc64.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\436e5d91a37387770c453f7a30a4bc64.webp",
+      "md5": "34b222d3aea39c0061314f6e32941887",
+      "sizeBytes": 63130
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash cda30c523b7b93a46400301bcc5726cc already exists at: couple shoot/4fe0bd362a2071f0de1907ac2368920a.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\4fe0bd362a2071f0de1907ac2368920a.webp",
+      "relSourcePath": "couple shoot/4fe0bd362a2071f0de1907ac2368920a.webp",
+      "relDestPath": "couple shoot/4fe0bd362a2071f0de1907ac2368920a.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\4fe0bd362a2071f0de1907ac2368920a.webp",
+      "md5": "cda30c523b7b93a46400301bcc5726cc",
+      "sizeBytes": 46422
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 546a016e2d2f9384563aeff336fc6435 already exists at: couple shoot/5a310652918616f2acd4d9d1cf5d0bdd.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\5a310652918616f2acd4d9d1cf5d0bdd.webp",
+      "relSourcePath": "couple shoot/5a310652918616f2acd4d9d1cf5d0bdd.webp",
+      "relDestPath": "couple shoot/5a310652918616f2acd4d9d1cf5d0bdd.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\5a310652918616f2acd4d9d1cf5d0bdd.webp",
+      "md5": "546a016e2d2f9384563aeff336fc6435",
+      "sizeBytes": 56862
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash b75c73977000777ca73bacaf3ff88567 already exists at: couple shoot/5cabe1780c547622136a4a879819a450.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\5cabe1780c547622136a4a879819a450.webp",
+      "relSourcePath": "couple shoot/5cabe1780c547622136a4a879819a450.webp",
+      "relDestPath": "couple shoot/5cabe1780c547622136a4a879819a450.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\5cabe1780c547622136a4a879819a450.webp",
+      "md5": "b75c73977000777ca73bacaf3ff88567",
+      "sizeBytes": 72016
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 7b5fb79c21c61db5a1e94486b9f2a68c already exists at: couple shoot/82919791a2c190a789967e41103ad343.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\82919791a2c190a789967e41103ad343.webp",
+      "relSourcePath": "couple shoot/82919791a2c190a789967e41103ad343.webp",
+      "relDestPath": "couple shoot/82919791a2c190a789967e41103ad343.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\82919791a2c190a789967e41103ad343.webp",
+      "md5": "7b5fb79c21c61db5a1e94486b9f2a68c",
+      "sizeBytes": 46396
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash a91b8cfd1039ffbeefac42967e3c2c57 already exists at: couple shoot/86e00f856f938c2b268d0b1d83ab7bfd.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\86e00f856f938c2b268d0b1d83ab7bfd.webp",
+      "relSourcePath": "couple shoot/86e00f856f938c2b268d0b1d83ab7bfd.webp",
+      "relDestPath": "couple shoot/86e00f856f938c2b268d0b1d83ab7bfd.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\86e00f856f938c2b268d0b1d83ab7bfd.webp",
+      "md5": "a91b8cfd1039ffbeefac42967e3c2c57",
+      "sizeBytes": 39048
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash dcf4c9ea525de140eb7569feb88734fc already exists at: couple shoot/89b158cbc4d924793f6b6227a07be652.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\89b158cbc4d924793f6b6227a07be652.webp",
+      "relSourcePath": "couple shoot/89b158cbc4d924793f6b6227a07be652.webp",
+      "relDestPath": "couple shoot/89b158cbc4d924793f6b6227a07be652.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\89b158cbc4d924793f6b6227a07be652.webp",
+      "md5": "dcf4c9ea525de140eb7569feb88734fc",
+      "sizeBytes": 70308
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 608bc67242b2f2e179f81638a393339c already exists at: couple shoot/8c141401b3616c15bb4361f76710aaca.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\8c141401b3616c15bb4361f76710aaca.webp",
+      "relSourcePath": "couple shoot/8c141401b3616c15bb4361f76710aaca.webp",
+      "relDestPath": "couple shoot/8c141401b3616c15bb4361f76710aaca.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\8c141401b3616c15bb4361f76710aaca.webp",
+      "md5": "608bc67242b2f2e179f81638a393339c",
+      "sizeBytes": 31590
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 5c4276c42d903d3638f0b66aaf139260 already exists at: couple shoot/91c5bc02b8817120b71f0548607d5f84.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\91c5bc02b8817120b71f0548607d5f84.webp",
+      "relSourcePath": "couple shoot/91c5bc02b8817120b71f0548607d5f84.webp",
+      "relDestPath": "couple shoot/91c5bc02b8817120b71f0548607d5f84.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\91c5bc02b8817120b71f0548607d5f84.webp",
+      "md5": "5c4276c42d903d3638f0b66aaf139260",
+      "sizeBytes": 57658
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 8ad19be0b496bf657c8a0340068663d3 already exists at: couple shoot/9701932ce5ec19a79a8555a6c9751b57.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\9701932ce5ec19a79a8555a6c9751b57.webp",
+      "relSourcePath": "couple shoot/9701932ce5ec19a79a8555a6c9751b57.webp",
+      "relDestPath": "couple shoot/9701932ce5ec19a79a8555a6c9751b57.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\9701932ce5ec19a79a8555a6c9751b57.webp",
+      "md5": "8ad19be0b496bf657c8a0340068663d3",
+      "sizeBytes": 34234
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash a63788f63a43412b1214398d52582949 already exists at: couple shoot/97fc12f7e096e2e514d48e3a4a6921df.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\97fc12f7e096e2e514d48e3a4a6921df.webp",
+      "relSourcePath": "couple shoot/97fc12f7e096e2e514d48e3a4a6921df.webp",
+      "relDestPath": "couple shoot/97fc12f7e096e2e514d48e3a4a6921df.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\97fc12f7e096e2e514d48e3a4a6921df.webp",
+      "md5": "a63788f63a43412b1214398d52582949",
+      "sizeBytes": 53820
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 5896d282ddb29ac5ee9c35e0b54344a0 already exists at: couple shoot/9b94086930d47b980747cd60f8cbb35b.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\9b94086930d47b980747cd60f8cbb35b.webp",
+      "relSourcePath": "couple shoot/9b94086930d47b980747cd60f8cbb35b.webp",
+      "relDestPath": "couple shoot/9b94086930d47b980747cd60f8cbb35b.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\9b94086930d47b980747cd60f8cbb35b.webp",
+      "md5": "5896d282ddb29ac5ee9c35e0b54344a0",
+      "sizeBytes": 31988
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 2749d7f62c4b5bbb2fece69df158e393 already exists at: couple shoot/a1a1ef78c71b62ed67fc80ea3f3e4c2e.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\a1a1ef78c71b62ed67fc80ea3f3e4c2e.webp",
+      "relSourcePath": "couple shoot/a1a1ef78c71b62ed67fc80ea3f3e4c2e.webp",
+      "relDestPath": "couple shoot/a1a1ef78c71b62ed67fc80ea3f3e4c2e.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\a1a1ef78c71b62ed67fc80ea3f3e4c2e.webp",
+      "md5": "2749d7f62c4b5bbb2fece69df158e393",
+      "sizeBytes": 47304
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash bc16510b1eed9943a019f9b20385b88a already exists at: couple shoot/a30a36598116836ee742f1b01858fc71.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\a30a36598116836ee742f1b01858fc71.webp",
+      "relSourcePath": "couple shoot/a30a36598116836ee742f1b01858fc71.webp",
+      "relDestPath": "couple shoot/a30a36598116836ee742f1b01858fc71.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\a30a36598116836ee742f1b01858fc71.webp",
+      "md5": "bc16510b1eed9943a019f9b20385b88a",
+      "sizeBytes": 71660
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 05cdc1592e5d7df84dd02dadb6a49f85 already exists at: couple shoot/a628a25d121d1c9eca3f987997bc59ab.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\a628a25d121d1c9eca3f987997bc59ab.webp",
+      "relSourcePath": "couple shoot/a628a25d121d1c9eca3f987997bc59ab.webp",
+      "relDestPath": "couple shoot/a628a25d121d1c9eca3f987997bc59ab.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\a628a25d121d1c9eca3f987997bc59ab.webp",
+      "md5": "05cdc1592e5d7df84dd02dadb6a49f85",
+      "sizeBytes": 22668
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 1f5367b672b91eceeef4ca04f57fe170 already exists at: couple shoot/b13180a936dc9b4556e50aa6c6e8273c.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\b13180a936dc9b4556e50aa6c6e8273c.webp",
+      "relSourcePath": "couple shoot/b13180a936dc9b4556e50aa6c6e8273c.webp",
+      "relDestPath": "couple shoot/b13180a936dc9b4556e50aa6c6e8273c.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\b13180a936dc9b4556e50aa6c6e8273c.webp",
+      "md5": "1f5367b672b91eceeef4ca04f57fe170",
+      "sizeBytes": 56362
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 0133be9f9bf946cfaefd4a418ba2423f already exists at: couple shoot/b690f653fdce0477916c43078a6653b7.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\b690f653fdce0477916c43078a6653b7.webp",
+      "relSourcePath": "couple shoot/b690f653fdce0477916c43078a6653b7.webp",
+      "relDestPath": "couple shoot/b690f653fdce0477916c43078a6653b7.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\b690f653fdce0477916c43078a6653b7.webp",
+      "md5": "0133be9f9bf946cfaefd4a418ba2423f",
+      "sizeBytes": 93972
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 9893834fdec21f62711aeb926c7d8424 already exists at: couple shoot/bbea0a1721299850852d364a4e5249ad.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\bbea0a1721299850852d364a4e5249ad.webp",
+      "relSourcePath": "couple shoot/bbea0a1721299850852d364a4e5249ad.webp",
+      "relDestPath": "couple shoot/bbea0a1721299850852d364a4e5249ad.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\bbea0a1721299850852d364a4e5249ad.webp",
+      "md5": "9893834fdec21f62711aeb926c7d8424",
+      "sizeBytes": 60874
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash ff71f0da72056cfdcdfa66d7126ad61d already exists at: couple shoot/cae257a161e0fb0013dc7aefca12cdff.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\cae257a161e0fb0013dc7aefca12cdff.webp",
+      "relSourcePath": "couple shoot/cae257a161e0fb0013dc7aefca12cdff.webp",
+      "relDestPath": "couple shoot/cae257a161e0fb0013dc7aefca12cdff.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\cae257a161e0fb0013dc7aefca12cdff.webp",
+      "md5": "ff71f0da72056cfdcdfa66d7126ad61d",
+      "sizeBytes": 91904
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 8dedafd142f5ab6de91d2c682874282a already exists at: couple shoot/d0afb3e25ee3cda7b8e9111df93c46d9.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\d0afb3e25ee3cda7b8e9111df93c46d9.webp",
+      "relSourcePath": "couple shoot/d0afb3e25ee3cda7b8e9111df93c46d9.webp",
+      "relDestPath": "couple shoot/d0afb3e25ee3cda7b8e9111df93c46d9.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\d0afb3e25ee3cda7b8e9111df93c46d9.webp",
+      "md5": "8dedafd142f5ab6de91d2c682874282a",
+      "sizeBytes": 57918
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 61ced12426eb378a09c225871bcf2d9e already exists at: couple shoot/d14ddb90529a53298eb2ad6abf5b0b23.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\d14ddb90529a53298eb2ad6abf5b0b23.webp",
+      "relSourcePath": "couple shoot/d14ddb90529a53298eb2ad6abf5b0b23.webp",
+      "relDestPath": "couple shoot/d14ddb90529a53298eb2ad6abf5b0b23.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\d14ddb90529a53298eb2ad6abf5b0b23.webp",
+      "md5": "61ced12426eb378a09c225871bcf2d9e",
+      "sizeBytes": 29636
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 3aff39b2295812b6ee1554da65f31d3d already exists at: couple shoot/d18115382a38a22a9dcea95a5c6ae50b.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\d18115382a38a22a9dcea95a5c6ae50b.webp",
+      "relSourcePath": "couple shoot/d18115382a38a22a9dcea95a5c6ae50b.webp",
+      "relDestPath": "couple shoot/d18115382a38a22a9dcea95a5c6ae50b.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\d18115382a38a22a9dcea95a5c6ae50b.webp",
+      "md5": "3aff39b2295812b6ee1554da65f31d3d",
+      "sizeBytes": 48072
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 85f2663601729ca74298e00926a34273 already exists at: couple shoot/de7eaf1202be921924c20c3e2aca6489.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\de7eaf1202be921924c20c3e2aca6489.webp",
+      "relSourcePath": "couple shoot/de7eaf1202be921924c20c3e2aca6489.webp",
+      "relDestPath": "couple shoot/de7eaf1202be921924c20c3e2aca6489.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\de7eaf1202be921924c20c3e2aca6489.webp",
+      "md5": "85f2663601729ca74298e00926a34273",
+      "sizeBytes": 47840
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 420b81f02f873d7685a6c151afda1484 already exists at: couple shoot/e1a390cdcf0473a7abe85de4850e78fc.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\e1a390cdcf0473a7abe85de4850e78fc.webp",
+      "relSourcePath": "couple shoot/e1a390cdcf0473a7abe85de4850e78fc.webp",
+      "relDestPath": "couple shoot/e1a390cdcf0473a7abe85de4850e78fc.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\e1a390cdcf0473a7abe85de4850e78fc.webp",
+      "md5": "420b81f02f873d7685a6c151afda1484",
+      "sizeBytes": 49302
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash adca227b75c565e545be9d2827519a04 already exists at: couple shoot/f8080e750fd7284e622f8a097a1264b1.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\f8080e750fd7284e622f8a097a1264b1.webp",
+      "relSourcePath": "couple shoot/f8080e750fd7284e622f8a097a1264b1.webp",
+      "relDestPath": "couple shoot/f8080e750fd7284e622f8a097a1264b1.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\f8080e750fd7284e622f8a097a1264b1.webp",
+      "md5": "adca227b75c565e545be9d2827519a04",
+      "sizeBytes": 58574
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash b985ec895e8dbe5208a55cd5ccb391f4 already exists at: couple shoot/fa0ff224ffc5d2d6de8b166793238ab4.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\fa0ff224ffc5d2d6de8b166793238ab4.webp",
+      "relSourcePath": "couple shoot/fa0ff224ffc5d2d6de8b166793238ab4.webp",
+      "relDestPath": "couple shoot/fa0ff224ffc5d2d6de8b166793238ab4.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\fa0ff224ffc5d2d6de8b166793238ab4.webp",
+      "md5": "b985ec895e8dbe5208a55cd5ccb391f4",
+      "sizeBytes": 36338
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 31d840570035959e208f15753ef13ded already exists at: couple shoot/ffb59aff5fb47bf71c0ac7fc18aab3db.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\ffb59aff5fb47bf71c0ac7fc18aab3db.webp",
+      "relSourcePath": "couple shoot/ffb59aff5fb47bf71c0ac7fc18aab3db.webp",
+      "relDestPath": "couple shoot/ffb59aff5fb47bf71c0ac7fc18aab3db.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\ffb59aff5fb47bf71c0ac7fc18aab3db.webp",
+      "md5": "31d840570035959e208f15753ef13ded",
+      "sizeBytes": 56380
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 8aa41b76d4bf776819c5bfacea54d7db already exists at: couple shoot/IMG_4091.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\IMG_4091.webp",
+      "relSourcePath": "couple shoot/IMG_4091.webp",
+      "relDestPath": "couple shoot/IMG_4091.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\IMG_4091.webp",
+      "md5": "8aa41b76d4bf776819c5bfacea54d7db",
+      "sizeBytes": 219842
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash b9297976671893118d443821a5ae2995 already exists at: couple shoot/IMG_4092 .webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\IMG_4092 .webp",
+      "relSourcePath": "couple shoot/IMG_4092 .webp",
+      "relDestPath": "couple shoot/IMG_4092 .webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\IMG_4092 .webp",
+      "md5": "b9297976671893118d443821a5ae2995",
+      "sizeBytes": 244900
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 9e7e59e03bcee636603aac83b75aa480 already exists at: couple shoot/IMG_4093 .webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\IMG_4093 .webp",
+      "relSourcePath": "couple shoot/IMG_4093 .webp",
+      "relDestPath": "couple shoot/IMG_4093 .webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\IMG_4093 .webp",
+      "md5": "9e7e59e03bcee636603aac83b75aa480",
+      "sizeBytes": 238126
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 91f5f26e93b796ce32b6596007c6bdbf already exists at: couple shoot/IMG_4094 .webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\IMG_4094 .webp",
+      "relSourcePath": "couple shoot/IMG_4094 .webp",
+      "relDestPath": "couple shoot/IMG_4094 .webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\IMG_4094 .webp",
+      "md5": "91f5f26e93b796ce32b6596007c6bdbf",
+      "sizeBytes": 184290
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash eb79b9773099c0f31db0e7455e27f53a already exists at: couple shoot/IMG_9530-1.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\IMG_9530-1.webp",
+      "relSourcePath": "couple shoot/IMG_9530-1.webp",
+      "relDestPath": "couple shoot/IMG_9530-1.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\IMG_9530-1.webp",
+      "md5": "eb79b9773099c0f31db0e7455e27f53a",
+      "sizeBytes": 858104
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 662bdf096c408bc014211f518d0e8c55 already exists at: couple shoot/IMG_9532-1.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\IMG_9532-1.webp",
+      "relSourcePath": "couple shoot/IMG_9532-1.webp",
+      "relDestPath": "couple shoot/IMG_9532-1.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\IMG_9532-1.webp",
+      "md5": "662bdf096c408bc014211f518d0e8c55",
+      "sizeBytes": 899342
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 3e70f7e4d538459a2eccb9e484bc635c already exists at: couple shoot/IMG_9541-1.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\IMG_9541-1.webp",
+      "relSourcePath": "couple shoot/IMG_9541-1.webp",
+      "relDestPath": "couple shoot/IMG_9541-1.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\IMG_9541-1.webp",
+      "md5": "3e70f7e4d538459a2eccb9e484bc635c",
+      "sizeBytes": 885044
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash a4871995349b7522d011aa67fe5d536e already exists at: couple shoot/IMG_9542-1.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\IMG_9542-1.webp",
+      "relSourcePath": "couple shoot/IMG_9542-1.webp",
+      "relDestPath": "couple shoot/IMG_9542-1.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\IMG_9542-1.webp",
+      "md5": "a4871995349b7522d011aa67fe5d536e",
+      "sizeBytes": 906198
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 6a32fbde35ad6fec4e4ceb1dc83a0ac1 already exists at: couple shoot/IMG_9543-1.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\IMG_9543-1.webp",
+      "relSourcePath": "couple shoot/IMG_9543-1.webp",
+      "relDestPath": "couple shoot/IMG_9543-1.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\IMG_9543-1.webp",
+      "md5": "6a32fbde35ad6fec4e4ceb1dc83a0ac1",
+      "sizeBytes": 630090
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash eac8475166de951fc47f67d53ed4f280 already exists at: couple shoot/IMG_9546-1.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\IMG_9546-1.webp",
+      "relSourcePath": "couple shoot/IMG_9546-1.webp",
+      "relDestPath": "couple shoot/IMG_9546-1.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\IMG_9546-1.webp",
+      "md5": "eac8475166de951fc47f67d53ed4f280",
+      "sizeBytes": 442762
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 98a36c8a024a1c3125a909f3fbe34355 already exists at: couple shoot/IMG_9548-1.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\IMG_9548-1.webp",
+      "relSourcePath": "couple shoot/IMG_9548-1.webp",
+      "relDestPath": "couple shoot/IMG_9548-1.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\IMG_9548-1.webp",
+      "md5": "98a36c8a024a1c3125a909f3fbe34355",
+      "sizeBytes": 495458
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash fd0c75c325ef9ebe8ada24e7dab07dae already exists at: couple shoot/IMG_9551.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\IMG_9551.webp",
+      "relSourcePath": "couple shoot/IMG_9551.webp",
+      "relDestPath": "couple shoot/IMG_9551.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\IMG_9551.webp",
+      "md5": "fd0c75c325ef9ebe8ada24e7dab07dae",
+      "sizeBytes": 423072
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 88835ae7d94a4a7913b83b4fa81885b5 already exists at: couple shoot/IMG_9552-3.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\couple shoot\\IMG_9552-3.webp",
+      "relSourcePath": "couple shoot/IMG_9552-3.webp",
+      "relDestPath": "couple shoot/IMG_9552-3.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\couple shoot\\IMG_9552-3.webp",
+      "md5": "88835ae7d94a4a7913b83b4fa81885b5",
+      "sizeBytes": 608178
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 06e2e848e60a8d839d2a69a913b0fc28 already exists at: Family/038e650326d73d7d06226cbd9405a185.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\Family\\038e650326d73d7d06226cbd9405a185.webp",
+      "relSourcePath": "Family/038e650326d73d7d06226cbd9405a185.webp",
+      "relDestPath": "Family/038e650326d73d7d06226cbd9405a185.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\Family\\038e650326d73d7d06226cbd9405a185.webp",
+      "md5": "06e2e848e60a8d839d2a69a913b0fc28",
+      "sizeBytes": 31498
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 79f047f7425d5786bd57110186cc0540 already exists at: Family/08709fe38498765a9c27085f211e5d1e.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\Family\\08709fe38498765a9c27085f211e5d1e.webp",
+      "relSourcePath": "Family/08709fe38498765a9c27085f211e5d1e.webp",
+      "relDestPath": "Family/08709fe38498765a9c27085f211e5d1e.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\Family\\08709fe38498765a9c27085f211e5d1e.webp",
+      "md5": "79f047f7425d5786bd57110186cc0540",
+      "sizeBytes": 24552
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 9679f0f2414dfe49eea8527b8e0918cc already exists at: Family/0e383830beb863c4f7d3f5032be6987e.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\Family\\0e383830beb863c4f7d3f5032be6987e.webp",
+      "relSourcePath": "Family/0e383830beb863c4f7d3f5032be6987e.webp",
+      "relDestPath": "Family/0e383830beb863c4f7d3f5032be6987e.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\Family\\0e383830beb863c4f7d3f5032be6987e.webp",
+      "md5": "9679f0f2414dfe49eea8527b8e0918cc",
+      "sizeBytes": 31172
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 462b3943db34a73774a57d4e299205d7 already exists at: Family/1b8165f71f70d6bb46d97df9a0cfb017.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\Family\\1b8165f71f70d6bb46d97df9a0cfb017.webp",
+      "relSourcePath": "Family/1b8165f71f70d6bb46d97df9a0cfb017.webp",
+      "relDestPath": "Family/1b8165f71f70d6bb46d97df9a0cfb017.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\Family\\1b8165f71f70d6bb46d97df9a0cfb017.webp",
+      "md5": "462b3943db34a73774a57d4e299205d7",
+      "sizeBytes": 31998
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash d55dc5a858859506c503c210be37ae01 already exists at: Family/2f45956a85c5cb56cfee3e8dcd8a6a47.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\Family\\2f45956a85c5cb56cfee3e8dcd8a6a47.webp",
+      "relSourcePath": "Family/2f45956a85c5cb56cfee3e8dcd8a6a47.webp",
+      "relDestPath": "Family/2f45956a85c5cb56cfee3e8dcd8a6a47.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\Family\\2f45956a85c5cb56cfee3e8dcd8a6a47.webp",
+      "md5": "d55dc5a858859506c503c210be37ae01",
+      "sizeBytes": 37388
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash e58fb6a92d6088025b6f2fbc6e67e94b already exists at: Family/33d9c35d8da7bddc8e24824a508c39c3.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\Family\\33d9c35d8da7bddc8e24824a508c39c3.webp",
+      "relSourcePath": "Family/33d9c35d8da7bddc8e24824a508c39c3.webp",
+      "relDestPath": "Family/33d9c35d8da7bddc8e24824a508c39c3.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\Family\\33d9c35d8da7bddc8e24824a508c39c3.webp",
+      "md5": "e58fb6a92d6088025b6f2fbc6e67e94b",
+      "sizeBytes": 41542
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash e6ecc3053d8db20054daf8826880f269 already exists at: Family/3584240e145551fa909cadf5d1577703.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\Family\\3584240e145551fa909cadf5d1577703.webp",
+      "relSourcePath": "Family/3584240e145551fa909cadf5d1577703.webp",
+      "relDestPath": "Family/3584240e145551fa909cadf5d1577703.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\Family\\3584240e145551fa909cadf5d1577703.webp",
+      "md5": "e6ecc3053d8db20054daf8826880f269",
+      "sizeBytes": 116542
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 0cad42b7b041b6beece84371bb5c9ccd already exists at: Family/3cc5026758416a1db2550a49b8165098.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\Family\\3cc5026758416a1db2550a49b8165098.webp",
+      "relSourcePath": "Family/3cc5026758416a1db2550a49b8165098.webp",
+      "relDestPath": "Family/3cc5026758416a1db2550a49b8165098.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\Family\\3cc5026758416a1db2550a49b8165098.webp",
+      "md5": "0cad42b7b041b6beece84371bb5c9ccd",
+      "sizeBytes": 32236
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash e29c1d534c97e5be612bad08012a08d3 already exists at: Family/408c9669083855fa0a81eb0c091ebe5e.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\Family\\408c9669083855fa0a81eb0c091ebe5e.webp",
+      "relSourcePath": "Family/408c9669083855fa0a81eb0c091ebe5e.webp",
+      "relDestPath": "Family/408c9669083855fa0a81eb0c091ebe5e.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\Family\\408c9669083855fa0a81eb0c091ebe5e.webp",
+      "md5": "e29c1d534c97e5be612bad08012a08d3",
+      "sizeBytes": 31296
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 227b3e38c751d94a69c9fc5ebca44192 already exists at: Family/40c163b59c11476a776483e82b98a53b.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\Family\\40c163b59c11476a776483e82b98a53b.webp",
+      "relSourcePath": "Family/40c163b59c11476a776483e82b98a53b.webp",
+      "relDestPath": "Family/40c163b59c11476a776483e82b98a53b.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\Family\\40c163b59c11476a776483e82b98a53b.webp",
+      "md5": "227b3e38c751d94a69c9fc5ebca44192",
+      "sizeBytes": 86924
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash cbb0ef90fdae379d9650586e535819fe already exists at: Family/41610f4d9a3ed862600d25363f62a8e7.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\Family\\41610f4d9a3ed862600d25363f62a8e7.webp",
+      "relSourcePath": "Family/41610f4d9a3ed862600d25363f62a8e7.webp",
+      "relDestPath": "Family/41610f4d9a3ed862600d25363f62a8e7.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\Family\\41610f4d9a3ed862600d25363f62a8e7.webp",
+      "md5": "cbb0ef90fdae379d9650586e535819fe",
+      "sizeBytes": 54782
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 098bf696b0e69de0d2854c12f171ac7b already exists at: Family/4563d29f0c3409ab969213277912d566.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\Family\\4563d29f0c3409ab969213277912d566.webp",
+      "relSourcePath": "Family/4563d29f0c3409ab969213277912d566.webp",
+      "relDestPath": "Family/4563d29f0c3409ab969213277912d566.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\Family\\4563d29f0c3409ab969213277912d566.webp",
+      "md5": "098bf696b0e69de0d2854c12f171ac7b",
+      "sizeBytes": 46412
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 2365a03787faa0c163268f10f743b942 already exists at: Family/4f5895348eede660030f3215d9473493.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\Family\\4f5895348eede660030f3215d9473493.webp",
+      "relSourcePath": "Family/4f5895348eede660030f3215d9473493.webp",
+      "relDestPath": "Family/4f5895348eede660030f3215d9473493.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\Family\\4f5895348eede660030f3215d9473493.webp",
+      "md5": "2365a03787faa0c163268f10f743b942",
+      "sizeBytes": 65572
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 9b1bd6ca931173bb2f2f4439fea6a600 already exists at: Family/5d8310db992a6ac86093e18f4f83a2bf.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\Family\\5d8310db992a6ac86093e18f4f83a2bf.webp",
+      "relSourcePath": "Family/5d8310db992a6ac86093e18f4f83a2bf.webp",
+      "relDestPath": "Family/5d8310db992a6ac86093e18f4f83a2bf.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\Family\\5d8310db992a6ac86093e18f4f83a2bf.webp",
+      "md5": "9b1bd6ca931173bb2f2f4439fea6a600",
+      "sizeBytes": 30014
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 01563b64b9f0ec3f83b988b14fb1c0a6 already exists at: Family/6717aa26fed485ac2f03a7de809100be.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\Family\\6717aa26fed485ac2f03a7de809100be.webp",
+      "relSourcePath": "Family/6717aa26fed485ac2f03a7de809100be.webp",
+      "relDestPath": "Family/6717aa26fed485ac2f03a7de809100be.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\Family\\6717aa26fed485ac2f03a7de809100be.webp",
+      "md5": "01563b64b9f0ec3f83b988b14fb1c0a6",
+      "sizeBytes": 38718
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 5749bd271ac9075a2ecb17e5af7af390 already exists at: Family/6e49774469f1819cb519d65f904dfc5e.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\Family\\6e49774469f1819cb519d65f904dfc5e.webp",
+      "relSourcePath": "Family/6e49774469f1819cb519d65f904dfc5e.webp",
+      "relDestPath": "Family/6e49774469f1819cb519d65f904dfc5e.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\Family\\6e49774469f1819cb519d65f904dfc5e.webp",
+      "md5": "5749bd271ac9075a2ecb17e5af7af390",
+      "sizeBytes": 55302
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 0d777cd2e3576f07f6e871ba0bac22a6 already exists at: Family/7975d46a2d66c9df66a2b19b02001853.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\Family\\7975d46a2d66c9df66a2b19b02001853.webp",
+      "relSourcePath": "Family/7975d46a2d66c9df66a2b19b02001853.webp",
+      "relDestPath": "Family/7975d46a2d66c9df66a2b19b02001853.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\Family\\7975d46a2d66c9df66a2b19b02001853.webp",
+      "md5": "0d777cd2e3576f07f6e871ba0bac22a6",
+      "sizeBytes": 16738
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 308696febaf522382df04eb2e32f400a already exists at: Family/7e7c042c1d9000faf9c6a33179f8a89b.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\Family\\7e7c042c1d9000faf9c6a33179f8a89b.webp",
+      "relSourcePath": "Family/7e7c042c1d9000faf9c6a33179f8a89b.webp",
+      "relDestPath": "Family/7e7c042c1d9000faf9c6a33179f8a89b.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\Family\\7e7c042c1d9000faf9c6a33179f8a89b.webp",
+      "md5": "308696febaf522382df04eb2e32f400a",
+      "sizeBytes": 40970
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 65d869b7d31ec851e3f31ddec4931c7e already exists at: Family/94bfa45d4ef8ad38278925d915916d65.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\Family\\94bfa45d4ef8ad38278925d915916d65.webp",
+      "relSourcePath": "Family/94bfa45d4ef8ad38278925d915916d65.webp",
+      "relDestPath": "Family/94bfa45d4ef8ad38278925d915916d65.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\Family\\94bfa45d4ef8ad38278925d915916d65.webp",
+      "md5": "65d869b7d31ec851e3f31ddec4931c7e",
+      "sizeBytes": 66038
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash e2799ea9e6aa3d951d11f8a99b58a18a already exists at: Family/9b09124e57c8234327c658f7981200fb.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\Family\\9b09124e57c8234327c658f7981200fb.webp",
+      "relSourcePath": "Family/9b09124e57c8234327c658f7981200fb.webp",
+      "relDestPath": "Family/9b09124e57c8234327c658f7981200fb.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\Family\\9b09124e57c8234327c658f7981200fb.webp",
+      "md5": "e2799ea9e6aa3d951d11f8a99b58a18a",
+      "sizeBytes": 96506
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash f9849b7ab91b709f553f74203aef1816 already exists at: Family/9d155802048435ea1bd5298de4325d1f.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\Family\\9d155802048435ea1bd5298de4325d1f.webp",
+      "relSourcePath": "Family/9d155802048435ea1bd5298de4325d1f.webp",
+      "relDestPath": "Family/9d155802048435ea1bd5298de4325d1f.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\Family\\9d155802048435ea1bd5298de4325d1f.webp",
+      "md5": "f9849b7ab91b709f553f74203aef1816",
+      "sizeBytes": 31774
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash eed5da78338a34bb30b9ba830552204d already exists at: Family/a1b599d2f9dbb12316d02db680e3ce8d.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\Family\\a1b599d2f9dbb12316d02db680e3ce8d.webp",
+      "relSourcePath": "Family/a1b599d2f9dbb12316d02db680e3ce8d.webp",
+      "relDestPath": "Family/a1b599d2f9dbb12316d02db680e3ce8d.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\Family\\a1b599d2f9dbb12316d02db680e3ce8d.webp",
+      "md5": "eed5da78338a34bb30b9ba830552204d",
+      "sizeBytes": 49552
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 5164c15c0df81bb47b94e42321ac0903 already exists at: Family/a234a5fee871a23914deb40aa2d3ab9d.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\Family\\a234a5fee871a23914deb40aa2d3ab9d.webp",
+      "relSourcePath": "Family/a234a5fee871a23914deb40aa2d3ab9d.webp",
+      "relDestPath": "Family/a234a5fee871a23914deb40aa2d3ab9d.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\Family\\a234a5fee871a23914deb40aa2d3ab9d.webp",
+      "md5": "5164c15c0df81bb47b94e42321ac0903",
+      "sizeBytes": 29620
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash c6fab42ee94a360b74caddd7c20402a1 already exists at: Family/a4413570c248908693895b70764da5f1.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\Family\\a4413570c248908693895b70764da5f1.webp",
+      "relSourcePath": "Family/a4413570c248908693895b70764da5f1.webp",
+      "relDestPath": "Family/a4413570c248908693895b70764da5f1.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\Family\\a4413570c248908693895b70764da5f1.webp",
+      "md5": "c6fab42ee94a360b74caddd7c20402a1",
+      "sizeBytes": 56610
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash a2e59cfb3ab83dba4a9cff2ad710f479 already exists at: Family/bb46ccb475ec2f2ee513923a9b6ef017.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\Family\\bb46ccb475ec2f2ee513923a9b6ef017.webp",
+      "relSourcePath": "Family/bb46ccb475ec2f2ee513923a9b6ef017.webp",
+      "relDestPath": "Family/bb46ccb475ec2f2ee513923a9b6ef017.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\Family\\bb46ccb475ec2f2ee513923a9b6ef017.webp",
+      "md5": "a2e59cfb3ab83dba4a9cff2ad710f479",
+      "sizeBytes": 27886
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 5dac4bddacd4e8f96e08a50048b9bb95 already exists at: Family/bcd8d7baccba2a7400cd28cb63787530.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\Family\\bcd8d7baccba2a7400cd28cb63787530.webp",
+      "relSourcePath": "Family/bcd8d7baccba2a7400cd28cb63787530.webp",
+      "relDestPath": "Family/bcd8d7baccba2a7400cd28cb63787530.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\Family\\bcd8d7baccba2a7400cd28cb63787530.webp",
+      "md5": "5dac4bddacd4e8f96e08a50048b9bb95",
+      "sizeBytes": 69826
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 4f1cd8a731c1ca01d797d6cb4ae70ab6 already exists at: Family/c08c4f56c6505384462b88f6e8e1940f.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\Family\\c08c4f56c6505384462b88f6e8e1940f.webp",
+      "relSourcePath": "Family/c08c4f56c6505384462b88f6e8e1940f.webp",
+      "relDestPath": "Family/c08c4f56c6505384462b88f6e8e1940f.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\Family\\c08c4f56c6505384462b88f6e8e1940f.webp",
+      "md5": "4f1cd8a731c1ca01d797d6cb4ae70ab6",
+      "sizeBytes": 19888
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 5277e5ea1814dcfce0766452f2bb5d58 already exists at: Family/cd07d19a6d61a53932e77e9345b670da.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\Family\\cd07d19a6d61a53932e77e9345b670da.webp",
+      "relSourcePath": "Family/cd07d19a6d61a53932e77e9345b670da.webp",
+      "relDestPath": "Family/cd07d19a6d61a53932e77e9345b670da.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\Family\\cd07d19a6d61a53932e77e9345b670da.webp",
+      "md5": "5277e5ea1814dcfce0766452f2bb5d58",
+      "sizeBytes": 31638
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash cf207c8c36e7a7e57868a7c8ab5de43f already exists at: Family/d4ba06647b72a4983be112409973c6af.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\Family\\d4ba06647b72a4983be112409973c6af.webp",
+      "relSourcePath": "Family/d4ba06647b72a4983be112409973c6af.webp",
+      "relDestPath": "Family/d4ba06647b72a4983be112409973c6af.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\Family\\d4ba06647b72a4983be112409973c6af.webp",
+      "md5": "cf207c8c36e7a7e57868a7c8ab5de43f",
+      "sizeBytes": 24216
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 6acdfc73ff0b1bda83e17aff0605bff0 already exists at: Family/d8854f13d6765e920b2d2225c2f225f9.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\Family\\d8854f13d6765e920b2d2225c2f225f9.webp",
+      "relSourcePath": "Family/d8854f13d6765e920b2d2225c2f225f9.webp",
+      "relDestPath": "Family/d8854f13d6765e920b2d2225c2f225f9.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\Family\\d8854f13d6765e920b2d2225c2f225f9.webp",
+      "md5": "6acdfc73ff0b1bda83e17aff0605bff0",
+      "sizeBytes": 29090
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash cd13ebdd8c923c95b2c47e1b209af992 already exists at: Family/d983e39db05ea03b7a7840cb21a1b276.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\Family\\d983e39db05ea03b7a7840cb21a1b276.webp",
+      "relSourcePath": "Family/d983e39db05ea03b7a7840cb21a1b276.webp",
+      "relDestPath": "Family/d983e39db05ea03b7a7840cb21a1b276.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\Family\\d983e39db05ea03b7a7840cb21a1b276.webp",
+      "md5": "cd13ebdd8c923c95b2c47e1b209af992",
+      "sizeBytes": 18724
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash d46e29f1c98637f949caf1a3803d5d6d already exists at: Family/debbdde47d5d42a2b072a1f8a1bc88ea.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\Family\\debbdde47d5d42a2b072a1f8a1bc88ea.webp",
+      "relSourcePath": "Family/debbdde47d5d42a2b072a1f8a1bc88ea.webp",
+      "relDestPath": "Family/debbdde47d5d42a2b072a1f8a1bc88ea.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\Family\\debbdde47d5d42a2b072a1f8a1bc88ea.webp",
+      "md5": "d46e29f1c98637f949caf1a3803d5d6d",
+      "sizeBytes": 25850
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash b4afe983f383c72e540a523df6734c12 already exists at: Family/e48e95d589db18cfbec23b3f86f2bd50.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\Family\\e48e95d589db18cfbec23b3f86f2bd50.webp",
+      "relSourcePath": "Family/e48e95d589db18cfbec23b3f86f2bd50.webp",
+      "relDestPath": "Family/e48e95d589db18cfbec23b3f86f2bd50.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\Family\\e48e95d589db18cfbec23b3f86f2bd50.webp",
+      "md5": "b4afe983f383c72e540a523df6734c12",
+      "sizeBytes": 66046
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 820929e6047acda901a490abc8903aa4 already exists at: Family/e4fc775409898f341c872abff660ea61.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\Family\\e4fc775409898f341c872abff660ea61.webp",
+      "relSourcePath": "Family/e4fc775409898f341c872abff660ea61.webp",
+      "relDestPath": "Family/e4fc775409898f341c872abff660ea61.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\Family\\e4fc775409898f341c872abff660ea61.webp",
+      "md5": "820929e6047acda901a490abc8903aa4",
+      "sizeBytes": 31760
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 6358db57730f52d1dfbfad6b9d13a5aa already exists at: Family/e5a2dd974bc15471b21e3ed02e4d7a91.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\Family\\e5a2dd974bc15471b21e3ed02e4d7a91.webp",
+      "relSourcePath": "Family/e5a2dd974bc15471b21e3ed02e4d7a91.webp",
+      "relDestPath": "Family/e5a2dd974bc15471b21e3ed02e4d7a91.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\Family\\e5a2dd974bc15471b21e3ed02e4d7a91.webp",
+      "md5": "6358db57730f52d1dfbfad6b9d13a5aa",
+      "sizeBytes": 89028
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 3ba0a5b12a272d6f0db8792a8fa6defc already exists at: Family/eb0986d0ae8ee8ffc9995adbf0d878e6.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\Family\\eb0986d0ae8ee8ffc9995adbf0d878e6.webp",
+      "relSourcePath": "Family/eb0986d0ae8ee8ffc9995adbf0d878e6.webp",
+      "relDestPath": "Family/eb0986d0ae8ee8ffc9995adbf0d878e6.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\Family\\eb0986d0ae8ee8ffc9995adbf0d878e6.webp",
+      "md5": "3ba0a5b12a272d6f0db8792a8fa6defc",
+      "sizeBytes": 17986
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash f64bd7cc484ca9afea11b76782d95ecc already exists at: Family/ed09eb8408852dc9fbd6d40efecab786.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\Family\\ed09eb8408852dc9fbd6d40efecab786.webp",
+      "relSourcePath": "Family/ed09eb8408852dc9fbd6d40efecab786.webp",
+      "relDestPath": "Family/ed09eb8408852dc9fbd6d40efecab786.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\Family\\ed09eb8408852dc9fbd6d40efecab786.webp",
+      "md5": "f64bd7cc484ca9afea11b76782d95ecc",
+      "sizeBytes": 17014
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 0dc7e5ef1120275a1759eb03af0e2303 already exists at: Family/ed0abc8c71053a4bd590652ba6ca4857.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\Family\\ed0abc8c71053a4bd590652ba6ca4857.webp",
+      "relSourcePath": "Family/ed0abc8c71053a4bd590652ba6ca4857.webp",
+      "relDestPath": "Family/ed0abc8c71053a4bd590652ba6ca4857.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\Family\\ed0abc8c71053a4bd590652ba6ca4857.webp",
+      "md5": "0dc7e5ef1120275a1759eb03af0e2303",
+      "sizeBytes": 58306
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 2916970e639798cde6ed902fbeb0a42b already exists at: Family/f4970060c7fb3acf18c7f320449201d1.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\Family\\f4970060c7fb3acf18c7f320449201d1.webp",
+      "relSourcePath": "Family/f4970060c7fb3acf18c7f320449201d1.webp",
+      "relDestPath": "Family/f4970060c7fb3acf18c7f320449201d1.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\Family\\f4970060c7fb3acf18c7f320449201d1.webp",
+      "md5": "2916970e639798cde6ed902fbeb0a42b",
+      "sizeBytes": 17796
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 26ea971fff7f0708bb749fe6bb8e3c35 already exists at: Family/fad21f43fe4161a7159a0400e246e261.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\Family\\fad21f43fe4161a7159a0400e246e261.webp",
+      "relSourcePath": "Family/fad21f43fe4161a7159a0400e246e261.webp",
+      "relDestPath": "Family/fad21f43fe4161a7159a0400e246e261.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\Family\\fad21f43fe4161a7159a0400e246e261.webp",
+      "md5": "26ea971fff7f0708bb749fe6bb8e3c35",
+      "sizeBytes": 41698
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash fe9c2d265b2366c1160a6daae4f071f6 already exists at: portraits/1.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\portraits\\1.webp",
+      "relSourcePath": "portraits/1.webp",
+      "relDestPath": "portraits/1.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\portraits\\1.webp",
+      "md5": "fe9c2d265b2366c1160a6daae4f071f6",
+      "sizeBytes": 33914
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 2a63e4115575728332f165a3a9754f92 already exists at: portraits/2.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\portraits\\2.webp",
+      "relSourcePath": "portraits/2.webp",
+      "relDestPath": "portraits/2.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\portraits\\2.webp",
+      "md5": "2a63e4115575728332f165a3a9754f92",
+      "sizeBytes": 32980
+    },
+    {
+      "status": "name_collision",
+      "note": "File 'portraits/2N6A9630.webp' exists in destination with different hash",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\portraits\\2N6A9630.webp",
+      "relSourcePath": "portraits/2N6A9630.webp",
+      "relDestPath": "portraits/2N6A9630.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\portraits\\2N6A9630.webp",
+      "md5": "8a412730605a4a1861012d10d4bd056c",
+      "sizeBytes": 442008
+    },
+    {
+      "status": "name_collision",
+      "note": "File 'portraits/2N6A9632.webp' exists in destination with different hash",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\portraits\\2N6A9632.webp",
+      "relSourcePath": "portraits/2N6A9632.webp",
+      "relDestPath": "portraits/2N6A9632.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\portraits\\2N6A9632.webp",
+      "md5": "31cf2e808b512704988c32d8a38e5b0d",
+      "sizeBytes": 729594
+    },
+    {
+      "status": "name_collision",
+      "note": "File 'portraits/2N6A9633.webp' exists in destination with different hash",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\portraits\\2N6A9633.webp",
+      "relSourcePath": "portraits/2N6A9633.webp",
+      "relDestPath": "portraits/2N6A9633.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\portraits\\2N6A9633.webp",
+      "md5": "5bb767df2b72f1fd256ead436ed94c0c",
+      "sizeBytes": 715840
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 6573a33fe0a8f0d74da8945705ad79cc already exists at: portraits/3.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\portraits\\3.webp",
+      "relSourcePath": "portraits/3.webp",
+      "relDestPath": "portraits/3.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\portraits\\3.webp",
+      "md5": "6573a33fe0a8f0d74da8945705ad79cc",
+      "sizeBytes": 37668
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash f925b4f3fefc36fe2cc8d3e06777a982 already exists at: portraits/4.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\portraits\\4.webp",
+      "relSourcePath": "portraits/4.webp",
+      "relDestPath": "portraits/4.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\portraits\\4.webp",
+      "md5": "f925b4f3fefc36fe2cc8d3e06777a982",
+      "sizeBytes": 32178
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 5569a45f06dc39b697e66393c7d99b74 already exists at: portraits/CV1BNH.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\portraits\\CV1BNH.webp",
+      "relSourcePath": "portraits/CV1BNH.webp",
+      "relDestPath": "portraits/CV1BNH.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\portraits\\CV1BNH.webp",
+      "md5": "5569a45f06dc39b697e66393c7d99b74",
+      "sizeBytes": 15826
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash f768fbe3204616ded5a7ac2e3113ffd5 already exists at: portraits/CV1G.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\portraits\\CV1G.webp",
+      "relSourcePath": "portraits/CV1G.webp",
+      "relDestPath": "portraits/CV1G.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\portraits\\CV1G.webp",
+      "md5": "f768fbe3204616ded5a7ac2e3113ffd5",
+      "sizeBytes": 23542
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 14a503a5f12e55e1c78369abf2e56373 already exists at: portraits/IMG_8923.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\portraits\\IMG_8923.webp",
+      "relSourcePath": "portraits/IMG_8923.webp",
+      "relDestPath": "portraits/IMG_8923.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\portraits\\IMG_8923.webp",
+      "md5": "14a503a5f12e55e1c78369abf2e56373",
+      "sizeBytes": 311264
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash c6babd4350c57052ccfb8d9b227221aa already exists at: portraits/IMG_8933.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\portraits\\IMG_8933.webp",
+      "relSourcePath": "portraits/IMG_8933.webp",
+      "relDestPath": "portraits/IMG_8933.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\portraits\\IMG_8933.webp",
+      "md5": "c6babd4350c57052ccfb8d9b227221aa",
+      "sizeBytes": 782346
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash d4a45ea5e57b42c46e754db9479b9087 already exists at: portraits/Look 1__Excerpts from fashion work for @divine_mai_dinki __Photography_ @ibukunsamuell _Makeup_ @bomanthelinguist (1).webp, portraits/Look 1__Excerpts from fashion work for @divine_mai_dinki __Photography_ @ibukunsamuell _Makeup_ @bomanthelinguist.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\portraits\\Look 1__Excerpts from fashion work for @divine_mai_dinki __Photography_ @ibukunsamuell _Makeup_ @bomanthelinguist (1).webp",
+      "relSourcePath": "portraits/Look 1__Excerpts from fashion work for @divine_mai_dinki __Photography_ @ibukunsamuell _Makeup_ @bomanthelinguist (1).webp",
+      "relDestPath": "portraits/Look 1__Excerpts from fashion work for @divine_mai_dinki __Photography_ @ibukunsamuell _Makeup_ @bomanthelinguist (1).webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\portraits\\Look 1__Excerpts from fashion work for @divine_mai_dinki __Photography_ @ibukunsamuell _Makeup_ @bomanthelinguist (1).webp",
+      "md5": "d4a45ea5e57b42c46e754db9479b9087",
+      "sizeBytes": 29950
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash a4c825bd4bfd9439a790f1c15233963f already exists at: portraits/Look 1__Excerpts from fashion work for @divine_mai_dinki __Photography_ @ibukunsamuell _Makeup_ @bomanthelinguist (2).webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\portraits\\Look 1__Excerpts from fashion work for @divine_mai_dinki __Photography_ @ibukunsamuell _Makeup_ @bomanthelinguist (2).webp",
+      "relSourcePath": "portraits/Look 1__Excerpts from fashion work for @divine_mai_dinki __Photography_ @ibukunsamuell _Makeup_ @bomanthelinguist (2).webp",
+      "relDestPath": "portraits/Look 1__Excerpts from fashion work for @divine_mai_dinki __Photography_ @ibukunsamuell _Makeup_ @bomanthelinguist (2).webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\portraits\\Look 1__Excerpts from fashion work for @divine_mai_dinki __Photography_ @ibukunsamuell _Makeup_ @bomanthelinguist (2).webp",
+      "md5": "a4c825bd4bfd9439a790f1c15233963f",
+      "sizeBytes": 59680
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash ec61ef63f70fa174a43e57cedf663591 already exists at: portraits/Look 1__Excerpts from fashion work for @divine_mai_dinki __Photography_ @ibukunsamuell _Makeup_ @bomanthelinguist (3).webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\portraits\\Look 1__Excerpts from fashion work for @divine_mai_dinki __Photography_ @ibukunsamuell _Makeup_ @bomanthelinguist (3).webp",
+      "relSourcePath": "portraits/Look 1__Excerpts from fashion work for @divine_mai_dinki __Photography_ @ibukunsamuell _Makeup_ @bomanthelinguist (3).webp",
+      "relDestPath": "portraits/Look 1__Excerpts from fashion work for @divine_mai_dinki __Photography_ @ibukunsamuell _Makeup_ @bomanthelinguist (3).webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\portraits\\Look 1__Excerpts from fashion work for @divine_mai_dinki __Photography_ @ibukunsamuell _Makeup_ @bomanthelinguist (3).webp",
+      "md5": "ec61ef63f70fa174a43e57cedf663591",
+      "sizeBytes": 27360
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 69bd556066834de32dfe536e02ec7033 already exists at: portraits/Look 1__Excerpts from fashion work for @divine_mai_dinki __Photography_ @ibukunsamuell _Makeup_ @bomanthelinguist (5).webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\portraits\\Look 1__Excerpts from fashion work for @divine_mai_dinki __Photography_ @ibukunsamuell _Makeup_ @bomanthelinguist (5).webp",
+      "relSourcePath": "portraits/Look 1__Excerpts from fashion work for @divine_mai_dinki __Photography_ @ibukunsamuell _Makeup_ @bomanthelinguist (5).webp",
+      "relDestPath": "portraits/Look 1__Excerpts from fashion work for @divine_mai_dinki __Photography_ @ibukunsamuell _Makeup_ @bomanthelinguist (5).webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\portraits\\Look 1__Excerpts from fashion work for @divine_mai_dinki __Photography_ @ibukunsamuell _Makeup_ @bomanthelinguist (5).webp",
+      "md5": "69bd556066834de32dfe536e02ec7033",
+      "sizeBytes": 18364
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash d4a45ea5e57b42c46e754db9479b9087 already exists at: portraits/Look 1__Excerpts from fashion work for @divine_mai_dinki __Photography_ @ibukunsamuell _Makeup_ @bomanthelinguist (1).webp, portraits/Look 1__Excerpts from fashion work for @divine_mai_dinki __Photography_ @ibukunsamuell _Makeup_ @bomanthelinguist.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\portraits\\Look 1__Excerpts from fashion work for @divine_mai_dinki __Photography_ @ibukunsamuell _Makeup_ @bomanthelinguist.webp",
+      "relSourcePath": "portraits/Look 1__Excerpts from fashion work for @divine_mai_dinki __Photography_ @ibukunsamuell _Makeup_ @bomanthelinguist.webp",
+      "relDestPath": "portraits/Look 1__Excerpts from fashion work for @divine_mai_dinki __Photography_ @ibukunsamuell _Makeup_ @bomanthelinguist.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\portraits\\Look 1__Excerpts from fashion work for @divine_mai_dinki __Photography_ @ibukunsamuell _Makeup_ @bomanthelinguist.webp",
+      "md5": "d4a45ea5e57b42c46e754db9479b9087",
+      "sizeBytes": 29950
+    },
+    {
+      "status": "name_collision",
+      "note": "File 'portraits/snat photography   kk_18.webp' exists in destination with different hash",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\portraits\\snat photography   kk_18.webp",
+      "relSourcePath": "portraits/snat photography   kk_18.webp",
+      "relDestPath": "portraits/snat photography   kk_18.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\portraits\\snat photography   kk_18.webp",
+      "md5": "7b0084272a0f228a88bc697a6df83cb0",
+      "sizeBytes": 881872
+    },
+    {
+      "status": "name_collision",
+      "note": "File 'portraits/snat photography   kk_19.webp' exists in destination with different hash",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\portraits\\snat photography   kk_19.webp",
+      "relSourcePath": "portraits/snat photography   kk_19.webp",
+      "relDestPath": "portraits/snat photography   kk_19.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\portraits\\snat photography   kk_19.webp",
+      "md5": "c93b82e6285aa3a7c709407d680d8277",
+      "sizeBytes": 1106442
+    },
+    {
+      "status": "name_collision",
+      "note": "File 'portraits/snat photography   kk_21.webp' exists in destination with different hash",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\portraits\\snat photography   kk_21.webp",
+      "relSourcePath": "portraits/snat photography   kk_21.webp",
+      "relDestPath": "portraits/snat photography   kk_21.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\portraits\\snat photography   kk_21.webp",
+      "md5": "69e48232b83810e0b9aca4ff9e30f20b",
+      "sizeBytes": 1061650
+    },
+    {
+      "status": "name_collision",
+      "note": "File 'portraits/snat photography   kk_22.webp' exists in destination with different hash",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\portraits\\snat photography   kk_22.webp",
+      "relSourcePath": "portraits/snat photography   kk_22.webp",
+      "relDestPath": "portraits/snat photography   kk_22.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\portraits\\snat photography   kk_22.webp",
+      "md5": "4e12e2249342f80825f85d7bfde9c6c4",
+      "sizeBytes": 965848
+    },
+    {
+      "status": "name_collision",
+      "note": "File 'portraits/snat photography   kk_23.webp' exists in destination with different hash",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\portraits\\snat photography   kk_23.webp",
+      "relSourcePath": "portraits/snat photography   kk_23.webp",
+      "relDestPath": "portraits/snat photography   kk_23.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\portraits\\snat photography   kk_23.webp",
+      "md5": "3018902f99bd93d8d3570be92e1bbc77",
+      "sizeBytes": 937702
+    },
+    {
+      "status": "name_collision",
+      "note": "File 'portraits/snat photography   kk_24.webp' exists in destination with different hash",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\portraits\\snat photography   kk_24.webp",
+      "relSourcePath": "portraits/snat photography   kk_24.webp",
+      "relDestPath": "portraits/snat photography   kk_24.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\portraits\\snat photography   kk_24.webp",
+      "md5": "ff7b6adc77b41dcd0c7396ebf0df867d",
+      "sizeBytes": 995748
+    },
+    {
+      "status": "name_collision",
+      "note": "File 'portraits/snat photography   kk_25.webp' exists in destination with different hash",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\portraits\\snat photography   kk_25.webp",
+      "relSourcePath": "portraits/snat photography   kk_25.webp",
+      "relDestPath": "portraits/snat photography   kk_25.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\portraits\\snat photography   kk_25.webp",
+      "md5": "020166b3a2d0c18e50767b51e5cc3c03",
+      "sizeBytes": 1190602
+    },
+    {
+      "status": "name_collision",
+      "note": "File 'portraits/snat photography   kk_9.webp' exists in destination with different hash",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\portraits\\snat photography   kk_9.webp",
+      "relSourcePath": "portraits/snat photography   kk_9.webp",
+      "relDestPath": "portraits/snat photography   kk_9.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\portraits\\snat photography   kk_9.webp",
+      "md5": "bd1195b0ea3da23a48a9b214266df788",
+      "sizeBytes": 830310
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 0c419c2f306b8dd0ed9ca000c83aa22c already exists at: portraits/snat-photography_11.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\portraits\\snat-photography_11.webp",
+      "relSourcePath": "portraits/snat-photography_11.webp",
+      "relDestPath": "portraits/snat-photography_11.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\portraits\\snat-photography_11.webp",
+      "md5": "0c419c2f306b8dd0ed9ca000c83aa22c",
+      "sizeBytes": 331848
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 07e6d03a59e0529a9c6401d864792f48 already exists at: portraits/snat-photography_12.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\portraits\\snat-photography_12.webp",
+      "relSourcePath": "portraits/snat-photography_12.webp",
+      "relDestPath": "portraits/snat-photography_12.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\portraits\\snat-photography_12.webp",
+      "md5": "07e6d03a59e0529a9c6401d864792f48",
+      "sizeBytes": 156226
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 1a4f50ddc879212f8b52e6ff2e2e0731 already exists at: portraits/snat-photography_15.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\portraits\\snat-photography_15.webp",
+      "relSourcePath": "portraits/snat-photography_15.webp",
+      "relDestPath": "portraits/snat-photography_15.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\portraits\\snat-photography_15.webp",
+      "md5": "1a4f50ddc879212f8b52e6ff2e2e0731",
+      "sizeBytes": 187518
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 7cb3466bce2af8f534a32f4b3a9b4606 already exists at: portraits/snat-photography_18.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\portraits\\snat-photography_18.webp",
+      "relSourcePath": "portraits/snat-photography_18.webp",
+      "relDestPath": "portraits/snat-photography_18.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\portraits\\snat-photography_18.webp",
+      "md5": "7cb3466bce2af8f534a32f4b3a9b4606",
+      "sizeBytes": 148488
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 80c586f3970febfdb8b6f0c167f1e9dc already exists at: portraits/snat-photography_9.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\portraits\\snat-photography_9.webp",
+      "relSourcePath": "portraits/snat-photography_9.webp",
+      "relDestPath": "portraits/snat-photography_9.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\portraits\\snat-photography_9.webp",
+      "md5": "80c586f3970febfdb8b6f0c167f1e9dc",
+      "sizeBytes": 182168
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 49981ff2e757325f222241e6dff8d64f already exists at: pre wedding/0145db6adee5f5be871a5be63bbbbd06.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\0145db6adee5f5be871a5be63bbbbd06.webp",
+      "relSourcePath": "pre wedding/0145db6adee5f5be871a5be63bbbbd06.webp",
+      "relDestPath": "pre wedding/0145db6adee5f5be871a5be63bbbbd06.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\0145db6adee5f5be871a5be63bbbbd06.webp",
+      "md5": "49981ff2e757325f222241e6dff8d64f",
+      "sizeBytes": 41536
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 19a8a78e4fd1f5c934bea01a48e9a147 already exists at: pre wedding/04e81607dc0f6e9e58a743b84bb57bd0.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\04e81607dc0f6e9e58a743b84bb57bd0.webp",
+      "relSourcePath": "pre wedding/04e81607dc0f6e9e58a743b84bb57bd0.webp",
+      "relDestPath": "pre wedding/04e81607dc0f6e9e58a743b84bb57bd0.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\04e81607dc0f6e9e58a743b84bb57bd0.webp",
+      "md5": "19a8a78e4fd1f5c934bea01a48e9a147",
+      "sizeBytes": 47898
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 7920aef8ccb5012096f4d658c5e07b46 already exists at: pre wedding/0f446faf59482dcc7cb1fa01b8725843.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\0f446faf59482dcc7cb1fa01b8725843.webp",
+      "relSourcePath": "pre wedding/0f446faf59482dcc7cb1fa01b8725843.webp",
+      "relDestPath": "pre wedding/0f446faf59482dcc7cb1fa01b8725843.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\0f446faf59482dcc7cb1fa01b8725843.webp",
+      "md5": "7920aef8ccb5012096f4d658c5e07b46",
+      "sizeBytes": 39414
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 3e266a1853eeb2e35ec50f9aa88275d3 already exists at: pre wedding/105284d55b73058e77a2a7872bc7a5e8.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\105284d55b73058e77a2a7872bc7a5e8.webp",
+      "relSourcePath": "pre wedding/105284d55b73058e77a2a7872bc7a5e8.webp",
+      "relDestPath": "pre wedding/105284d55b73058e77a2a7872bc7a5e8.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\105284d55b73058e77a2a7872bc7a5e8.webp",
+      "md5": "3e266a1853eeb2e35ec50f9aa88275d3",
+      "sizeBytes": 36564
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash e469c1ba1563619193b5c059c3083843 already exists at: pre wedding/140dd3f90b1c6c1cbac12aa45693450f.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\140dd3f90b1c6c1cbac12aa45693450f.webp",
+      "relSourcePath": "pre wedding/140dd3f90b1c6c1cbac12aa45693450f.webp",
+      "relDestPath": "pre wedding/140dd3f90b1c6c1cbac12aa45693450f.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\140dd3f90b1c6c1cbac12aa45693450f.webp",
+      "md5": "e469c1ba1563619193b5c059c3083843",
+      "sizeBytes": 42076
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 6c605072539b66dfd7bb5217ac107273 already exists at: pre wedding/1530b68492aa842de5466da7b683bde1.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\1530b68492aa842de5466da7b683bde1.webp",
+      "relSourcePath": "pre wedding/1530b68492aa842de5466da7b683bde1.webp",
+      "relDestPath": "pre wedding/1530b68492aa842de5466da7b683bde1.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\1530b68492aa842de5466da7b683bde1.webp",
+      "md5": "6c605072539b66dfd7bb5217ac107273",
+      "sizeBytes": 42840
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash b8c1d48a8652ac2b9027971db5d99443 already exists at: pre wedding/19c1c7552a1e98ab6f0fcf5e17da4b8c.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\19c1c7552a1e98ab6f0fcf5e17da4b8c.webp",
+      "relSourcePath": "pre wedding/19c1c7552a1e98ab6f0fcf5e17da4b8c.webp",
+      "relDestPath": "pre wedding/19c1c7552a1e98ab6f0fcf5e17da4b8c.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\19c1c7552a1e98ab6f0fcf5e17da4b8c.webp",
+      "md5": "b8c1d48a8652ac2b9027971db5d99443",
+      "sizeBytes": 59096
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 7c983d0dc088990071b9e158b39c8626 already exists at: pre wedding/1a1fa591dd8839ef224c230c2fcaa27f.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\1a1fa591dd8839ef224c230c2fcaa27f.webp",
+      "relSourcePath": "pre wedding/1a1fa591dd8839ef224c230c2fcaa27f.webp",
+      "relDestPath": "pre wedding/1a1fa591dd8839ef224c230c2fcaa27f.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\1a1fa591dd8839ef224c230c2fcaa27f.webp",
+      "md5": "7c983d0dc088990071b9e158b39c8626",
+      "sizeBytes": 47476
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 105104d0b97c6c0b3bf6c7cd4e8c0c95 already exists at: pre wedding/1e4e7f79b9bcfe249e90146c3ef530a7.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\1e4e7f79b9bcfe249e90146c3ef530a7.webp",
+      "relSourcePath": "pre wedding/1e4e7f79b9bcfe249e90146c3ef530a7.webp",
+      "relDestPath": "pre wedding/1e4e7f79b9bcfe249e90146c3ef530a7.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\1e4e7f79b9bcfe249e90146c3ef530a7.webp",
+      "md5": "105104d0b97c6c0b3bf6c7cd4e8c0c95",
+      "sizeBytes": 77354
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 4bdc3d8a0d93659d11dc23195efe073c already exists at: pre wedding/1fe282321d25947d787962b4b2d70701.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\1fe282321d25947d787962b4b2d70701.webp",
+      "relSourcePath": "pre wedding/1fe282321d25947d787962b4b2d70701.webp",
+      "relDestPath": "pre wedding/1fe282321d25947d787962b4b2d70701.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\1fe282321d25947d787962b4b2d70701.webp",
+      "md5": "4bdc3d8a0d93659d11dc23195efe073c",
+      "sizeBytes": 69448
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 53084d800db29e7c400dd313f1df6f9f already exists at: pre wedding/26265e8dfc0e18b39c3329c252ceca9e.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\26265e8dfc0e18b39c3329c252ceca9e.webp",
+      "relSourcePath": "pre wedding/26265e8dfc0e18b39c3329c252ceca9e.webp",
+      "relDestPath": "pre wedding/26265e8dfc0e18b39c3329c252ceca9e.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\26265e8dfc0e18b39c3329c252ceca9e.webp",
+      "md5": "53084d800db29e7c400dd313f1df6f9f",
+      "sizeBytes": 46140
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash f51a6a42ab3e5450d1c5283eea7ed894 already exists at: pre wedding/28db3c428500b2534ccf39b290a20883.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\28db3c428500b2534ccf39b290a20883.webp",
+      "relSourcePath": "pre wedding/28db3c428500b2534ccf39b290a20883.webp",
+      "relDestPath": "pre wedding/28db3c428500b2534ccf39b290a20883.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\28db3c428500b2534ccf39b290a20883.webp",
+      "md5": "f51a6a42ab3e5450d1c5283eea7ed894",
+      "sizeBytes": 31202
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 54fd26e517d1a8661a6a658aeb5d5a07 already exists at: pre wedding/2a2b4b28695e7fa536698f04bb4edd1d.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\2a2b4b28695e7fa536698f04bb4edd1d.webp",
+      "relSourcePath": "pre wedding/2a2b4b28695e7fa536698f04bb4edd1d.webp",
+      "relDestPath": "pre wedding/2a2b4b28695e7fa536698f04bb4edd1d.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\2a2b4b28695e7fa536698f04bb4edd1d.webp",
+      "md5": "54fd26e517d1a8661a6a658aeb5d5a07",
+      "sizeBytes": 37516
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 33795209f40c220f868a473e27d3e6e5 already exists at: pre wedding/2bb51b2016718c31faeee95e53445852.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\2bb51b2016718c31faeee95e53445852.webp",
+      "relSourcePath": "pre wedding/2bb51b2016718c31faeee95e53445852.webp",
+      "relDestPath": "pre wedding/2bb51b2016718c31faeee95e53445852.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\2bb51b2016718c31faeee95e53445852.webp",
+      "md5": "33795209f40c220f868a473e27d3e6e5",
+      "sizeBytes": 60396
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 57e2598b3a7553ed914ffb5193d070c9 already exists at: pre wedding/30dfb473f5b197fb5943be166535c738.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\30dfb473f5b197fb5943be166535c738.webp",
+      "relSourcePath": "pre wedding/30dfb473f5b197fb5943be166535c738.webp",
+      "relDestPath": "pre wedding/30dfb473f5b197fb5943be166535c738.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\30dfb473f5b197fb5943be166535c738.webp",
+      "md5": "57e2598b3a7553ed914ffb5193d070c9",
+      "sizeBytes": 38290
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash d1b5999e768c1be44df5039940ff56af already exists at: pre wedding/31480e0a040501cbc0a96c43d5c9de1e.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\31480e0a040501cbc0a96c43d5c9de1e.webp",
+      "relSourcePath": "pre wedding/31480e0a040501cbc0a96c43d5c9de1e.webp",
+      "relDestPath": "pre wedding/31480e0a040501cbc0a96c43d5c9de1e.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\31480e0a040501cbc0a96c43d5c9de1e.webp",
+      "md5": "d1b5999e768c1be44df5039940ff56af",
+      "sizeBytes": 93174
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash da8932671648a30431f797acad5429da already exists at: pre wedding/3ae92301a8d8804a0dfacc583d62caba.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\3ae92301a8d8804a0dfacc583d62caba.webp",
+      "relSourcePath": "pre wedding/3ae92301a8d8804a0dfacc583d62caba.webp",
+      "relDestPath": "pre wedding/3ae92301a8d8804a0dfacc583d62caba.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\3ae92301a8d8804a0dfacc583d62caba.webp",
+      "md5": "da8932671648a30431f797acad5429da",
+      "sizeBytes": 43032
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 1bf39a1d21ed7ed147b2f5bae197cd3b already exists at: pre wedding/3c2477f8c1ec352deaa3f2d323d0e44c.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\3c2477f8c1ec352deaa3f2d323d0e44c.webp",
+      "relSourcePath": "pre wedding/3c2477f8c1ec352deaa3f2d323d0e44c.webp",
+      "relDestPath": "pre wedding/3c2477f8c1ec352deaa3f2d323d0e44c.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\3c2477f8c1ec352deaa3f2d323d0e44c.webp",
+      "md5": "1bf39a1d21ed7ed147b2f5bae197cd3b",
+      "sizeBytes": 28642
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 85d124e1733696d20975b649ec630cf8 already exists at: pre wedding/40f3df800e6d3692454d0ae7d39a2795.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\40f3df800e6d3692454d0ae7d39a2795.webp",
+      "relSourcePath": "pre wedding/40f3df800e6d3692454d0ae7d39a2795.webp",
+      "relDestPath": "pre wedding/40f3df800e6d3692454d0ae7d39a2795.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\40f3df800e6d3692454d0ae7d39a2795.webp",
+      "md5": "85d124e1733696d20975b649ec630cf8",
+      "sizeBytes": 34984
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash e467f5282c61200392cd0e9461876763 already exists at: pre wedding/41612b4cfced587a1f324b814507d3b0.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\41612b4cfced587a1f324b814507d3b0.webp",
+      "relSourcePath": "pre wedding/41612b4cfced587a1f324b814507d3b0.webp",
+      "relDestPath": "pre wedding/41612b4cfced587a1f324b814507d3b0.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\41612b4cfced587a1f324b814507d3b0.webp",
+      "md5": "e467f5282c61200392cd0e9461876763",
+      "sizeBytes": 31388
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash fa59d3c36c1b0293a08b2c02f90b7149 already exists at: pre wedding/4365b822f0c369ede89d0a1f655b400f.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\4365b822f0c369ede89d0a1f655b400f.webp",
+      "relSourcePath": "pre wedding/4365b822f0c369ede89d0a1f655b400f.webp",
+      "relDestPath": "pre wedding/4365b822f0c369ede89d0a1f655b400f.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\4365b822f0c369ede89d0a1f655b400f.webp",
+      "md5": "fa59d3c36c1b0293a08b2c02f90b7149",
+      "sizeBytes": 45444
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash db493f6d3b2fc23b876e73154ed17307 already exists at: pre wedding/43aef320d29e66fc14bd6138e910fac4.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\43aef320d29e66fc14bd6138e910fac4.webp",
+      "relSourcePath": "pre wedding/43aef320d29e66fc14bd6138e910fac4.webp",
+      "relDestPath": "pre wedding/43aef320d29e66fc14bd6138e910fac4.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\43aef320d29e66fc14bd6138e910fac4.webp",
+      "md5": "db493f6d3b2fc23b876e73154ed17307",
+      "sizeBytes": 31292
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 3e84b3bc9df1f7bf817a157943ea2115 already exists at: pre wedding/44da00082d7bce7a6ad046eea6399ed0.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\44da00082d7bce7a6ad046eea6399ed0.webp",
+      "relSourcePath": "pre wedding/44da00082d7bce7a6ad046eea6399ed0.webp",
+      "relDestPath": "pre wedding/44da00082d7bce7a6ad046eea6399ed0.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\44da00082d7bce7a6ad046eea6399ed0.webp",
+      "md5": "3e84b3bc9df1f7bf817a157943ea2115",
+      "sizeBytes": 25874
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash b82444e6e8b11c7fb763de2629641cc0 already exists at: pre wedding/485e6298ecd44f622f8a968a7233194f.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\485e6298ecd44f622f8a968a7233194f.webp",
+      "relSourcePath": "pre wedding/485e6298ecd44f622f8a968a7233194f.webp",
+      "relDestPath": "pre wedding/485e6298ecd44f622f8a968a7233194f.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\485e6298ecd44f622f8a968a7233194f.webp",
+      "md5": "b82444e6e8b11c7fb763de2629641cc0",
+      "sizeBytes": 40750
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 827b73477b2ab7659e860c8e07c70d83 already exists at: pre wedding/509e5006881c40c565c1b4ad777de1a3.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\509e5006881c40c565c1b4ad777de1a3.webp",
+      "relSourcePath": "pre wedding/509e5006881c40c565c1b4ad777de1a3.webp",
+      "relDestPath": "pre wedding/509e5006881c40c565c1b4ad777de1a3.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\509e5006881c40c565c1b4ad777de1a3.webp",
+      "md5": "827b73477b2ab7659e860c8e07c70d83",
+      "sizeBytes": 37020
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 94a4be4d78a1244dd6750b9485befdfa already exists at: pre wedding/54238e097aa3c5209b1d76f463ff0149.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\54238e097aa3c5209b1d76f463ff0149.webp",
+      "relSourcePath": "pre wedding/54238e097aa3c5209b1d76f463ff0149.webp",
+      "relDestPath": "pre wedding/54238e097aa3c5209b1d76f463ff0149.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\54238e097aa3c5209b1d76f463ff0149.webp",
+      "md5": "94a4be4d78a1244dd6750b9485befdfa",
+      "sizeBytes": 49902
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 559142275828b148034bf40d04993597 already exists at: pre wedding/572dabb39072b3e69ea0745ab28bc089.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\572dabb39072b3e69ea0745ab28bc089.webp",
+      "relSourcePath": "pre wedding/572dabb39072b3e69ea0745ab28bc089.webp",
+      "relDestPath": "pre wedding/572dabb39072b3e69ea0745ab28bc089.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\572dabb39072b3e69ea0745ab28bc089.webp",
+      "md5": "559142275828b148034bf40d04993597",
+      "sizeBytes": 54618
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 45162602e6572dbbfe6b562069765587 already exists at: pre wedding/5b19439ffcb5ae7ec87c5f41f22fac37.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\5b19439ffcb5ae7ec87c5f41f22fac37.webp",
+      "relSourcePath": "pre wedding/5b19439ffcb5ae7ec87c5f41f22fac37.webp",
+      "relDestPath": "pre wedding/5b19439ffcb5ae7ec87c5f41f22fac37.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\5b19439ffcb5ae7ec87c5f41f22fac37.webp",
+      "md5": "45162602e6572dbbfe6b562069765587",
+      "sizeBytes": 56252
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash bdf8e46f58aff779576b17d416bd6801 already exists at: pre wedding/63dc1da4493b3b555c87b98d74b06810.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\63dc1da4493b3b555c87b98d74b06810.webp",
+      "relSourcePath": "pre wedding/63dc1da4493b3b555c87b98d74b06810.webp",
+      "relDestPath": "pre wedding/63dc1da4493b3b555c87b98d74b06810.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\63dc1da4493b3b555c87b98d74b06810.webp",
+      "md5": "bdf8e46f58aff779576b17d416bd6801",
+      "sizeBytes": 91180
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 4f831cd4ec3e10e5f15a3253b9b21784 already exists at: pre wedding/65acc673a9b24f22b9d7ca7b43ae9cd9.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\65acc673a9b24f22b9d7ca7b43ae9cd9.webp",
+      "relSourcePath": "pre wedding/65acc673a9b24f22b9d7ca7b43ae9cd9.webp",
+      "relDestPath": "pre wedding/65acc673a9b24f22b9d7ca7b43ae9cd9.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\65acc673a9b24f22b9d7ca7b43ae9cd9.webp",
+      "md5": "4f831cd4ec3e10e5f15a3253b9b21784",
+      "sizeBytes": 31018
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash f22e20a788c71a3c76b022f2ebcad2a1 already exists at: pre wedding/6867c38cb57a406d5e78b96629d84d20.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\6867c38cb57a406d5e78b96629d84d20.webp",
+      "relSourcePath": "pre wedding/6867c38cb57a406d5e78b96629d84d20.webp",
+      "relDestPath": "pre wedding/6867c38cb57a406d5e78b96629d84d20.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\6867c38cb57a406d5e78b96629d84d20.webp",
+      "md5": "f22e20a788c71a3c76b022f2ebcad2a1",
+      "sizeBytes": 50082
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 1d4733b56df111f6428c5acedc84c593 already exists at: pre wedding/6a690f37e02d6841082ac4dc216d0007.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\6a690f37e02d6841082ac4dc216d0007.webp",
+      "relSourcePath": "pre wedding/6a690f37e02d6841082ac4dc216d0007.webp",
+      "relDestPath": "pre wedding/6a690f37e02d6841082ac4dc216d0007.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\6a690f37e02d6841082ac4dc216d0007.webp",
+      "md5": "1d4733b56df111f6428c5acedc84c593",
+      "sizeBytes": 31146
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 011b586c716cb41747e6119e6c84d12a already exists at: pre wedding/6d5d71eeff0b6e69343bb67097ab3fd7.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\6d5d71eeff0b6e69343bb67097ab3fd7.webp",
+      "relSourcePath": "pre wedding/6d5d71eeff0b6e69343bb67097ab3fd7.webp",
+      "relDestPath": "pre wedding/6d5d71eeff0b6e69343bb67097ab3fd7.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\6d5d71eeff0b6e69343bb67097ab3fd7.webp",
+      "md5": "011b586c716cb41747e6119e6c84d12a",
+      "sizeBytes": 30182
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash f68dceeaf8609648f122b9c297a15c10 already exists at: pre wedding/6da7825dfa9c331f4e5b7676e229f486.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\6da7825dfa9c331f4e5b7676e229f486.webp",
+      "relSourcePath": "pre wedding/6da7825dfa9c331f4e5b7676e229f486.webp",
+      "relDestPath": "pre wedding/6da7825dfa9c331f4e5b7676e229f486.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\6da7825dfa9c331f4e5b7676e229f486.webp",
+      "md5": "f68dceeaf8609648f122b9c297a15c10",
+      "sizeBytes": 35430
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 78fbc4a4183beda761fd41f1fcba5a9d already exists at: pre wedding/7039b22a3f627ac0ae9fff72dfa314b4.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\7039b22a3f627ac0ae9fff72dfa314b4.webp",
+      "relSourcePath": "pre wedding/7039b22a3f627ac0ae9fff72dfa314b4.webp",
+      "relDestPath": "pre wedding/7039b22a3f627ac0ae9fff72dfa314b4.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\7039b22a3f627ac0ae9fff72dfa314b4.webp",
+      "md5": "78fbc4a4183beda761fd41f1fcba5a9d",
+      "sizeBytes": 41418
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash e76d9836329502afbe0c8dfe709ff3a4 already exists at: pre wedding/7cc9dc6407bb84e122988d26beac0fae.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\7cc9dc6407bb84e122988d26beac0fae.webp",
+      "relSourcePath": "pre wedding/7cc9dc6407bb84e122988d26beac0fae.webp",
+      "relDestPath": "pre wedding/7cc9dc6407bb84e122988d26beac0fae.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\7cc9dc6407bb84e122988d26beac0fae.webp",
+      "md5": "e76d9836329502afbe0c8dfe709ff3a4",
+      "sizeBytes": 37920
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 9e72e1bdf649e2e4a764d323c64b5fb6 already exists at: pre wedding/7e8da3dfe3a15d6cbc8e1fbb52a795dd.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\7e8da3dfe3a15d6cbc8e1fbb52a795dd.webp",
+      "relSourcePath": "pre wedding/7e8da3dfe3a15d6cbc8e1fbb52a795dd.webp",
+      "relDestPath": "pre wedding/7e8da3dfe3a15d6cbc8e1fbb52a795dd.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\7e8da3dfe3a15d6cbc8e1fbb52a795dd.webp",
+      "md5": "9e72e1bdf649e2e4a764d323c64b5fb6",
+      "sizeBytes": 27346
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash a3b6ccd2a1d7231bf05e213ee59927dc already exists at: pre wedding/7f7c158892968aee7309afb7fe975eff.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\7f7c158892968aee7309afb7fe975eff.webp",
+      "relSourcePath": "pre wedding/7f7c158892968aee7309afb7fe975eff.webp",
+      "relDestPath": "pre wedding/7f7c158892968aee7309afb7fe975eff.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\7f7c158892968aee7309afb7fe975eff.webp",
+      "md5": "a3b6ccd2a1d7231bf05e213ee59927dc",
+      "sizeBytes": 48602
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 465437ad54463c3206bbe5053b602c14 already exists at: pre wedding/82047adf05e780282191310827734ee1.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\82047adf05e780282191310827734ee1.webp",
+      "relSourcePath": "pre wedding/82047adf05e780282191310827734ee1.webp",
+      "relDestPath": "pre wedding/82047adf05e780282191310827734ee1.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\82047adf05e780282191310827734ee1.webp",
+      "md5": "465437ad54463c3206bbe5053b602c14",
+      "sizeBytes": 67218
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 30926d1caf1dd21faa7f35cae16df260 already exists at: pre wedding/82e92f6b8dcc3e876881096549b6ebfa.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\82e92f6b8dcc3e876881096549b6ebfa.webp",
+      "relSourcePath": "pre wedding/82e92f6b8dcc3e876881096549b6ebfa.webp",
+      "relDestPath": "pre wedding/82e92f6b8dcc3e876881096549b6ebfa.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\82e92f6b8dcc3e876881096549b6ebfa.webp",
+      "md5": "30926d1caf1dd21faa7f35cae16df260",
+      "sizeBytes": 18310
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 802c7b5149932b6861dbce5d9e5a5e03 already exists at: pre wedding/8b3957c2a79ad9111e8b9591ac9bd701.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\8b3957c2a79ad9111e8b9591ac9bd701.webp",
+      "relSourcePath": "pre wedding/8b3957c2a79ad9111e8b9591ac9bd701.webp",
+      "relDestPath": "pre wedding/8b3957c2a79ad9111e8b9591ac9bd701.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\8b3957c2a79ad9111e8b9591ac9bd701.webp",
+      "md5": "802c7b5149932b6861dbce5d9e5a5e03",
+      "sizeBytes": 33988
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 25eb2a77d0d02a3ac9ef844665ffb537 already exists at: pre wedding/8dc8abff2e5ef79516bca5addbcbbb91.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\8dc8abff2e5ef79516bca5addbcbbb91.webp",
+      "relSourcePath": "pre wedding/8dc8abff2e5ef79516bca5addbcbbb91.webp",
+      "relDestPath": "pre wedding/8dc8abff2e5ef79516bca5addbcbbb91.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\8dc8abff2e5ef79516bca5addbcbbb91.webp",
+      "md5": "25eb2a77d0d02a3ac9ef844665ffb537",
+      "sizeBytes": 37172
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash c51b50bb8a270a31649437ab0e6691bb already exists at: pre wedding/938c8c1993a15f50083bfde93cee79dc.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\938c8c1993a15f50083bfde93cee79dc.webp",
+      "relSourcePath": "pre wedding/938c8c1993a15f50083bfde93cee79dc.webp",
+      "relDestPath": "pre wedding/938c8c1993a15f50083bfde93cee79dc.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\938c8c1993a15f50083bfde93cee79dc.webp",
+      "md5": "c51b50bb8a270a31649437ab0e6691bb",
+      "sizeBytes": 31102
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash c3c6f194663d6f292250a25b88b5f7e7 already exists at: pre wedding/9b6197f14a2732209366a1d1c71a97a9.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\9b6197f14a2732209366a1d1c71a97a9.webp",
+      "relSourcePath": "pre wedding/9b6197f14a2732209366a1d1c71a97a9.webp",
+      "relDestPath": "pre wedding/9b6197f14a2732209366a1d1c71a97a9.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\9b6197f14a2732209366a1d1c71a97a9.webp",
+      "md5": "c3c6f194663d6f292250a25b88b5f7e7",
+      "sizeBytes": 146640
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 785348814d0e62731304f3b84d4c97d0 already exists at: pre wedding/a0c9be97d954d71adee43c304d9b334d.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\a0c9be97d954d71adee43c304d9b334d.webp",
+      "relSourcePath": "pre wedding/a0c9be97d954d71adee43c304d9b334d.webp",
+      "relDestPath": "pre wedding/a0c9be97d954d71adee43c304d9b334d.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\a0c9be97d954d71adee43c304d9b334d.webp",
+      "md5": "785348814d0e62731304f3b84d4c97d0",
+      "sizeBytes": 47026
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 54364ec86307c111099ceccd82cf8893 already exists at: pre wedding/a305318be5cb824d9809c7fbfb6ce800.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\a305318be5cb824d9809c7fbfb6ce800.webp",
+      "relSourcePath": "pre wedding/a305318be5cb824d9809c7fbfb6ce800.webp",
+      "relDestPath": "pre wedding/a305318be5cb824d9809c7fbfb6ce800.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\a305318be5cb824d9809c7fbfb6ce800.webp",
+      "md5": "54364ec86307c111099ceccd82cf8893",
+      "sizeBytes": 50216
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash afecf2cb573cdb725d9f1106649fb48e already exists at: pre wedding/b5c2b75c601a51e28c0159b45b432a8f.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\b5c2b75c601a51e28c0159b45b432a8f.webp",
+      "relSourcePath": "pre wedding/b5c2b75c601a51e28c0159b45b432a8f.webp",
+      "relDestPath": "pre wedding/b5c2b75c601a51e28c0159b45b432a8f.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\b5c2b75c601a51e28c0159b45b432a8f.webp",
+      "md5": "afecf2cb573cdb725d9f1106649fb48e",
+      "sizeBytes": 56250
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 9cbca681845022b5311ab35905a01202 already exists at: pre wedding/b8b069c6ea996eb5e9f89a0801b8df23.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\b8b069c6ea996eb5e9f89a0801b8df23.webp",
+      "relSourcePath": "pre wedding/b8b069c6ea996eb5e9f89a0801b8df23.webp",
+      "relDestPath": "pre wedding/b8b069c6ea996eb5e9f89a0801b8df23.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\b8b069c6ea996eb5e9f89a0801b8df23.webp",
+      "md5": "9cbca681845022b5311ab35905a01202",
+      "sizeBytes": 63638
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 3d7bb2b062c6cd7a8dcb95577d7b4c55 already exists at: pre wedding/ba4d6b1fa84809940476192900f6b17c.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\ba4d6b1fa84809940476192900f6b17c.webp",
+      "relSourcePath": "pre wedding/ba4d6b1fa84809940476192900f6b17c.webp",
+      "relDestPath": "pre wedding/ba4d6b1fa84809940476192900f6b17c.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\ba4d6b1fa84809940476192900f6b17c.webp",
+      "md5": "3d7bb2b062c6cd7a8dcb95577d7b4c55",
+      "sizeBytes": 68472
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 4baae9c6436a656d9ab56c9538753431 already exists at: pre wedding/c6d9f900bad2e08e6e14abe88f9d43b6.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\c6d9f900bad2e08e6e14abe88f9d43b6.webp",
+      "relSourcePath": "pre wedding/c6d9f900bad2e08e6e14abe88f9d43b6.webp",
+      "relDestPath": "pre wedding/c6d9f900bad2e08e6e14abe88f9d43b6.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\c6d9f900bad2e08e6e14abe88f9d43b6.webp",
+      "md5": "4baae9c6436a656d9ab56c9538753431",
+      "sizeBytes": 28022
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 524f42e18cfced0ec00858cbd29515e7 already exists at: pre wedding/d15527a1f48b308eefabcc65eb6f106e.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\d15527a1f48b308eefabcc65eb6f106e.webp",
+      "relSourcePath": "pre wedding/d15527a1f48b308eefabcc65eb6f106e.webp",
+      "relDestPath": "pre wedding/d15527a1f48b308eefabcc65eb6f106e.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\d15527a1f48b308eefabcc65eb6f106e.webp",
+      "md5": "524f42e18cfced0ec00858cbd29515e7",
+      "sizeBytes": 31790
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 5ad0b09a4e957f2979bb9d7c18200d31 already exists at: pre wedding/dd842af27ce3a1cdc8593ab80d6fe382.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\dd842af27ce3a1cdc8593ab80d6fe382.webp",
+      "relSourcePath": "pre wedding/dd842af27ce3a1cdc8593ab80d6fe382.webp",
+      "relDestPath": "pre wedding/dd842af27ce3a1cdc8593ab80d6fe382.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\dd842af27ce3a1cdc8593ab80d6fe382.webp",
+      "md5": "5ad0b09a4e957f2979bb9d7c18200d31",
+      "sizeBytes": 46652
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash b3772df2ad1d4f554715d043bbd8efe3 already exists at: pre wedding/de75864e2003135e89f0c13d9583b990.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\de75864e2003135e89f0c13d9583b990.webp",
+      "relSourcePath": "pre wedding/de75864e2003135e89f0c13d9583b990.webp",
+      "relDestPath": "pre wedding/de75864e2003135e89f0c13d9583b990.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\de75864e2003135e89f0c13d9583b990.webp",
+      "md5": "b3772df2ad1d4f554715d043bbd8efe3",
+      "sizeBytes": 32760
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 3b0522efda95a75062b5b6d5ae90e4ad already exists at: pre wedding/dff5f8b004938556bb2eeb0c2569e1f1.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\dff5f8b004938556bb2eeb0c2569e1f1.webp",
+      "relSourcePath": "pre wedding/dff5f8b004938556bb2eeb0c2569e1f1.webp",
+      "relDestPath": "pre wedding/dff5f8b004938556bb2eeb0c2569e1f1.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\dff5f8b004938556bb2eeb0c2569e1f1.webp",
+      "md5": "3b0522efda95a75062b5b6d5ae90e4ad",
+      "sizeBytes": 67374
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash c9cda301e67a17d49f648031b2441705 already exists at: pre wedding/e20798ecd765d1f5c0934f8826587166.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\e20798ecd765d1f5c0934f8826587166.webp",
+      "relSourcePath": "pre wedding/e20798ecd765d1f5c0934f8826587166.webp",
+      "relDestPath": "pre wedding/e20798ecd765d1f5c0934f8826587166.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\e20798ecd765d1f5c0934f8826587166.webp",
+      "md5": "c9cda301e67a17d49f648031b2441705",
+      "sizeBytes": 38822
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash b16e00e1b6ea8700cb96d92956a99db9 already exists at: pre wedding/e221e37623896202a2f1edb4e0dffeaf.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\e221e37623896202a2f1edb4e0dffeaf.webp",
+      "relSourcePath": "pre wedding/e221e37623896202a2f1edb4e0dffeaf.webp",
+      "relDestPath": "pre wedding/e221e37623896202a2f1edb4e0dffeaf.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\e221e37623896202a2f1edb4e0dffeaf.webp",
+      "md5": "b16e00e1b6ea8700cb96d92956a99db9",
+      "sizeBytes": 30022
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash e012e2af31903782a4882c978de0488c already exists at: pre wedding/e4c8628a79b3659b4cc58a30625e868a.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\e4c8628a79b3659b4cc58a30625e868a.webp",
+      "relSourcePath": "pre wedding/e4c8628a79b3659b4cc58a30625e868a.webp",
+      "relDestPath": "pre wedding/e4c8628a79b3659b4cc58a30625e868a.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\e4c8628a79b3659b4cc58a30625e868a.webp",
+      "md5": "e012e2af31903782a4882c978de0488c",
+      "sizeBytes": 38784
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 73f5b5f8edb6fa70799fe73926bf4fc7 already exists at: pre wedding/e82c3c2ff5e91baaf87b900a302c3c29.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\e82c3c2ff5e91baaf87b900a302c3c29.webp",
+      "relSourcePath": "pre wedding/e82c3c2ff5e91baaf87b900a302c3c29.webp",
+      "relDestPath": "pre wedding/e82c3c2ff5e91baaf87b900a302c3c29.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\e82c3c2ff5e91baaf87b900a302c3c29.webp",
+      "md5": "73f5b5f8edb6fa70799fe73926bf4fc7",
+      "sizeBytes": 65732
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash d31ddb8627430b0e6d82de0043fb9613 already exists at: pre wedding/ef0c5c970be61aa4cb244e79ef03cb67.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\ef0c5c970be61aa4cb244e79ef03cb67.webp",
+      "relSourcePath": "pre wedding/ef0c5c970be61aa4cb244e79ef03cb67.webp",
+      "relDestPath": "pre wedding/ef0c5c970be61aa4cb244e79ef03cb67.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\ef0c5c970be61aa4cb244e79ef03cb67.webp",
+      "md5": "d31ddb8627430b0e6d82de0043fb9613",
+      "sizeBytes": 46606
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 5fa59c8a1d58b9a99202b12c73555c31 already exists at: pre wedding/f00fb66013401758c54cf7e519f7c636.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\f00fb66013401758c54cf7e519f7c636.webp",
+      "relSourcePath": "pre wedding/f00fb66013401758c54cf7e519f7c636.webp",
+      "relDestPath": "pre wedding/f00fb66013401758c54cf7e519f7c636.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\f00fb66013401758c54cf7e519f7c636.webp",
+      "md5": "5fa59c8a1d58b9a99202b12c73555c31",
+      "sizeBytes": 28424
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 176b6f55519f831962a7c253fc6fb3fd already exists at: pre wedding/f58046a93e72ff6b9b3acd655aee7b90.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\f58046a93e72ff6b9b3acd655aee7b90.webp",
+      "relSourcePath": "pre wedding/f58046a93e72ff6b9b3acd655aee7b90.webp",
+      "relDestPath": "pre wedding/f58046a93e72ff6b9b3acd655aee7b90.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\f58046a93e72ff6b9b3acd655aee7b90.webp",
+      "md5": "176b6f55519f831962a7c253fc6fb3fd",
+      "sizeBytes": 38170
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash b38d49a11344cbcdcb0491665a9974e8 already exists at: pre wedding/f79263a65556eeff18629f7badd8046d.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\f79263a65556eeff18629f7badd8046d.webp",
+      "relSourcePath": "pre wedding/f79263a65556eeff18629f7badd8046d.webp",
+      "relDestPath": "pre wedding/f79263a65556eeff18629f7badd8046d.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\f79263a65556eeff18629f7badd8046d.webp",
+      "md5": "b38d49a11344cbcdcb0491665a9974e8",
+      "sizeBytes": 64410
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 233184cd4d7803de240da667e109adce already exists at: pre wedding/fbdccfa67c17cd55b51b3bada4eb16ab.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\pre wedding\\fbdccfa67c17cd55b51b3bada4eb16ab.webp",
+      "relSourcePath": "pre wedding/fbdccfa67c17cd55b51b3bada4eb16ab.webp",
+      "relDestPath": "pre wedding/fbdccfa67c17cd55b51b3bada4eb16ab.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\pre wedding\\fbdccfa67c17cd55b51b3bada4eb16ab.webp",
+      "md5": "233184cd4d7803de240da667e109adce",
+      "sizeBytes": 36784
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash b9afa2a2b4306c1188be4f2c4ffecd4c already exists at: weddings/IMG_4719.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\GHANA\\IMG_4719.webp",
+      "relSourcePath": "weddings/GHANA/IMG_4719.webp",
+      "relDestPath": "weddings/IMG_4719.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\IMG_4719.webp",
+      "md5": "b9afa2a2b4306c1188be4f2c4ffecd4c",
+      "sizeBytes": 245812
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 35eb0a499292bc41881aaefdc843b01e already exists at: weddings/IMG_4720.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\GHANA\\IMG_4720.webp",
+      "relSourcePath": "weddings/GHANA/IMG_4720.webp",
+      "relDestPath": "weddings/IMG_4720.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\IMG_4720.webp",
+      "md5": "35eb0a499292bc41881aaefdc843b01e",
+      "sizeBytes": 339358
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 0c5dd7ced2a765fe55a39870fd637ac5 already exists at: weddings/IMG_4721.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\GHANA\\IMG_4721.webp",
+      "relSourcePath": "weddings/GHANA/IMG_4721.webp",
+      "relDestPath": "weddings/IMG_4721.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\IMG_4721.webp",
+      "md5": "0c5dd7ced2a765fe55a39870fd637ac5",
+      "sizeBytes": 128562
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 22b6e4587c75978b2458cee2e6f26732 already exists at: weddings/IMG_4722.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\GHANA\\IMG_4722.webp",
+      "relSourcePath": "weddings/GHANA/IMG_4722.webp",
+      "relDestPath": "weddings/IMG_4722.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\IMG_4722.webp",
+      "md5": "22b6e4587c75978b2458cee2e6f26732",
+      "sizeBytes": 296122
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 4dabb73e6dd7e9bdcb595d6a4ff26d72 already exists at: weddings/IMG_4723.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\GHANA\\IMG_4723.webp",
+      "relSourcePath": "weddings/GHANA/IMG_4723.webp",
+      "relDestPath": "weddings/IMG_4723.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\IMG_4723.webp",
+      "md5": "4dabb73e6dd7e9bdcb595d6a4ff26d72",
+      "sizeBytes": 286516
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 045d5938463c51192b6abd02679af6bb already exists at: weddings/IMG_4724.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\GHANA\\IMG_4724.webp",
+      "relSourcePath": "weddings/GHANA/IMG_4724.webp",
+      "relDestPath": "weddings/IMG_4724.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\IMG_4724.webp",
+      "md5": "045d5938463c51192b6abd02679af6bb",
+      "sizeBytes": 347870
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash bb8f96e5ecdd21532afaca51b5260b68 already exists at: weddings/IMG_4725.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\GHANA\\IMG_4725.webp",
+      "relSourcePath": "weddings/GHANA/IMG_4725.webp",
+      "relDestPath": "weddings/IMG_4725.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\IMG_4725.webp",
+      "md5": "bb8f96e5ecdd21532afaca51b5260b68",
+      "sizeBytes": 219320
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash fc7c89797dff333207b67e6ffb47d38d already exists at: weddings/IMG_4726.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\GHANA\\IMG_4726.webp",
+      "relSourcePath": "weddings/GHANA/IMG_4726.webp",
+      "relDestPath": "weddings/IMG_4726.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\IMG_4726.webp",
+      "md5": "fc7c89797dff333207b67e6ffb47d38d",
+      "sizeBytes": 144976
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 74f60b550ce48382ca08b2fbcaeffd80 already exists at: weddings/IMG_4727.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\GHANA\\IMG_4727.webp",
+      "relSourcePath": "weddings/GHANA/IMG_4727.webp",
+      "relDestPath": "weddings/IMG_4727.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\IMG_4727.webp",
+      "md5": "74f60b550ce48382ca08b2fbcaeffd80",
+      "sizeBytes": 620258
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash b42cc3a7558fe8dc96eae18e20e11cb3 already exists at: weddings/IMG_4729.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\GHANA\\IMG_4729.webp",
+      "relSourcePath": "weddings/GHANA/IMG_4729.webp",
+      "relDestPath": "weddings/IMG_4729.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\IMG_4729.webp",
+      "md5": "b42cc3a7558fe8dc96eae18e20e11cb3",
+      "sizeBytes": 86660
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 9023e731895f2e49f8bff47f35f73ca7 already exists at: weddings/IMG_4730.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\GHANA\\IMG_4730.webp",
+      "relSourcePath": "weddings/GHANA/IMG_4730.webp",
+      "relDestPath": "weddings/IMG_4730.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\IMG_4730.webp",
+      "md5": "9023e731895f2e49f8bff47f35f73ca7",
+      "sizeBytes": 155426
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash f94b0dafe5231b9d6fa36ad277549f93 already exists at: weddings/IMG_4731.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\GHANA\\IMG_4731.webp",
+      "relSourcePath": "weddings/GHANA/IMG_4731.webp",
+      "relDestPath": "weddings/IMG_4731.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\IMG_4731.webp",
+      "md5": "f94b0dafe5231b9d6fa36ad277549f93",
+      "sizeBytes": 163962
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 095d186db0e9b9ad2372046d08740f4e already exists at: weddings/IMG_4732.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\GHANA\\IMG_4732.webp",
+      "relSourcePath": "weddings/GHANA/IMG_4732.webp",
+      "relDestPath": "weddings/IMG_4732.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\IMG_4732.webp",
+      "md5": "095d186db0e9b9ad2372046d08740f4e",
+      "sizeBytes": 231638
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 6925c7d8b43a445be03d7179968ca483 already exists at: weddings/IMG_4733.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\GHANA\\IMG_4733.webp",
+      "relSourcePath": "weddings/GHANA/IMG_4733.webp",
+      "relDestPath": "weddings/IMG_4733.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\IMG_4733.webp",
+      "md5": "6925c7d8b43a445be03d7179968ca483",
+      "sizeBytes": 120640
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash d84507df74002194389abebeea6be9b0 already exists at: weddings/IMG_4734.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\GHANA\\IMG_4734.webp",
+      "relSourcePath": "weddings/GHANA/IMG_4734.webp",
+      "relDestPath": "weddings/IMG_4734.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\IMG_4734.webp",
+      "md5": "d84507df74002194389abebeea6be9b0",
+      "sizeBytes": 311056
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 3941e3e0ad353d04febea8965c31e4ac already exists at: weddings/IMG_4735.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\GHANA\\IMG_4735.webp",
+      "relSourcePath": "weddings/GHANA/IMG_4735.webp",
+      "relDestPath": "weddings/IMG_4735.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\IMG_4735.webp",
+      "md5": "3941e3e0ad353d04febea8965c31e4ac",
+      "sizeBytes": 354608
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash eff7240f203c6229f69c92ea00bbcf7f already exists at: weddings/IMG_4736.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\GHANA\\IMG_4736.webp",
+      "relSourcePath": "weddings/GHANA/IMG_4736.webp",
+      "relDestPath": "weddings/IMG_4736.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\IMG_4736.webp",
+      "md5": "eff7240f203c6229f69c92ea00bbcf7f",
+      "sizeBytes": 298198
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 36ac474fc8e0ef0aae61b5d019972a8a already exists at: weddings/IMG_4737.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\GHANA\\IMG_4737.webp",
+      "relSourcePath": "weddings/GHANA/IMG_4737.webp",
+      "relDestPath": "weddings/IMG_4737.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\IMG_4737.webp",
+      "md5": "36ac474fc8e0ef0aae61b5d019972a8a",
+      "sizeBytes": 227156
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 6365c0bbada8562d8a5dfddbd4bac531 already exists at: weddings/IMG_4738.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\GHANA\\IMG_4738.webp",
+      "relSourcePath": "weddings/GHANA/IMG_4738.webp",
+      "relDestPath": "weddings/IMG_4738.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\IMG_4738.webp",
+      "md5": "6365c0bbada8562d8a5dfddbd4bac531",
+      "sizeBytes": 213850
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash bad17de6aae3477975dcd378151f6f7d already exists at: weddings/IMG_4739.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\GHANA\\IMG_4739.webp",
+      "relSourcePath": "weddings/GHANA/IMG_4739.webp",
+      "relDestPath": "weddings/IMG_4739.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\IMG_4739.webp",
+      "md5": "bad17de6aae3477975dcd378151f6f7d",
+      "sizeBytes": 295218
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 0ef01fe494ec4124e13ad7aa8f304973 already exists at: weddings/IMG_4740.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\GHANA\\IMG_4740.webp",
+      "relSourcePath": "weddings/GHANA/IMG_4740.webp",
+      "relDestPath": "weddings/IMG_4740.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\IMG_4740.webp",
+      "md5": "0ef01fe494ec4124e13ad7aa8f304973",
+      "sizeBytes": 163126
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash f1385127dcefcb749ce4ca40f733ef31 already exists at: weddings/IMG_4741.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\GHANA\\IMG_4741.webp",
+      "relSourcePath": "weddings/GHANA/IMG_4741.webp",
+      "relDestPath": "weddings/IMG_4741.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\IMG_4741.webp",
+      "md5": "f1385127dcefcb749ce4ca40f733ef31",
+      "sizeBytes": 160100
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 3bc3d75730563408cc084c8dee3e1931 already exists at: weddings/IMG_4769.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\GHANA\\IMG_4769.webp",
+      "relSourcePath": "weddings/GHANA/IMG_4769.webp",
+      "relDestPath": "weddings/IMG_4769.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\IMG_4769.webp",
+      "md5": "3bc3d75730563408cc084c8dee3e1931",
+      "sizeBytes": 439714
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 8ca65cc46390c10933741070415dfee8 already exists at: weddings/IMG_4770.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\GHANA\\IMG_4770.webp",
+      "relSourcePath": "weddings/GHANA/IMG_4770.webp",
+      "relDestPath": "weddings/IMG_4770.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\IMG_4770.webp",
+      "md5": "8ca65cc46390c10933741070415dfee8",
+      "sizeBytes": 439826
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 43e72478ccf9543a7f172f40ff1e5821 already exists at: weddings/IMG_4771.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\GHANA\\IMG_4771.webp",
+      "relSourcePath": "weddings/GHANA/IMG_4771.webp",
+      "relDestPath": "weddings/IMG_4771.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\IMG_4771.webp",
+      "md5": "43e72478ccf9543a7f172f40ff1e5821",
+      "sizeBytes": 415318
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 8395a78789b5b06082c9a724ecf7617d already exists at: weddings/IMG_4772.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\GHANA\\IMG_4772.webp",
+      "relSourcePath": "weddings/GHANA/IMG_4772.webp",
+      "relDestPath": "weddings/IMG_4772.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\IMG_4772.webp",
+      "md5": "8395a78789b5b06082c9a724ecf7617d",
+      "sizeBytes": 384638
+    },
+    {
+      "status": "exact_duplicate",
+      "note": "Hash 60cb68e4d74855fca0b516bd62a574af already exists at: weddings/IMG_4774.webp",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\GHANA\\IMG_4774.webp",
+      "relSourcePath": "weddings/GHANA/IMG_4774.webp",
+      "relDestPath": "weddings/IMG_4774.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\IMG_4774.webp",
+      "md5": "60cb68e4d74855fca0b516bd62a574af",
+      "sizeBytes": 346416
+    },
+    {
+      "status": "new_unique",
+      "note": "",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.02.webp",
+      "relSourcePath": "weddings/NIGERIA/Anita-Emmanuel-BAE2020-BellaNaija-Weddings.02.webp",
+      "relDestPath": "weddings/nigeria/Anita-Emmanuel-BAE2020-BellaNaija-Weddings.02.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\nigeria\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.02.webp",
+      "md5": "04adb102f278d4237b16c7f18edd321d",
+      "sizeBytes": 61268
+    },
+    {
+      "status": "new_unique",
+      "note": "",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.05.webp",
+      "relSourcePath": "weddings/NIGERIA/Anita-Emmanuel-BAE2020-BellaNaija-Weddings.05.webp",
+      "relDestPath": "weddings/nigeria/Anita-Emmanuel-BAE2020-BellaNaija-Weddings.05.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\nigeria\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.05.webp",
+      "md5": "ebda1d07b3969d2da64cf1c41f79a146",
+      "sizeBytes": 59986
+    },
+    {
+      "status": "new_unique",
+      "note": "",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.11.webp",
+      "relSourcePath": "weddings/NIGERIA/Anita-Emmanuel-BAE2020-BellaNaija-Weddings.11.webp",
+      "relDestPath": "weddings/nigeria/Anita-Emmanuel-BAE2020-BellaNaija-Weddings.11.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\nigeria\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.11.webp",
+      "md5": "90c405292711b11423a6a8be7c079995",
+      "sizeBytes": 100848
+    },
+    {
+      "status": "new_unique",
+      "note": "",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.13.webp",
+      "relSourcePath": "weddings/NIGERIA/Anita-Emmanuel-BAE2020-BellaNaija-Weddings.13.webp",
+      "relDestPath": "weddings/nigeria/Anita-Emmanuel-BAE2020-BellaNaija-Weddings.13.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\nigeria\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.13.webp",
+      "md5": "52b6ed7fb4223e4b3f543b1516f896b1",
+      "sizeBytes": 94328
+    },
+    {
+      "status": "new_unique",
+      "note": "",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.15.webp",
+      "relSourcePath": "weddings/NIGERIA/Anita-Emmanuel-BAE2020-BellaNaija-Weddings.15.webp",
+      "relDestPath": "weddings/nigeria/Anita-Emmanuel-BAE2020-BellaNaija-Weddings.15.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\nigeria\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.15.webp",
+      "md5": "e2da280bba16e2c65b1a0449499f1f2e",
+      "sizeBytes": 103266
+    },
+    {
+      "status": "new_unique",
+      "note": "",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.17.webp",
+      "relSourcePath": "weddings/NIGERIA/Anita-Emmanuel-BAE2020-BellaNaija-Weddings.17.webp",
+      "relDestPath": "weddings/nigeria/Anita-Emmanuel-BAE2020-BellaNaija-Weddings.17.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\nigeria\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.17.webp",
+      "md5": "860530d706679bf84e693231ce83ed36",
+      "sizeBytes": 63044
+    },
+    {
+      "status": "new_unique",
+      "note": "",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.22.webp",
+      "relSourcePath": "weddings/NIGERIA/Anita-Emmanuel-BAE2020-BellaNaija-Weddings.22.webp",
+      "relDestPath": "weddings/nigeria/Anita-Emmanuel-BAE2020-BellaNaija-Weddings.22.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\nigeria\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.22.webp",
+      "md5": "e4fe050c22b87c32c9bce5f103a273e4",
+      "sizeBytes": 89386
+    },
+    {
+      "status": "new_unique",
+      "note": "",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.24.webp",
+      "relSourcePath": "weddings/NIGERIA/Anita-Emmanuel-BAE2020-BellaNaija-Weddings.24.webp",
+      "relDestPath": "weddings/nigeria/Anita-Emmanuel-BAE2020-BellaNaija-Weddings.24.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\nigeria\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.24.webp",
+      "md5": "9f369ec2a08d4c2d9a8104213462a988",
+      "sizeBytes": 79342
+    },
+    {
+      "status": "new_unique",
+      "note": "",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.37.webp",
+      "relSourcePath": "weddings/NIGERIA/Anita-Emmanuel-BAE2020-BellaNaija-Weddings.37.webp",
+      "relDestPath": "weddings/nigeria/Anita-Emmanuel-BAE2020-BellaNaija-Weddings.37.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\nigeria\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.37.webp",
+      "md5": "4e088fb337d1174ca67a4b855a89f926",
+      "sizeBytes": 54808
+    },
+    {
+      "status": "new_unique",
+      "note": "",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.43.webp",
+      "relSourcePath": "weddings/NIGERIA/Anita-Emmanuel-BAE2020-BellaNaija-Weddings.43.webp",
+      "relDestPath": "weddings/nigeria/Anita-Emmanuel-BAE2020-BellaNaija-Weddings.43.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\nigeria\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.43.webp",
+      "md5": "72ce8179a59df4cb1459a750275db869",
+      "sizeBytes": 117640
+    },
+    {
+      "status": "new_unique",
+      "note": "",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.45.webp",
+      "relSourcePath": "weddings/NIGERIA/Anita-Emmanuel-BAE2020-BellaNaija-Weddings.45.webp",
+      "relDestPath": "weddings/nigeria/Anita-Emmanuel-BAE2020-BellaNaija-Weddings.45.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\nigeria\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.45.webp",
+      "md5": "38bffb6cb304dc597b05c6d910e8c872",
+      "sizeBytes": 108742
+    },
+    {
+      "status": "new_unique",
+      "note": "",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.53.webp",
+      "relSourcePath": "weddings/NIGERIA/Anita-Emmanuel-BAE2020-BellaNaija-Weddings.53.webp",
+      "relDestPath": "weddings/nigeria/Anita-Emmanuel-BAE2020-BellaNaija-Weddings.53.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\nigeria\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.53.webp",
+      "md5": "7b14267a406ca85e5f5dfbdc54876c51",
+      "sizeBytes": 236740
+    },
+    {
+      "status": "new_unique",
+      "note": "",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.57.webp",
+      "relSourcePath": "weddings/NIGERIA/Anita-Emmanuel-BAE2020-BellaNaija-Weddings.57.webp",
+      "relDestPath": "weddings/nigeria/Anita-Emmanuel-BAE2020-BellaNaija-Weddings.57.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\nigeria\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.57.webp",
+      "md5": "0ec1ac6ac819dc35852b669ce59a6a14",
+      "sizeBytes": 85224
+    },
+    {
+      "status": "new_unique",
+      "note": "",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.59-1080x1493.webp",
+      "relSourcePath": "weddings/NIGERIA/Anita-Emmanuel-BAE2020-BellaNaija-Weddings.59-1080x1493.webp",
+      "relDestPath": "weddings/nigeria/Anita-Emmanuel-BAE2020-BellaNaija-Weddings.59-1080x1493.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\nigeria\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.59-1080x1493.webp",
+      "md5": "5daaad671b81aadbc9ac708414309a00",
+      "sizeBytes": 80576
+    },
+    {
+      "status": "new_unique",
+      "note": "",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.63.webp",
+      "relSourcePath": "weddings/NIGERIA/Anita-Emmanuel-BAE2020-BellaNaija-Weddings.63.webp",
+      "relDestPath": "weddings/nigeria/Anita-Emmanuel-BAE2020-BellaNaija-Weddings.63.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\nigeria\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.63.webp",
+      "md5": "fcb0701ccb0201b2c35bf2c1e50195eb",
+      "sizeBytes": 375332
+    },
+    {
+      "status": "new_unique",
+      "note": "",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.64.webp",
+      "relSourcePath": "weddings/NIGERIA/Anita-Emmanuel-BAE2020-BellaNaija-Weddings.64.webp",
+      "relDestPath": "weddings/nigeria/Anita-Emmanuel-BAE2020-BellaNaija-Weddings.64.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\nigeria\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.64.webp",
+      "md5": "82b437550142bedc5e563efc0692d3d1",
+      "sizeBytes": 108830
+    },
+    {
+      "status": "new_unique",
+      "note": "",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.66.webp",
+      "relSourcePath": "weddings/NIGERIA/Anita-Emmanuel-BAE2020-BellaNaija-Weddings.66.webp",
+      "relDestPath": "weddings/nigeria/Anita-Emmanuel-BAE2020-BellaNaija-Weddings.66.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\nigeria\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.66.webp",
+      "md5": "4b9ac9485eb3c6526ff5d2e1c622bed3",
+      "sizeBytes": 91860
+    },
+    {
+      "status": "new_unique",
+      "note": "",
+      "sourcePath": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.69.webp",
+      "relSourcePath": "weddings/NIGERIA/Anita-Emmanuel-BAE2020-BellaNaija-Weddings.69.webp",
+      "relDestPath": "weddings/nigeria/Anita-Emmanuel-BAE2020-BellaNaija-Weddings.69.webp",
+      "destAbsolutePath": "C:\\Users\\Accounts\\Documents\\SnatPhotography\\public\\images\\weddings\\nigeria\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.69.webp",
+      "md5": "f8af4527df8eb17d18c381a2d1c3a4f6",
+      "sizeBytes": 109882
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+
+── SNAT New Photos — WebP Conversion
+   Source      : C:\Users\Accounts\Documents\SNAT-New-Photos
+   Output      : C:\Users\Accounts\Documents\SNAT-WebP-Converted
+   Quality     : 82
+   Max width   : 2400px
+
+   Files to convert : 221
+   Already WebP     : 9 (skipped)
+   Unsupported      : 0 (skipped)
+
+Starting conversion...
+
+  SKIP (exists) \couple shoot\012fc36193825f69b455f693ed2721c9.jpg
+  SKIP (exists) \couple shoot\324f7f75bc2516d6518d0c37ec40c170.jpg
+  SKIP (exists) \couple shoot\3b0a622fb64c8afaf43c06b199ff332f.jpg
+  SKIP (exists) \couple shoot\3c1cc97974502f57dd902e5a1aedb128.jpg
+  SKIP (exists) \couple shoot\436e5d91a37387770c453f7a30a4bc64.jpg
+  SKIP (exists) \couple shoot\4fe0bd362a2071f0de1907ac2368920a.jpg
+  SKIP (exists) \couple shoot\5a310652918616f2acd4d9d1cf5d0bdd.jpg
+  SKIP (exists) \couple shoot\5cabe1780c547622136a4a879819a450.jpg
+  SKIP (exists) \couple shoot\82919791a2c190a789967e41103ad343.jpg
+  SKIP (exists) \couple shoot\86e00f856f938c2b268d0b1d83ab7bfd.jpg
+  SKIP (exists) \couple shoot\89b158cbc4d924793f6b6227a07be652.jpg
+  SKIP (exists) \couple shoot\8c141401b3616c15bb4361f76710aaca.jpg
+  SKIP (exists) \couple shoot\91c5bc02b8817120b71f0548607d5f84.jpg
+  SKIP (exists) \couple shoot\9701932ce5ec19a79a8555a6c9751b57.jpg
+  SKIP (exists) \couple shoot\97fc12f7e096e2e514d48e3a4a6921df.jpg
+  SKIP (exists) \couple shoot\9b94086930d47b980747cd60f8cbb35b.jpg
+  SKIP (exists) \couple shoot\a1a1ef78c71b62ed67fc80ea3f3e4c2e.jpg
+  SKIP (exists) \couple shoot\a30a36598116836ee742f1b01858fc71.jpg
+  SKIP (exists) \couple shoot\a628a25d121d1c9eca3f987997bc59ab.jpg
+  SKIP (exists) \couple shoot\b13180a936dc9b4556e50aa6c6e8273c.jpg
+  SKIP (exists) \couple shoot\b690f653fdce0477916c43078a6653b7.jpg
+  SKIP (exists) \couple shoot\bbea0a1721299850852d364a4e5249ad.jpg
+  SKIP (exists) \couple shoot\cae257a161e0fb0013dc7aefca12cdff.jpg
+  SKIP (exists) \couple shoot\d0afb3e25ee3cda7b8e9111df93c46d9.jpg
+  SKIP (exists) \couple shoot\d14ddb90529a53298eb2ad6abf5b0b23.jpg
+  SKIP (exists) \couple shoot\d18115382a38a22a9dcea95a5c6ae50b.jpg
+  SKIP (exists) \couple shoot\de7eaf1202be921924c20c3e2aca6489.jpg
+  SKIP (exists) \couple shoot\e1a390cdcf0473a7abe85de4850e78fc.jpg
+  SKIP (exists) \couple shoot\f8080e750fd7284e622f8a097a1264b1.jpg
+  SKIP (exists) \couple shoot\fa0ff224ffc5d2d6de8b166793238ab4.jpg
+  SKIP (exists) \couple shoot\ffb59aff5fb47bf71c0ac7fc18aab3db.jpg
+  SKIP (exists) \couple shoot\IMG_4091.jpg
+  SKIP (exists) \couple shoot\IMG_4092 .jpg
+  SKIP (exists) \couple shoot\IMG_4093 .jpg
+  SKIP (exists) \couple shoot\IMG_4094 .jpg
+  SKIP (exists) \couple shoot\IMG_9530-1.jpg
+  SKIP (exists) \couple shoot\IMG_9532-1.jpg
+  SKIP (exists) \couple shoot\IMG_9541-1.jpg
+  SKIP (exists) \couple shoot\IMG_9542-1.jpg
+  SKIP (exists) \couple shoot\IMG_9543-1.jpg
+  SKIP (exists) \couple shoot\IMG_9546-1.jpg
+  SKIP (exists) \couple shoot\IMG_9548-1.jpg
+  SKIP (exists) \couple shoot\IMG_9551.jpg
+  SKIP (exists) \couple shoot\IMG_9552-3.jpg
+  SKIP (exists) \Family\038e650326d73d7d06226cbd9405a185.jpg
+  SKIP (exists) \Family\08709fe38498765a9c27085f211e5d1e.jpg
+  SKIP (exists) \Family\0e383830beb863c4f7d3f5032be6987e.jpg
+  SKIP (exists) \Family\1b8165f71f70d6bb46d97df9a0cfb017.jpg
+  SKIP (exists) \Family\2f45956a85c5cb56cfee3e8dcd8a6a47.jpg
+  SKIP (exists) \Family\33d9c35d8da7bddc8e24824a508c39c3.jpg
+  SKIP (exists) \Family\3584240e145551fa909cadf5d1577703.jpg
+  SKIP (exists) \Family\3cc5026758416a1db2550a49b8165098.jpg
+  SKIP (exists) \Family\408c9669083855fa0a81eb0c091ebe5e.jpg
+  SKIP (exists) \Family\40c163b59c11476a776483e82b98a53b.jpg
+  SKIP (exists) \Family\41610f4d9a3ed862600d25363f62a8e7.jpg
+  SKIP (exists) \Family\4563d29f0c3409ab969213277912d566.jpg
+  SKIP (exists) \Family\4f5895348eede660030f3215d9473493.jpg
+  SKIP (exists) \Family\5d8310db992a6ac86093e18f4f83a2bf.jpg
+  SKIP (exists) \Family\6717aa26fed485ac2f03a7de809100be.jpg
+  SKIP (exists) \Family\6e49774469f1819cb519d65f904dfc5e.jpg
+  SKIP (exists) \Family\7975d46a2d66c9df66a2b19b02001853.jpg
+  SKIP (exists) \Family\7e7c042c1d9000faf9c6a33179f8a89b.jpg
+  SKIP (exists) \Family\94bfa45d4ef8ad38278925d915916d65.jpg
+  SKIP (exists) \Family\9b09124e57c8234327c658f7981200fb.jpg
+  SKIP (exists) \Family\9d155802048435ea1bd5298de4325d1f.jpg
+  SKIP (exists) \Family\a1b599d2f9dbb12316d02db680e3ce8d.jpg
+  SKIP (exists) \Family\a234a5fee871a23914deb40aa2d3ab9d.jpg
+  SKIP (exists) \Family\a4413570c248908693895b70764da5f1.jpg
+  SKIP (exists) \Family\bb46ccb475ec2f2ee513923a9b6ef017.jpg
+  SKIP (exists) \Family\bcd8d7baccba2a7400cd28cb63787530.jpg
+  SKIP (exists) \Family\c08c4f56c6505384462b88f6e8e1940f.jpg
+  SKIP (exists) \Family\cd07d19a6d61a53932e77e9345b670da.jpg
+  SKIP (exists) \Family\d4ba06647b72a4983be112409973c6af.jpg
+  SKIP (exists) \Family\d8854f13d6765e920b2d2225c2f225f9.jpg
+  SKIP (exists) \Family\d983e39db05ea03b7a7840cb21a1b276.jpg
+  SKIP (exists) \Family\debbdde47d5d42a2b072a1f8a1bc88ea.jpg
+  SKIP (exists) \Family\e48e95d589db18cfbec23b3f86f2bd50.jpg
+  SKIP (exists) \Family\e4fc775409898f341c872abff660ea61.jpg
+  SKIP (exists) \Family\e5a2dd974bc15471b21e3ed02e4d7a91.jpg
+  SKIP (exists) \Family\eb0986d0ae8ee8ffc9995adbf0d878e6.jpg
+  SKIP (exists) \Family\ed09eb8408852dc9fbd6d40efecab786.jpg
+  SKIP (exists) \Family\ed0abc8c71053a4bd590652ba6ca4857.jpg
+  SKIP (exists) \Family\f4970060c7fb3acf18c7f320449201d1.jpg
+  SKIP (exists) \Family\fad21f43fe4161a7159a0400e246e261.jpg
+  SKIP (exists) \portraits\1.jpg
+  SKIP (exists) \portraits\2.jpg
+  SKIP (exists) \portraits\2N6A9630.jpg
+  SKIP (exists) \portraits\2N6A9632.jpg
+  OK  \portraits\2N6A9633.jpg  11359KB → 699KB  (-93.8%) [resized 3835→2400px]
+  SKIP (exists) \portraits\3.jpg
+  SKIP (exists) \portraits\4.jpg
+  SKIP (exists) \portraits\CV1BNH.jpg
+  SKIP (exists) \portraits\CV1G.jpg
+  OK  \portraits\IMG_8923.jpg  2334KB → 304KB  (-87.0%)
+  OK  \portraits\IMG_8933.jpg  3163KB → 764KB  (-75.8%)
+  SKIP (exists) \portraits\Look 1__Excerpts from fashion work for @divine_mai_dinki __Photography_ @ibukunsamuell _Makeup_ @bomanthelinguist (1).jpg
+  OK  \portraits\Look 1__Excerpts from fashion work for @divine_mai_dinki __Photography_ @ibukunsamuell _Makeup_ @bomanthelinguist (2).jpg  76KB → 58KB  (-23.7%)
+  OK  \portraits\Look 1__Excerpts from fashion work for @divine_mai_dinki __Photography_ @ibukunsamuell _Makeup_ @bomanthelinguist (3).jpg  50KB → 27KB  (-46.7%)
+  OK  \portraits\Look 1__Excerpts from fashion work for @divine_mai_dinki __Photography_ @ibukunsamuell _Makeup_ @bomanthelinguist (5).jpg  38KB → 18KB  (-52.3%)
+  OK  \portraits\Look 1__Excerpts from fashion work for @divine_mai_dinki __Photography_ @ibukunsamuell _Makeup_ @bomanthelinguist.jpg  51KB → 29KB  (-42.8%)
+  OK  \portraits\snat photography   kk_18.jpg  23412KB → 861KB  (-96.3%) [resized 4541→2400px]
+  OK  \portraits\snat photography   kk_19.jpg  20815KB → 1081KB  (-94.8%) [resized 4228→2400px]
+  OK  \portraits\snat photography   kk_21.jpg  25794KB → 1037KB  (-96.0%) [resized 4565→2400px]
+  OK  \portraits\snat photography   kk_22.jpg  23618KB → 943KB  (-96.0%) [resized 4442→2400px]
+  OK  \portraits\snat photography   kk_23.jpg  23997KB → 916KB  (-96.2%) [resized 4486→2400px]
+  OK  \portraits\snat photography   kk_24.jpg  25090KB → 972KB  (-96.1%) [resized 4505→2400px]
+  OK  \portraits\snat photography   kk_25.jpg  28166KB → 1163KB  (-95.9%) [resized 4565→2400px]
+  OK  \portraits\snat photography   kk_9.jpg  22776KB → 811KB  (-96.4%) [resized 4368→2400px]
+  OK  \portraits\snat-photography_11.jpg  1720KB → 324KB  (-81.2%)
+  OK  \portraits\snat-photography_12.jpg  1157KB → 153KB  (-86.8%)
+  OK  \portraits\snat-photography_15.jpg  1358KB → 183KB  (-86.5%)
+  OK  \portraits\snat-photography_18.jpg  486KB → 145KB  (-70.1%)
+  OK  \portraits\snat-photography_9.jpg  1356KB → 178KB  (-86.9%)
+  OK  \pre wedding\0145db6adee5f5be871a5be63bbbbd06.jpg  59KB → 41KB  (-30.9%)
+  OK  \pre wedding\04e81607dc0f6e9e58a743b84bb57bd0.jpg  70KB → 47KB  (-33.0%)
+  OK  \pre wedding\0f446faf59482dcc7cb1fa01b8725843.jpg  58KB → 38KB  (-33.1%)
+  OK  \pre wedding\105284d55b73058e77a2a7872bc7a5e8.jpg  52KB → 36KB  (-31.2%)
+  OK  \pre wedding\140dd3f90b1c6c1cbac12aa45693450f.jpg  58KB → 41KB  (-28.7%)
+  OK  \pre wedding\1530b68492aa842de5466da7b683bde1.jpg  59KB → 42KB  (-28.5%)
+  OK  \pre wedding\19c1c7552a1e98ab6f0fcf5e17da4b8c.jpg  84KB → 58KB  (-31.4%)
+  OK  \pre wedding\1a1fa591dd8839ef224c230c2fcaa27f.jpg  74KB → 46KB  (-37.5%)
+  OK  \pre wedding\1e4e7f79b9bcfe249e90146c3ef530a7.jpg  95KB → 76KB  (-20.6%)
+  OK  \pre wedding\1fe282321d25947d787962b4b2d70701.jpg  96KB → 68KB  (-29.6%)
+  OK  \pre wedding\26265e8dfc0e18b39c3329c252ceca9e.jpg  59KB → 45KB  (-23.4%)
+  OK  \pre wedding\28db3c428500b2534ccf39b290a20883.jpg  45KB → 30KB  (-32.2%)
+  OK  \pre wedding\2a2b4b28695e7fa536698f04bb4edd1d.jpg  51KB → 37KB  (-28.6%)
+  OK  \pre wedding\2bb51b2016718c31faeee95e53445852.jpg  90KB → 59KB  (-34.2%)
+  OK  \pre wedding\30dfb473f5b197fb5943be166535c738.jpg  54KB → 37KB  (-30.2%)
+  OK  \pre wedding\31480e0a040501cbc0a96c43d5c9de1e.jpg  112KB → 91KB  (-18.4%)
+  OK  \pre wedding\3ae92301a8d8804a0dfacc583d62caba.jpg  64KB → 42KB  (-34.1%)
+  SKIP (exists) \pre wedding\3c2477f8c1ec352deaa3f2d323d0e44c.jpg
+  OK  \pre wedding\40f3df800e6d3692454d0ae7d39a2795.jpg  53KB → 34KB  (-35.3%)
+  OK  \pre wedding\41612b4cfced587a1f324b814507d3b0.jpg  46KB → 31KB  (-33.7%)
+  OK  \pre wedding\4365b822f0c369ede89d0a1f655b400f.jpg  64KB → 44KB  (-30.1%)
+  OK  \pre wedding\43aef320d29e66fc14bd6138e910fac4.jpg  46KB → 31KB  (-33.7%)
+  OK  \pre wedding\44da00082d7bce7a6ad046eea6399ed0.jpg  40KB → 25KB  (-37.4%)
+  OK  \pre wedding\485e6298ecd44f622f8a968a7233194f.jpg  65KB → 40KB  (-38.4%)
+  OK  \pre wedding\509e5006881c40c565c1b4ad777de1a3.jpg  52KB → 36KB  (-30.8%)
+  OK  \pre wedding\54238e097aa3c5209b1d76f463ff0149.jpg  77KB → 49KB  (-36.4%)
+  OK  \pre wedding\572dabb39072b3e69ea0745ab28bc089.jpg  67KB → 53KB  (-20.5%)
+  OK  \pre wedding\5b19439ffcb5ae7ec87c5f41f22fac37.jpg  79KB → 55KB  (-30.1%)
+  OK  \pre wedding\63dc1da4493b3b555c87b98d74b06810.jpg  109KB → 89KB  (-18.4%)
+  OK  \pre wedding\65acc673a9b24f22b9d7ca7b43ae9cd9.jpg  46KB → 30KB  (-34.5%)
+  OK  \pre wedding\6867c38cb57a406d5e78b96629d84d20.jpg  67KB → 49KB  (-27.3%)
+  OK  \pre wedding\6a690f37e02d6841082ac4dc216d0007.jpg  47KB → 30KB  (-35.8%)
+  OK  \pre wedding\6d5d71eeff0b6e69343bb67097ab3fd7.jpg  43KB → 29KB  (-31.6%)
+  OK  \pre wedding\6da7825dfa9c331f4e5b7676e229f486.jpg  51KB → 35KB  (-32.5%)
+  OK  \pre wedding\7039b22a3f627ac0ae9fff72dfa314b4.jpg  59KB → 40KB  (-31.6%)
+  OK  \pre wedding\7cc9dc6407bb84e122988d26beac0fae.jpg  60KB → 37KB  (-38.7%)
+  OK  \pre wedding\7e8da3dfe3a15d6cbc8e1fbb52a795dd.jpg  43KB → 27KB  (-38.0%)
+  OK  \pre wedding\7f7c158892968aee7309afb7fe975eff.jpg  74KB → 47KB  (-35.4%)
+  OK  \pre wedding\82047adf05e780282191310827734ee1.jpg  94KB → 66KB  (-30.3%)
+  OK  \pre wedding\82e92f6b8dcc3e876881096549b6ebfa.jpg  29KB → 18KB  (-39.3%)
+  OK  \pre wedding\8b3957c2a79ad9111e8b9591ac9bd701.jpg  56KB → 33KB  (-40.3%)
+  OK  \pre wedding\8dc8abff2e5ef79516bca5addbcbbb91.jpg  54KB → 36KB  (-32.5%)
+  OK  \pre wedding\938c8c1993a15f50083bfde93cee79dc.jpg  46KB → 30KB  (-34.0%)
+  OK  \pre wedding\9b6197f14a2732209366a1d1c71a97a9.jpg  155KB → 143KB  (-7.9%)
+  OK  \pre wedding\a0c9be97d954d71adee43c304d9b334d.jpg  68KB → 46KB  (-32.5%)
+  OK  \pre wedding\a305318be5cb824d9809c7fbfb6ce800.jpg  65KB → 49KB  (-24.0%)
+  OK  \pre wedding\b5c2b75c601a51e28c0159b45b432a8f.jpg  77KB → 55KB  (-28.8%)
+  OK  \pre wedding\b8b069c6ea996eb5e9f89a0801b8df23.jpg  84KB → 62KB  (-26.2%)
+  OK  \pre wedding\ba4d6b1fa84809940476192900f6b17c.jpg  87KB → 67KB  (-23.2%)
+  OK  \pre wedding\c6d9f900bad2e08e6e14abe88f9d43b6.jpg  44KB → 27KB  (-37.3%)
+  OK  \pre wedding\d15527a1f48b308eefabcc65eb6f106e.jpg  46KB → 31KB  (-32.9%)
+  OK  \pre wedding\dd842af27ce3a1cdc8593ab80d6fe382.jpg  62KB → 46KB  (-25.9%)
+  OK  \pre wedding\de75864e2003135e89f0c13d9583b990.jpg  46KB → 32KB  (-29.8%)
+  OK  \pre wedding\dff5f8b004938556bb2eeb0c2569e1f1.jpg  78KB → 66KB  (-15.5%)
+  OK  \pre wedding\e20798ecd765d1f5c0934f8826587166.jpg  54KB → 38KB  (-30.1%)
+  OK  \pre wedding\e221e37623896202a2f1edb4e0dffeaf.jpg  45KB → 29KB  (-35.3%)
+  OK  \pre wedding\e4c8628a79b3659b4cc58a30625e868a.jpg  53KB → 38KB  (-29.1%)
+  OK  \pre wedding\e82c3c2ff5e91baaf87b900a302c3c29.jpg  83KB → 64KB  (-22.8%)
+  OK  \pre wedding\ef0c5c970be61aa4cb244e79ef03cb67.jpg  75KB → 46KB  (-39.7%)
+  OK  \pre wedding\f00fb66013401758c54cf7e519f7c636.jpg  41KB → 28KB  (-32.8%)
+  OK  \pre wedding\f58046a93e72ff6b9b3acd655aee7b90.jpg  56KB → 37KB  (-33.3%)
+  OK  \pre wedding\f79263a65556eeff18629f7badd8046d.jpg  85KB → 63KB  (-26.4%)
+  OK  \pre wedding\fbdccfa67c17cd55b51b3bada4eb16ab.jpg  50KB → 36KB  (-28.6%)
+  OK  \weddings\GHANA\IMG_4719.JPG  642KB → 240KB  (-62.6%)
+  OK  \weddings\GHANA\IMG_4720.JPG  754KB → 331KB  (-56.1%)
+  OK  \weddings\GHANA\IMG_4721.JPG  395KB → 126KB  (-68.2%)
+  OK  \weddings\GHANA\IMG_4722.JPG  675KB → 289KB  (-57.1%)
+  OK  \weddings\GHANA\IMG_4723.JPG  657KB → 280KB  (-57.4%)
+  OK  \weddings\GHANA\IMG_4724.JPG  708KB → 0KB  (-100.0%)
+  OK  \weddings\GHANA\IMG_4725.JPG  571KB → 214KB  (-62.5%)
+  OK  \weddings\GHANA\IMG_4726.JPG  362KB → 142KB  (-60.8%)
+  OK  \weddings\GHANA\IMG_4727.JPG  1234KB → 606KB  (-50.9%)
+  OK  \weddings\GHANA\IMG_4729.JPG  252KB → 85KB  (-66.4%)
+  OK  \weddings\GHANA\IMG_4730.JPG  373KB → 152KB  (-59.3%)
+  OK  \weddings\GHANA\IMG_4731.JPG  399KB → 160KB  (-59.8%)
+  OK  \weddings\GHANA\IMG_4732.JPG  495KB → 226KB  (-54.3%)
+  OK  \weddings\GHANA\IMG_4733.JPG  317KB → 118KB  (-62.8%)
+  OK  \weddings\GHANA\IMG_4734.JPG  679KB → 304KB  (-55.2%)
+  OK  \weddings\GHANA\IMG_4735.JPG  803KB → 346KB  (-56.9%)
+  OK  \weddings\GHANA\IMG_4736.JPG  669KB → 291KB  (-56.4%)
+  OK  \weddings\GHANA\IMG_4737.JPG  556KB → 222KB  (-60.1%)
+  OK  \weddings\GHANA\IMG_4738.JPG  559KB → 209KB  (-62.6%)
+  OK  \weddings\GHANA\IMG_4739.JPG  687KB → 288KB  (-58.0%)
+  OK  \weddings\GHANA\IMG_4740.JPG  414KB → 159KB  (-61.6%)
+  OK  \weddings\GHANA\IMG_4741.JPG  408KB → 156KB  (-61.7%)
+  OK  \weddings\GHANA\IMG_4769.JPG  981KB → 429KB  (-56.2%)
+  OK  \weddings\GHANA\IMG_4770.JPG  945KB → 430KB  (-54.6%)
+  OK  \weddings\GHANA\IMG_4771.JPG  888KB → 406KB  (-54.3%)
+  OK  \weddings\GHANA\IMG_4772.JPG  881KB → 376KB  (-57.4%)
+  OK  \weddings\GHANA\IMG_4774.JPG  826KB → 338KB  (-59.1%)
+  OK  \weddings\NIGERIA\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.02.jpg  658KB → 60KB  (-90.9%)
+  OK  \weddings\NIGERIA\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.05.jpg  457KB → 59KB  (-87.2%)
+  OK  \weddings\NIGERIA\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.11.jpg  828KB → 98KB  (-88.1%)
+  OK  \weddings\NIGERIA\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.13.jpg  886KB → 92KB  (-89.6%)
+  OK  \weddings\NIGERIA\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.15.jpg  809KB → 101KB  (-87.5%)
+  OK  \weddings\NIGERIA\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.17.jpg  619KB → 62KB  (-90.1%)
+  OK  \weddings\NIGERIA\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.22.jpg  587KB → 87KB  (-85.1%)
+  OK  \weddings\NIGERIA\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.24.jpg  568KB → 77KB  (-86.4%)
+  OK  \weddings\NIGERIA\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.37.jpg  545KB → 54KB  (-90.2%)
+  OK  \weddings\NIGERIA\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.43.jpg  667KB → 115KB  (-82.8%)
+  OK  \weddings\NIGERIA\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.45.jpg  618KB → 106KB  (-82.8%)
+  OK  \weddings\NIGERIA\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.53.jpg  716KB → 231KB  (-67.7%)
+  OK  \weddings\NIGERIA\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.57.jpg  777KB → 83KB  (-89.3%)
+  OK  \weddings\NIGERIA\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.59-1080x1493.jpg  618KB → 79KB  (-87.3%)
+  OK  \weddings\NIGERIA\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.63.jpg  1488KB → 367KB  (-75.4%)
+  OK  \weddings\NIGERIA\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.64.jpg  877KB → 106KB  (-87.9%)
+  OK  \weddings\NIGERIA\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.66.jpg  791KB → 90KB  (-88.7%)
+  OK  \weddings\NIGERIA\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.69.jpg  674KB → 107KB  (-84.1%)
+
+Verifying 221 converted files...
+
+
+────────────────────────────────────────────────────
+  Photographs found       : 221
+  Successfully converted  : 221
+  Failed                  : 0
+  Verification failures   : 0
+  Skipped (already WebP)  : 9
+  Skipped (unsupported)   : 0
+────────────────────────────────────────────────────
+  Original size           : 294.99 MB
+  Converted size          : 33.11 MB
+  Space saved             : 261.88 MB (88.8%)
+────────────────────────────────────────────────────
+  Report saved to         : C:\Users\Accounts\Documents\SnatPhotography\scripts\new-photos-conversion-report.json
+  Output folder           : C:\Users\Accounts\Documents\SNAT-WebP-Converted
+────────────────────────────────────────────────────
+

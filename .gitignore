@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# Build output
+dist/
+build/
+
+# Vercel
+.vercel/
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# macOS
+.DS_Store
+
+# Build / TypeScript cache
+tsconfig.tsbuildinfo
+
+# Local conversion scripts and reports (not needed in repo)
+scripts/webp-conversion-report.json
+scripts/files-to-delete.json
+scripts/deletion-receipt.json
+scripts/build-out.txt
+scripts/build-err.txt
+scripts/audit-out.txt
+scripts/audit-err.txt

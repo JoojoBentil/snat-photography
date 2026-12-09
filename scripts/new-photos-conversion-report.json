@@ -1,0 +1,2052 @@
+{
+  "source": "C:\\Users\\Accounts\\Documents\\SNAT-New-Photos",
+  "output": "C:\\Users\\Accounts\\Documents\\SNAT-WebP-Converted",
+  "quality": 82,
+  "maxWidth": 2400,
+  "scannedFiles": 230,
+  "convertedCount": 221,
+  "skippedAlreadyWebp": 9,
+  "skippedUnsupported": 0,
+  "failedCount": 0,
+  "verificationFailures": 0,
+  "totalOriginalBytes": 309318247,
+  "totalConvertedBytes": 34861854,
+  "converted": [
+    {
+      "src": "\\couple shoot\\012fc36193825f69b455f693ed2721c9.jpg",
+      "out": "\\couple shoot\\012fc36193825f69b455f693ed2721c9.webp",
+      "originalBytes": 75329,
+      "convertedBytes": 54432,
+      "savedBytes": 20897,
+      "reductionPct": "27.7",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\324f7f75bc2516d6518d0c37ec40c170.jpg",
+      "out": "\\couple shoot\\324f7f75bc2516d6518d0c37ec40c170.webp",
+      "originalBytes": 37557,
+      "convertedBytes": 23802,
+      "savedBytes": 13755,
+      "reductionPct": "36.6",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\3b0a622fb64c8afaf43c06b199ff332f.jpg",
+      "out": "\\couple shoot\\3b0a622fb64c8afaf43c06b199ff332f.webp",
+      "originalBytes": 61666,
+      "convertedBytes": 45180,
+      "savedBytes": 16486,
+      "reductionPct": "26.7",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\3c1cc97974502f57dd902e5a1aedb128.jpg",
+      "out": "\\couple shoot\\3c1cc97974502f57dd902e5a1aedb128.webp",
+      "originalBytes": 73747,
+      "convertedBytes": 56820,
+      "savedBytes": 16927,
+      "reductionPct": "23.0",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\436e5d91a37387770c453f7a30a4bc64.jpg",
+      "out": "\\couple shoot\\436e5d91a37387770c453f7a30a4bc64.webp",
+      "originalBytes": 89371,
+      "convertedBytes": 63130,
+      "savedBytes": 26241,
+      "reductionPct": "29.4",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\4fe0bd362a2071f0de1907ac2368920a.jpg",
+      "out": "\\couple shoot\\4fe0bd362a2071f0de1907ac2368920a.webp",
+      "originalBytes": 65386,
+      "convertedBytes": 46422,
+      "savedBytes": 18964,
+      "reductionPct": "29.0",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\5a310652918616f2acd4d9d1cf5d0bdd.jpg",
+      "out": "\\couple shoot\\5a310652918616f2acd4d9d1cf5d0bdd.webp",
+      "originalBytes": 78604,
+      "convertedBytes": 56862,
+      "savedBytes": 21742,
+      "reductionPct": "27.7",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\5cabe1780c547622136a4a879819a450.jpg",
+      "out": "\\couple shoot\\5cabe1780c547622136a4a879819a450.webp",
+      "originalBytes": 91648,
+      "convertedBytes": 72016,
+      "savedBytes": 19632,
+      "reductionPct": "21.4",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\82919791a2c190a789967e41103ad343.jpg",
+      "out": "\\couple shoot\\82919791a2c190a789967e41103ad343.webp",
+      "originalBytes": 71254,
+      "convertedBytes": 46396,
+      "savedBytes": 24858,
+      "reductionPct": "34.9",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\86e00f856f938c2b268d0b1d83ab7bfd.jpg",
+      "out": "\\couple shoot\\86e00f856f938c2b268d0b1d83ab7bfd.webp",
+      "originalBytes": 64426,
+      "convertedBytes": 39048,
+      "savedBytes": 25378,
+      "reductionPct": "39.4",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\89b158cbc4d924793f6b6227a07be652.jpg",
+      "out": "\\couple shoot\\89b158cbc4d924793f6b6227a07be652.webp",
+      "originalBytes": 88187,
+      "convertedBytes": 70308,
+      "savedBytes": 17879,
+      "reductionPct": "20.3",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\8c141401b3616c15bb4361f76710aaca.jpg",
+      "out": "\\couple shoot\\8c141401b3616c15bb4361f76710aaca.webp",
+      "originalBytes": 53373,
+      "convertedBytes": 31590,
+      "savedBytes": 21783,
+      "reductionPct": "40.8",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\91c5bc02b8817120b71f0548607d5f84.jpg",
+      "out": "\\couple shoot\\91c5bc02b8817120b71f0548607d5f84.webp",
+      "originalBytes": 82724,
+      "convertedBytes": 57658,
+      "savedBytes": 25066,
+      "reductionPct": "30.3",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\9701932ce5ec19a79a8555a6c9751b57.jpg",
+      "out": "\\couple shoot\\9701932ce5ec19a79a8555a6c9751b57.webp",
+      "originalBytes": 61728,
+      "convertedBytes": 34234,
+      "savedBytes": 27494,
+      "reductionPct": "44.5",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\97fc12f7e096e2e514d48e3a4a6921df.jpg",
+      "out": "\\couple shoot\\97fc12f7e096e2e514d48e3a4a6921df.webp",
+      "originalBytes": 79861,
+      "convertedBytes": 53820,
+      "savedBytes": 26041,
+      "reductionPct": "32.6",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\9b94086930d47b980747cd60f8cbb35b.jpg",
+      "out": "\\couple shoot\\9b94086930d47b980747cd60f8cbb35b.webp",
+      "originalBytes": 56168,
+      "convertedBytes": 31988,
+      "savedBytes": 24180,
+      "reductionPct": "43.0",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\a1a1ef78c71b62ed67fc80ea3f3e4c2e.jpg",
+      "out": "\\couple shoot\\a1a1ef78c71b62ed67fc80ea3f3e4c2e.webp",
+      "originalBytes": 72491,
+      "convertedBytes": 47304,
+      "savedBytes": 25187,
+      "reductionPct": "34.7",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\a30a36598116836ee742f1b01858fc71.jpg",
+      "out": "\\couple shoot\\a30a36598116836ee742f1b01858fc71.webp",
+      "originalBytes": 92484,
+      "convertedBytes": 71660,
+      "savedBytes": 20824,
+      "reductionPct": "22.5",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\a628a25d121d1c9eca3f987997bc59ab.jpg",
+      "out": "\\couple shoot\\a628a25d121d1c9eca3f987997bc59ab.webp",
+      "originalBytes": 46256,
+      "convertedBytes": 22668,
+      "savedBytes": 23588,
+      "reductionPct": "51.0",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\b13180a936dc9b4556e50aa6c6e8273c.jpg",
+      "out": "\\couple shoot\\b13180a936dc9b4556e50aa6c6e8273c.webp",
+      "originalBytes": 77236,
+      "convertedBytes": 56362,
+      "savedBytes": 20874,
+      "reductionPct": "27.0",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\b690f653fdce0477916c43078a6653b7.jpg",
+      "out": "\\couple shoot\\b690f653fdce0477916c43078a6653b7.webp",
+      "originalBytes": 107555,
+      "convertedBytes": 93972,
+      "savedBytes": 13583,
+      "reductionPct": "12.6",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\bbea0a1721299850852d364a4e5249ad.jpg",
+      "out": "\\couple shoot\\bbea0a1721299850852d364a4e5249ad.webp",
+      "originalBytes": 81324,
+      "convertedBytes": 60874,
+      "savedBytes": 20450,
+      "reductionPct": "25.1",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\cae257a161e0fb0013dc7aefca12cdff.jpg",
+      "out": "\\couple shoot\\cae257a161e0fb0013dc7aefca12cdff.webp",
+      "originalBytes": 113981,
+      "convertedBytes": 91904,
+      "savedBytes": 22077,
+      "reductionPct": "19.4",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\d0afb3e25ee3cda7b8e9111df93c46d9.jpg",
+      "out": "\\couple shoot\\d0afb3e25ee3cda7b8e9111df93c46d9.webp",
+      "originalBytes": 77996,
+      "convertedBytes": 57918,
+      "savedBytes": 20078,
+      "reductionPct": "25.7",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\d14ddb90529a53298eb2ad6abf5b0b23.jpg",
+      "out": "\\couple shoot\\d14ddb90529a53298eb2ad6abf5b0b23.webp",
+      "originalBytes": 54111,
+      "convertedBytes": 29636,
+      "savedBytes": 24475,
+      "reductionPct": "45.2",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\d18115382a38a22a9dcea95a5c6ae50b.jpg",
+      "out": "\\couple shoot\\d18115382a38a22a9dcea95a5c6ae50b.webp",
+      "originalBytes": 71498,
+      "convertedBytes": 48072,
+      "savedBytes": 23426,
+      "reductionPct": "32.8",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\de7eaf1202be921924c20c3e2aca6489.jpg",
+      "out": "\\couple shoot\\de7eaf1202be921924c20c3e2aca6489.webp",
+      "originalBytes": 72015,
+      "convertedBytes": 47840,
+      "savedBytes": 24175,
+      "reductionPct": "33.6",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\e1a390cdcf0473a7abe85de4850e78fc.jpg",
+      "out": "\\couple shoot\\e1a390cdcf0473a7abe85de4850e78fc.webp",
+      "originalBytes": 63052,
+      "convertedBytes": 49302,
+      "savedBytes": 13750,
+      "reductionPct": "21.8",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\f8080e750fd7284e622f8a097a1264b1.jpg",
+      "out": "\\couple shoot\\f8080e750fd7284e622f8a097a1264b1.webp",
+      "originalBytes": 77767,
+      "convertedBytes": 58574,
+      "savedBytes": 19193,
+      "reductionPct": "24.7",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\fa0ff224ffc5d2d6de8b166793238ab4.jpg",
+      "out": "\\couple shoot\\fa0ff224ffc5d2d6de8b166793238ab4.webp",
+      "originalBytes": 51944,
+      "convertedBytes": 36338,
+      "savedBytes": 15606,
+      "reductionPct": "30.0",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\ffb59aff5fb47bf71c0ac7fc18aab3db.jpg",
+      "out": "\\couple shoot\\ffb59aff5fb47bf71c0ac7fc18aab3db.webp",
+      "originalBytes": 76446,
+      "convertedBytes": 56380,
+      "savedBytes": 20066,
+      "reductionPct": "26.2",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\IMG_4091.jpg",
+      "out": "\\couple shoot\\IMG_4091.webp",
+      "originalBytes": 696652,
+      "convertedBytes": 219842,
+      "savedBytes": 476810,
+      "reductionPct": "68.4",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\IMG_4092 .jpg",
+      "out": "\\couple shoot\\IMG_4092 .webp",
+      "originalBytes": 1401265,
+      "convertedBytes": 244900,
+      "savedBytes": 1156365,
+      "reductionPct": "82.5",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\IMG_4093 .jpg",
+      "out": "\\couple shoot\\IMG_4093 .webp",
+      "originalBytes": 1349812,
+      "convertedBytes": 238126,
+      "savedBytes": 1111686,
+      "reductionPct": "82.4",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\IMG_4094 .jpg",
+      "out": "\\couple shoot\\IMG_4094 .webp",
+      "originalBytes": 1142272,
+      "convertedBytes": 184290,
+      "savedBytes": 957982,
+      "reductionPct": "83.9",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\IMG_9530-1.jpg",
+      "out": "\\couple shoot\\IMG_9530-1.webp",
+      "originalBytes": 2089375,
+      "convertedBytes": 858104,
+      "savedBytes": 1231271,
+      "reductionPct": "58.9",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\IMG_9532-1.jpg",
+      "out": "\\couple shoot\\IMG_9532-1.webp",
+      "originalBytes": 2202103,
+      "convertedBytes": 899342,
+      "savedBytes": 1302761,
+      "reductionPct": "59.2",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\IMG_9541-1.jpg",
+      "out": "\\couple shoot\\IMG_9541-1.webp",
+      "originalBytes": 2237596,
+      "convertedBytes": 885044,
+      "savedBytes": 1352552,
+      "reductionPct": "60.4",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\IMG_9542-1.jpg",
+      "out": "\\couple shoot\\IMG_9542-1.webp",
+      "originalBytes": 2213274,
+      "convertedBytes": 906198,
+      "savedBytes": 1307076,
+      "reductionPct": "59.1",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\IMG_9543-1.jpg",
+      "out": "\\couple shoot\\IMG_9543-1.webp",
+      "originalBytes": 1802060,
+      "convertedBytes": 630090,
+      "savedBytes": 1171970,
+      "reductionPct": "65.0",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\IMG_9546-1.jpg",
+      "out": "\\couple shoot\\IMG_9546-1.webp",
+      "originalBytes": 1546036,
+      "convertedBytes": 442762,
+      "savedBytes": 1103274,
+      "reductionPct": "71.4",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\IMG_9548-1.jpg",
+      "out": "\\couple shoot\\IMG_9548-1.webp",
+      "originalBytes": 1525049,
+      "convertedBytes": 495458,
+      "savedBytes": 1029591,
+      "reductionPct": "67.5",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\IMG_9551.jpg",
+      "out": "\\couple shoot\\IMG_9551.webp",
+      "originalBytes": 1454074,
+      "convertedBytes": 423072,
+      "savedBytes": 1031002,
+      "reductionPct": "70.9",
+      "resized": false
+    },
+    {
+      "src": "\\couple shoot\\IMG_9552-3.jpg",
+      "out": "\\couple shoot\\IMG_9552-3.webp",
+      "originalBytes": 1777218,
+      "convertedBytes": 608178,
+      "savedBytes": 1169040,
+      "reductionPct": "65.8",
+      "resized": false
+    },
+    {
+      "src": "\\Family\\038e650326d73d7d06226cbd9405a185.jpg",
+      "out": "\\Family\\038e650326d73d7d06226cbd9405a185.webp",
+      "originalBytes": 50422,
+      "convertedBytes": 31498,
+      "savedBytes": 18924,
+      "reductionPct": "37.5",
+      "resized": false
+    },
+    {
+      "src": "\\Family\\08709fe38498765a9c27085f211e5d1e.jpg",
+      "out": "\\Family\\08709fe38498765a9c27085f211e5d1e.webp",
+      "originalBytes": 41227,
+      "convertedBytes": 24552,
+      "savedBytes": 16675,
+      "reductionPct": "40.4",
+      "resized": false
+    },
+    {
+      "src": "\\Family\\0e383830beb863c4f7d3f5032be6987e.jpg",
+      "out": "\\Family\\0e383830beb863c4f7d3f5032be6987e.webp",
+      "originalBytes": 50269,
+      "convertedBytes": 31172,
+      "savedBytes": 19097,
+      "reductionPct": "38.0",
+      "resized": false
+    },
+    {
+      "src": "\\Family\\1b8165f71f70d6bb46d97df9a0cfb017.jpg",
+      "out": "\\Family\\1b8165f71f70d6bb46d97df9a0cfb017.webp",
+      "originalBytes": 50636,
+      "convertedBytes": 31998,
+      "savedBytes": 18638,
+      "reductionPct": "36.8",
+      "resized": false
+    },
+    {
+      "src": "\\Family\\2f45956a85c5cb56cfee3e8dcd8a6a47.jpg",
+      "out": "\\Family\\2f45956a85c5cb56cfee3e8dcd8a6a47.webp",
+      "originalBytes": 54951,
+      "convertedBytes": 37388,
+      "savedBytes": 17563,
+      "reductionPct": "32.0",
+      "resized": false
+    },
+    {
+      "src": "\\Family\\33d9c35d8da7bddc8e24824a508c39c3.jpg",
+      "out": "\\Family\\33d9c35d8da7bddc8e24824a508c39c3.webp",
+      "originalBytes": 60820,
+      "convertedBytes": 41542,
+      "savedBytes": 19278,
+      "reductionPct": "31.7",
+      "resized": false
+    },
+    {
+      "src": "\\Family\\3584240e145551fa909cadf5d1577703.jpg",
+      "out": "\\Family\\3584240e145551fa909cadf5d1577703.webp",
+      "originalBytes": 126343,
+      "convertedBytes": 116542,
+      "savedBytes": 9801,
+      "reductionPct": "7.8",
+      "resized": false
+    },
+    {
+      "src": "\\Family\\3cc5026758416a1db2550a49b8165098.jpg",
+      "out": "\\Family\\3cc5026758416a1db2550a49b8165098.webp",
+      "originalBytes": 48213,
+      "convertedBytes": 32236,
+      "savedBytes": 15977,
+      "reductionPct": "33.1",
+      "resized": false
+    },
+    {
+      "src": "\\Family\\408c9669083855fa0a81eb0c091ebe5e.jpg",
+      "out": "\\Family\\408c9669083855fa0a81eb0c091ebe5e.webp",
+      "originalBytes": 48531,
+      "convertedBytes": 31296,
+      "savedBytes": 17235,
+      "reductionPct": "35.5",
+      "resized": false
+    },
+    {
+      "src": "\\Family\\40c163b59c11476a776483e82b98a53b.jpg",
+      "out": "\\Family\\40c163b59c11476a776483e82b98a53b.webp",
+      "originalBytes": 106298,
+      "convertedBytes": 86924,
+      "savedBytes": 19374,
+      "reductionPct": "18.2",
+      "resized": false
+    },
+    {
+      "src": "\\Family\\41610f4d9a3ed862600d25363f62a8e7.jpg",
+      "out": "\\Family\\41610f4d9a3ed862600d25363f62a8e7.webp",
+      "originalBytes": 80504,
+      "convertedBytes": 54782,
+      "savedBytes": 25722,
+      "reductionPct": "32.0",
+      "resized": false
+    },
+    {
+      "src": "\\Family\\4563d29f0c3409ab969213277912d566.jpg",
+      "out": "\\Family\\4563d29f0c3409ab969213277912d566.webp",
+      "originalBytes": 63233,
+      "convertedBytes": 46412,
+      "savedBytes": 16821,
+      "reductionPct": "26.6",
+      "resized": false
+    },
+    {
+      "src": "\\Family\\4f5895348eede660030f3215d9473493.jpg",
+      "out": "\\Family\\4f5895348eede660030f3215d9473493.webp",
+      "originalBytes": 89773,
+      "convertedBytes": 65572,
+      "savedBytes": 24201,
+      "reductionPct": "27.0",
+      "resized": false
+    },
+    {
+      "src": "\\Family\\5d8310db992a6ac86093e18f4f83a2bf.jpg",
+      "out": "\\Family\\5d8310db992a6ac86093e18f4f83a2bf.webp",
+      "originalBytes": 44825,
+      "convertedBytes": 30014,
+      "savedBytes": 14811,
+      "reductionPct": "33.0",
+      "resized": false
+    },
+    {
+      "src": "\\Family\\6717aa26fed485ac2f03a7de809100be.jpg",
+      "out": "\\Family\\6717aa26fed485ac2f03a7de809100be.webp",
+      "originalBytes": 54140,
+      "convertedBytes": 38718,
+      "savedBytes": 15422,
+      "reductionPct": "28.5",
+      "resized": false
+    },
+    {
+      "src": "\\Family\\6e49774469f1819cb519d65f904dfc5e.jpg",
+      "out": "\\Family\\6e49774469f1819cb519d65f904dfc5e.webp",
+      "originalBytes": 80270,
+      "convertedBytes": 55302,
+      "savedBytes": 24968,
+      "reductionPct": "31.1",
+      "resized": false
+    },
+    {
+      "src": "\\Family\\7975d46a2d66c9df66a2b19b02001853.jpg",
+      "out": "\\Family\\7975d46a2d66c9df66a2b19b02001853.webp",
+      "originalBytes": 29802,
+      "convertedBytes": 16738,
+      "savedBytes": 13064,
+      "reductionPct": "43.8",
+      "resized": false
+    },
+    {
+      "src": "\\Family\\7e7c042c1d9000faf9c6a33179f8a89b.jpg",
+      "out": "\\Family\\7e7c042c1d9000faf9c6a33179f8a89b.webp",
+      "originalBytes": 59770,
+      "convertedBytes": 40970,
+      "savedBytes": 18800,
+      "reductionPct": "31.5",
+      "resized": false
+    },
+    {
+      "src": "\\Family\\94bfa45d4ef8ad38278925d915916d65.jpg",
+      "out": "\\Family\\94bfa45d4ef8ad38278925d915916d65.webp",
+      "originalBytes": 85631,
+      "convertedBytes": 66038,
+      "savedBytes": 19593,
+      "reductionPct": "22.9",
+      "resized": false
+    },
+    {
+      "src": "\\Family\\9b09124e57c8234327c658f7981200fb.jpg",
+      "out": "\\Family\\9b09124e57c8234327c658f7981200fb.webp",
+      "originalBytes": 118836,
+      "convertedBytes": 96506,
+      "savedBytes": 22330,
+      "reductionPct": "18.8",
+      "resized": false
+    },
+    {
+      "src": "\\Family\\9d155802048435ea1bd5298de4325d1f.jpg",
+      "out": "\\Family\\9d155802048435ea1bd5298de4325d1f.webp",
+      "originalBytes": 49531,
+      "convertedBytes": 31774,
+      "savedBytes": 17757,
+      "reductionPct": "35.9",
+      "resized": false
+    },
+    {
+      "src": "\\Family\\a1b599d2f9dbb12316d02db680e3ce8d.jpg",
+      "out": "\\Family\\a1b599d2f9dbb12316d02db680e3ce8d.webp",
+      "originalBytes": 73224,
+      "convertedBytes": 49552,
+      "savedBytes": 23672,
+      "reductionPct": "32.3",
+      "resized": false
+    },
+    {
+      "src": "\\Family\\a234a5fee871a23914deb40aa2d3ab9d.jpg",
+      "out": "\\Family\\a234a5fee871a23914deb40aa2d3ab9d.webp",
+      "originalBytes": 46738,
+      "convertedBytes": 29620,
+      "savedBytes": 17118,
+      "reductionPct": "36.6",
+      "resized": false
+    },
+    {
+      "src": "\\Family\\a4413570c248908693895b70764da5f1.jpg",
+      "out": "\\Family\\a4413570c248908693895b70764da5f1.webp",
+      "originalBytes": 83214,
+      "convertedBytes": 56610,
+      "savedBytes": 26604,
+      "reductionPct": "32.0",
+      "resized": false
+    },
+    {
+      "src": "\\Family\\bb46ccb475ec2f2ee513923a9b6ef017.jpg",
+      "out": "\\Family\\bb46ccb475ec2f2ee513923a9b6ef017.webp",
+      "originalBytes": 43699,
+      "convertedBytes": 27886,
+      "savedBytes": 15813,
+      "reductionPct": "36.2",
+      "resized": false
+    },
+    {
+      "src": "\\Family\\bcd8d7baccba2a7400cd28cb63787530.jpg",
+      "out": "\\Family\\bcd8d7baccba2a7400cd28cb63787530.webp",
+      "originalBytes": 94121,
+      "convertedBytes": 69826,
+      "savedBytes": 24295,
+      "reductionPct": "25.8",
+      "resized": false
+    },
+    {
+      "src": "\\Family\\c08c4f56c6505384462b88f6e8e1940f.jpg",
+      "out": "\\Family\\c08c4f56c6505384462b88f6e8e1940f.webp",
+      "originalBytes": 32463,
+      "convertedBytes": 19888,
+      "savedBytes": 12575,
+      "reductionPct": "38.7",
+      "resized": false
+    },
+    {
+      "src": "\\Family\\cd07d19a6d61a53932e77e9345b670da.jpg",
+      "out": "\\Family\\cd07d19a6d61a53932e77e9345b670da.webp",
+      "originalBytes": 48208,
+      "convertedBytes": 31638,
+      "savedBytes": 16570,
+      "reductionPct": "34.4",
+      "resized": false
+    },
+    {
+      "src": "\\Family\\d4ba06647b72a4983be112409973c6af.jpg",
+      "out": "\\Family\\d4ba06647b72a4983be112409973c6af.webp",
+      "originalBytes": 40405,
+      "convertedBytes": 24216,
+      "savedBytes": 16189,
+      "reductionPct": "40.1",
+      "resized": false
+    },
+    {
+      "src": "\\Family\\d8854f13d6765e920b2d2225c2f225f9.jpg",
+      "out": "\\Family\\d8854f13d6765e920b2d2225c2f225f9.webp",
+      "originalBytes": 46455,
+      "convertedBytes": 29090,
+      "savedBytes": 17365,
+      "reductionPct": "37.4",
+      "resized": false
+    },
+    {
+      "src": "\\Family\\d983e39db05ea03b7a7840cb21a1b276.jpg",
+      "out": "\\Family\\d983e39db05ea03b7a7840cb21a1b276.webp",
+      "originalBytes": 30340,
+      "convertedBytes": 18724,
+      "savedBytes": 11616,
+      "reductionPct": "38.3",
+      "resized": false
+    },
+    {
+      "src": "\\Family\\debbdde47d5d42a2b072a1f8a1bc88ea.jpg",
+      "out": "\\Family\\debbdde47d5d42a2b072a1f8a1bc88ea.webp",
+      "originalBytes": 42765,
+      "convertedBytes": 25850,
+      "savedBytes": 16915,
+      "reductionPct": "39.6",
+      "resized": false
+    },
+    {
+      "src": "\\Family\\e48e95d589db18cfbec23b3f86f2bd50.jpg",
+      "out": "\\Family\\e48e95d589db18cfbec23b3f86f2bd50.webp",
+      "originalBytes": 93485,
+      "convertedBytes": 66046,
+      "savedBytes": 27439,
+      "reductionPct": "29.4",
+      "resized": false
+    },
+    {
+      "src": "\\Family\\e4fc775409898f341c872abff660ea61.jpg",
+      "out": "\\Family\\e4fc775409898f341c872abff660ea61.webp",
+      "originalBytes": 49788,
+      "convertedBytes": 31760,
+      "savedBytes": 18028,
+      "reductionPct": "36.2",
+      "resized": false
+    },
+    {
+      "src": "\\Family\\e5a2dd974bc15471b21e3ed02e4d7a91.jpg",
+      "out": "\\Family\\e5a2dd974bc15471b21e3ed02e4d7a91.webp",
+      "originalBytes": 104626,
+      "convertedBytes": 89028,
+      "savedBytes": 15598,
+      "reductionPct": "14.9",
+      "resized": false
+    },
+    {
+      "src": "\\Family\\eb0986d0ae8ee8ffc9995adbf0d878e6.jpg",
+      "out": "\\Family\\eb0986d0ae8ee8ffc9995adbf0d878e6.webp",
+      "originalBytes": 29798,
+      "convertedBytes": 17986,
+      "savedBytes": 11812,
+      "reductionPct": "39.6",
+      "resized": false
+    },
+    {
+      "src": "\\Family\\ed09eb8408852dc9fbd6d40efecab786.jpg",
+      "out": "\\Family\\ed09eb8408852dc9fbd6d40efecab786.webp",
+      "originalBytes": 29387,
+      "convertedBytes": 17014,
+      "savedBytes": 12373,
+      "reductionPct": "42.1",
+      "resized": false
+    },
+    {
+      "src": "\\Family\\ed0abc8c71053a4bd590652ba6ca4857.jpg",
+      "out": "\\Family\\ed0abc8c71053a4bd590652ba6ca4857.webp",
+      "originalBytes": 84529,
+      "convertedBytes": 58306,
+      "savedBytes": 26223,
+      "reductionPct": "31.0",
+      "resized": false
+    },
+    {
+      "src": "\\Family\\f4970060c7fb3acf18c7f320449201d1.jpg",
+      "out": "\\Family\\f4970060c7fb3acf18c7f320449201d1.webp",
+      "originalBytes": 30611,
+      "convertedBytes": 17796,
+      "savedBytes": 12815,
+      "reductionPct": "41.9",
+      "resized": false
+    },
+    {
+      "src": "\\Family\\fad21f43fe4161a7159a0400e246e261.jpg",
+      "out": "\\Family\\fad21f43fe4161a7159a0400e246e261.webp",
+      "originalBytes": 62116,
+      "convertedBytes": 41698,
+      "savedBytes": 20418,
+      "reductionPct": "32.9",
+      "resized": false
+    },
+    {
+      "src": "\\portraits\\1.jpg",
+      "out": "\\portraits\\1.webp",
+      "originalBytes": 57791,
+      "convertedBytes": 33914,
+      "savedBytes": 23877,
+      "reductionPct": "41.3",
+      "resized": false
+    },
+    {
+      "src": "\\portraits\\2.jpg",
+      "out": "\\portraits\\2.webp",
+      "originalBytes": 55677,
+      "convertedBytes": 32980,
+      "savedBytes": 22697,
+      "reductionPct": "40.8",
+      "resized": false
+    },
+    {
+      "src": "\\portraits\\2N6A9630.jpg",
+      "out": "\\portraits\\2N6A9630.webp",
+      "originalBytes": 11329709,
+      "convertedBytes": 442008,
+      "savedBytes": 10887701,
+      "reductionPct": "96.1",
+      "resized": "5012px → 2400px"
+    },
+    {
+      "src": "\\portraits\\2N6A9632.jpg",
+      "out": "\\portraits\\2N6A9632.webp",
+      "originalBytes": 14268539,
+      "convertedBytes": 729594,
+      "savedBytes": 13538945,
+      "reductionPct": "94.9",
+      "resized": "4257px → 2400px"
+    },
+    {
+      "src": "\\portraits\\2N6A9633.jpg",
+      "out": "\\portraits\\2N6A9633.webp",
+      "originalBytes": 11631366,
+      "convertedBytes": 715840,
+      "savedBytes": 10915526,
+      "reductionPct": "93.8",
+      "resized": "3835px → 2400px"
+    },
+    {
+      "src": "\\portraits\\3.jpg",
+      "out": "\\portraits\\3.webp",
+      "originalBytes": 61535,
+      "convertedBytes": 37668,
+      "savedBytes": 23867,
+      "reductionPct": "38.8",
+      "resized": false
+    },
+    {
+      "src": "\\portraits\\4.jpg",
+      "out": "\\portraits\\4.webp",
+      "originalBytes": 55322,
+      "convertedBytes": 32178,
+      "savedBytes": 23144,
+      "reductionPct": "41.8",
+      "resized": false
+    },
+    {
+      "src": "\\portraits\\CV1BNH.jpg",
+      "out": "\\portraits\\CV1BNH.webp",
+      "originalBytes": 30701,
+      "convertedBytes": 15826,
+      "savedBytes": 14875,
+      "reductionPct": "48.5",
+      "resized": false
+    },
+    {
+      "src": "\\portraits\\CV1G.jpg",
+      "out": "\\portraits\\CV1G.webp",
+      "originalBytes": 42661,
+      "convertedBytes": 23542,
+      "savedBytes": 19119,
+      "reductionPct": "44.8",
+      "resized": false
+    },
+    {
+      "src": "\\portraits\\IMG_8923.jpg",
+      "out": "\\portraits\\IMG_8923.webp",
+      "originalBytes": 2390065,
+      "convertedBytes": 311264,
+      "savedBytes": 2078801,
+      "reductionPct": "87.0",
+      "resized": false
+    },
+    {
+      "src": "\\portraits\\IMG_8933.jpg",
+      "out": "\\portraits\\IMG_8933.webp",
+      "originalBytes": 3238863,
+      "convertedBytes": 782346,
+      "savedBytes": 2456517,
+      "reductionPct": "75.8",
+      "resized": false
+    },
+    {
+      "src": "\\portraits\\Look 1__Excerpts from fashion work for @divine_mai_dinki __Photography_ @ibukunsamuell _Makeup_ @bomanthelinguist (1).jpg",
+      "out": "\\portraits\\Look 1__Excerpts from fashion work for @divine_mai_dinki __Photography_ @ibukunsamuell _Makeup_ @bomanthelinguist (1).webp",
+      "originalBytes": 52390,
+      "convertedBytes": 29950,
+      "savedBytes": 22440,
+      "reductionPct": "42.8",
+      "resized": false
+    },
+    {
+      "src": "\\portraits\\Look 1__Excerpts from fashion work for @divine_mai_dinki __Photography_ @ibukunsamuell _Makeup_ @bomanthelinguist (2).jpg",
+      "out": "\\portraits\\Look 1__Excerpts from fashion work for @divine_mai_dinki __Photography_ @ibukunsamuell _Makeup_ @bomanthelinguist (2).webp",
+      "originalBytes": 78211,
+      "convertedBytes": 59680,
+      "savedBytes": 18531,
+      "reductionPct": "23.7",
+      "resized": false
+    },
+    {
+      "src": "\\portraits\\Look 1__Excerpts from fashion work for @divine_mai_dinki __Photography_ @ibukunsamuell _Makeup_ @bomanthelinguist (3).jpg",
+      "out": "\\portraits\\Look 1__Excerpts from fashion work for @divine_mai_dinki __Photography_ @ibukunsamuell _Makeup_ @bomanthelinguist (3).webp",
+      "originalBytes": 51304,
+      "convertedBytes": 27360,
+      "savedBytes": 23944,
+      "reductionPct": "46.7",
+      "resized": false
+    },
+    {
+      "src": "\\portraits\\Look 1__Excerpts from fashion work for @divine_mai_dinki __Photography_ @ibukunsamuell _Makeup_ @bomanthelinguist (5).jpg",
+      "out": "\\portraits\\Look 1__Excerpts from fashion work for @divine_mai_dinki __Photography_ @ibukunsamuell _Makeup_ @bomanthelinguist (5).webp",
+      "originalBytes": 38538,
+      "convertedBytes": 18364,
+      "savedBytes": 20174,
+      "reductionPct": "52.3",
+      "resized": false
+    },
+    {
+      "src": "\\portraits\\Look 1__Excerpts from fashion work for @divine_mai_dinki __Photography_ @ibukunsamuell _Makeup_ @bomanthelinguist.jpg",
+      "out": "\\portraits\\Look 1__Excerpts from fashion work for @divine_mai_dinki __Photography_ @ibukunsamuell _Makeup_ @bomanthelinguist.webp",
+      "originalBytes": 52390,
+      "convertedBytes": 29950,
+      "savedBytes": 22440,
+      "reductionPct": "42.8",
+      "resized": false
+    },
+    {
+      "src": "\\portraits\\snat photography   kk_18.jpg",
+      "out": "\\portraits\\snat photography   kk_18.webp",
+      "originalBytes": 23973381,
+      "convertedBytes": 881872,
+      "savedBytes": 23091509,
+      "reductionPct": "96.3",
+      "resized": "4541px → 2400px"
+    },
+    {
+      "src": "\\portraits\\snat photography   kk_19.jpg",
+      "out": "\\portraits\\snat photography   kk_19.webp",
+      "originalBytes": 21314187,
+      "convertedBytes": 1106442,
+      "savedBytes": 20207745,
+      "reductionPct": "94.8",
+      "resized": "4228px → 2400px"
+    },
+    {
+      "src": "\\portraits\\snat photography   kk_21.jpg",
+      "out": "\\portraits\\snat photography   kk_21.webp",
+      "originalBytes": 26412994,
+      "convertedBytes": 1061650,
+      "savedBytes": 25351344,
+      "reductionPct": "96.0",
+      "resized": "4565px → 2400px"
+    },
+    {
+      "src": "\\portraits\\snat photography   kk_22.jpg",
+      "out": "\\portraits\\snat photography   kk_22.webp",
+      "originalBytes": 24184815,
+      "convertedBytes": 965848,
+      "savedBytes": 23218967,
+      "reductionPct": "96.0",
+      "resized": "4442px → 2400px"
+    },
+    {
+      "src": "\\portraits\\snat photography   kk_23.jpg",
+      "out": "\\portraits\\snat photography   kk_23.webp",
+      "originalBytes": 24573112,
+      "convertedBytes": 937702,
+      "savedBytes": 23635410,
+      "reductionPct": "96.2",
+      "resized": "4486px → 2400px"
+    },
+    {
+      "src": "\\portraits\\snat photography   kk_24.jpg",
+      "out": "\\portraits\\snat photography   kk_24.webp",
+      "originalBytes": 25692397,
+      "convertedBytes": 995748,
+      "savedBytes": 24696649,
+      "reductionPct": "96.1",
+      "resized": "4505px → 2400px"
+    },
+    {
+      "src": "\\portraits\\snat photography   kk_25.jpg",
+      "out": "\\portraits\\snat photography   kk_25.webp",
+      "originalBytes": 28842382,
+      "convertedBytes": 1190602,
+      "savedBytes": 27651780,
+      "reductionPct": "95.9",
+      "resized": "4565px → 2400px"
+    },
+    {
+      "src": "\\portraits\\snat photography   kk_9.jpg",
+      "out": "\\portraits\\snat photography   kk_9.webp",
+      "originalBytes": 23323065,
+      "convertedBytes": 830310,
+      "savedBytes": 22492755,
+      "reductionPct": "96.4",
+      "resized": "4368px → 2400px"
+    },
+    {
+      "src": "\\portraits\\snat-photography_11.jpg",
+      "out": "\\portraits\\snat-photography_11.webp",
+      "originalBytes": 1761411,
+      "convertedBytes": 331848,
+      "savedBytes": 1429563,
+      "reductionPct": "81.2",
+      "resized": false
+    },
+    {
+      "src": "\\portraits\\snat-photography_12.jpg",
+      "out": "\\portraits\\snat-photography_12.webp",
+      "originalBytes": 1185012,
+      "convertedBytes": 156226,
+      "savedBytes": 1028786,
+      "reductionPct": "86.8",
+      "resized": false
+    },
+    {
+      "src": "\\portraits\\snat-photography_15.jpg",
+      "out": "\\portraits\\snat-photography_15.webp",
+      "originalBytes": 1390729,
+      "convertedBytes": 187518,
+      "savedBytes": 1203211,
+      "reductionPct": "86.5",
+      "resized": false
+    },
+    {
+      "src": "\\portraits\\snat-photography_18.jpg",
+      "out": "\\portraits\\snat-photography_18.webp",
+      "originalBytes": 497153,
+      "convertedBytes": 148488,
+      "savedBytes": 348665,
+      "reductionPct": "70.1",
+      "resized": false
+    },
+    {
+      "src": "\\portraits\\snat-photography_9.jpg",
+      "out": "\\portraits\\snat-photography_9.webp",
+      "originalBytes": 1388849,
+      "convertedBytes": 182168,
+      "savedBytes": 1206681,
+      "reductionPct": "86.9",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\0145db6adee5f5be871a5be63bbbbd06.jpg",
+      "out": "\\pre wedding\\0145db6adee5f5be871a5be63bbbbd06.webp",
+      "originalBytes": 60097,
+      "convertedBytes": 41536,
+      "savedBytes": 18561,
+      "reductionPct": "30.9",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\04e81607dc0f6e9e58a743b84bb57bd0.jpg",
+      "out": "\\pre wedding\\04e81607dc0f6e9e58a743b84bb57bd0.webp",
+      "originalBytes": 71446,
+      "convertedBytes": 47898,
+      "savedBytes": 23548,
+      "reductionPct": "33.0",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\0f446faf59482dcc7cb1fa01b8725843.jpg",
+      "out": "\\pre wedding\\0f446faf59482dcc7cb1fa01b8725843.webp",
+      "originalBytes": 58882,
+      "convertedBytes": 39414,
+      "savedBytes": 19468,
+      "reductionPct": "33.1",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\105284d55b73058e77a2a7872bc7a5e8.jpg",
+      "out": "\\pre wedding\\105284d55b73058e77a2a7872bc7a5e8.webp",
+      "originalBytes": 53116,
+      "convertedBytes": 36564,
+      "savedBytes": 16552,
+      "reductionPct": "31.2",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\140dd3f90b1c6c1cbac12aa45693450f.jpg",
+      "out": "\\pre wedding\\140dd3f90b1c6c1cbac12aa45693450f.webp",
+      "originalBytes": 58988,
+      "convertedBytes": 42076,
+      "savedBytes": 16912,
+      "reductionPct": "28.7",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\1530b68492aa842de5466da7b683bde1.jpg",
+      "out": "\\pre wedding\\1530b68492aa842de5466da7b683bde1.webp",
+      "originalBytes": 59940,
+      "convertedBytes": 42840,
+      "savedBytes": 17100,
+      "reductionPct": "28.5",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\19c1c7552a1e98ab6f0fcf5e17da4b8c.jpg",
+      "out": "\\pre wedding\\19c1c7552a1e98ab6f0fcf5e17da4b8c.webp",
+      "originalBytes": 86131,
+      "convertedBytes": 59096,
+      "savedBytes": 27035,
+      "reductionPct": "31.4",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\1a1fa591dd8839ef224c230c2fcaa27f.jpg",
+      "out": "\\pre wedding\\1a1fa591dd8839ef224c230c2fcaa27f.webp",
+      "originalBytes": 75947,
+      "convertedBytes": 47476,
+      "savedBytes": 28471,
+      "reductionPct": "37.5",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\1e4e7f79b9bcfe249e90146c3ef530a7.jpg",
+      "out": "\\pre wedding\\1e4e7f79b9bcfe249e90146c3ef530a7.webp",
+      "originalBytes": 97387,
+      "convertedBytes": 77354,
+      "savedBytes": 20033,
+      "reductionPct": "20.6",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\1fe282321d25947d787962b4b2d70701.jpg",
+      "out": "\\pre wedding\\1fe282321d25947d787962b4b2d70701.webp",
+      "originalBytes": 98671,
+      "convertedBytes": 69448,
+      "savedBytes": 29223,
+      "reductionPct": "29.6",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\26265e8dfc0e18b39c3329c252ceca9e.jpg",
+      "out": "\\pre wedding\\26265e8dfc0e18b39c3329c252ceca9e.webp",
+      "originalBytes": 60240,
+      "convertedBytes": 46140,
+      "savedBytes": 14100,
+      "reductionPct": "23.4",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\28db3c428500b2534ccf39b290a20883.jpg",
+      "out": "\\pre wedding\\28db3c428500b2534ccf39b290a20883.webp",
+      "originalBytes": 46009,
+      "convertedBytes": 31202,
+      "savedBytes": 14807,
+      "reductionPct": "32.2",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\2a2b4b28695e7fa536698f04bb4edd1d.jpg",
+      "out": "\\pre wedding\\2a2b4b28695e7fa536698f04bb4edd1d.webp",
+      "originalBytes": 52521,
+      "convertedBytes": 37516,
+      "savedBytes": 15005,
+      "reductionPct": "28.6",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\2bb51b2016718c31faeee95e53445852.jpg",
+      "out": "\\pre wedding\\2bb51b2016718c31faeee95e53445852.webp",
+      "originalBytes": 91759,
+      "convertedBytes": 60396,
+      "savedBytes": 31363,
+      "reductionPct": "34.2",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\30dfb473f5b197fb5943be166535c738.jpg",
+      "out": "\\pre wedding\\30dfb473f5b197fb5943be166535c738.webp",
+      "originalBytes": 54825,
+      "convertedBytes": 38290,
+      "savedBytes": 16535,
+      "reductionPct": "30.2",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\31480e0a040501cbc0a96c43d5c9de1e.jpg",
+      "out": "\\pre wedding\\31480e0a040501cbc0a96c43d5c9de1e.webp",
+      "originalBytes": 114185,
+      "convertedBytes": 93174,
+      "savedBytes": 21011,
+      "reductionPct": "18.4",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\3ae92301a8d8804a0dfacc583d62caba.jpg",
+      "out": "\\pre wedding\\3ae92301a8d8804a0dfacc583d62caba.webp",
+      "originalBytes": 65310,
+      "convertedBytes": 43032,
+      "savedBytes": 22278,
+      "reductionPct": "34.1",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\3c2477f8c1ec352deaa3f2d323d0e44c.jpg",
+      "out": "\\pre wedding\\3c2477f8c1ec352deaa3f2d323d0e44c.webp",
+      "originalBytes": 42480,
+      "convertedBytes": 28642,
+      "savedBytes": 13838,
+      "reductionPct": "32.6",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\40f3df800e6d3692454d0ae7d39a2795.jpg",
+      "out": "\\pre wedding\\40f3df800e6d3692454d0ae7d39a2795.webp",
+      "originalBytes": 54104,
+      "convertedBytes": 34984,
+      "savedBytes": 19120,
+      "reductionPct": "35.3",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\41612b4cfced587a1f324b814507d3b0.jpg",
+      "out": "\\pre wedding\\41612b4cfced587a1f324b814507d3b0.webp",
+      "originalBytes": 47354,
+      "convertedBytes": 31388,
+      "savedBytes": 15966,
+      "reductionPct": "33.7",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\4365b822f0c369ede89d0a1f655b400f.jpg",
+      "out": "\\pre wedding\\4365b822f0c369ede89d0a1f655b400f.webp",
+      "originalBytes": 65041,
+      "convertedBytes": 45444,
+      "savedBytes": 19597,
+      "reductionPct": "30.1",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\43aef320d29e66fc14bd6138e910fac4.jpg",
+      "out": "\\pre wedding\\43aef320d29e66fc14bd6138e910fac4.webp",
+      "originalBytes": 47202,
+      "convertedBytes": 31292,
+      "savedBytes": 15910,
+      "reductionPct": "33.7",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\44da00082d7bce7a6ad046eea6399ed0.jpg",
+      "out": "\\pre wedding\\44da00082d7bce7a6ad046eea6399ed0.webp",
+      "originalBytes": 41300,
+      "convertedBytes": 25874,
+      "savedBytes": 15426,
+      "reductionPct": "37.4",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\485e6298ecd44f622f8a968a7233194f.jpg",
+      "out": "\\pre wedding\\485e6298ecd44f622f8a968a7233194f.webp",
+      "originalBytes": 66128,
+      "convertedBytes": 40750,
+      "savedBytes": 25378,
+      "reductionPct": "38.4",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\509e5006881c40c565c1b4ad777de1a3.jpg",
+      "out": "\\pre wedding\\509e5006881c40c565c1b4ad777de1a3.webp",
+      "originalBytes": 53523,
+      "convertedBytes": 37020,
+      "savedBytes": 16503,
+      "reductionPct": "30.8",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\54238e097aa3c5209b1d76f463ff0149.jpg",
+      "out": "\\pre wedding\\54238e097aa3c5209b1d76f463ff0149.webp",
+      "originalBytes": 78508,
+      "convertedBytes": 49902,
+      "savedBytes": 28606,
+      "reductionPct": "36.4",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\572dabb39072b3e69ea0745ab28bc089.jpg",
+      "out": "\\pre wedding\\572dabb39072b3e69ea0745ab28bc089.webp",
+      "originalBytes": 68712,
+      "convertedBytes": 54618,
+      "savedBytes": 14094,
+      "reductionPct": "20.5",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\5b19439ffcb5ae7ec87c5f41f22fac37.jpg",
+      "out": "\\pre wedding\\5b19439ffcb5ae7ec87c5f41f22fac37.webp",
+      "originalBytes": 80464,
+      "convertedBytes": 0,
+      "savedBytes": 80464,
+      "reductionPct": "100.0",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\63dc1da4493b3b555c87b98d74b06810.jpg",
+      "out": "\\pre wedding\\63dc1da4493b3b555c87b98d74b06810.webp",
+      "originalBytes": 111716,
+      "convertedBytes": 91180,
+      "savedBytes": 20536,
+      "reductionPct": "18.4",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\65acc673a9b24f22b9d7ca7b43ae9cd9.jpg",
+      "out": "\\pre wedding\\65acc673a9b24f22b9d7ca7b43ae9cd9.webp",
+      "originalBytes": 47385,
+      "convertedBytes": 31018,
+      "savedBytes": 16367,
+      "reductionPct": "34.5",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\6867c38cb57a406d5e78b96629d84d20.jpg",
+      "out": "\\pre wedding\\6867c38cb57a406d5e78b96629d84d20.webp",
+      "originalBytes": 68859,
+      "convertedBytes": 50082,
+      "savedBytes": 18777,
+      "reductionPct": "27.3",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\6a690f37e02d6841082ac4dc216d0007.jpg",
+      "out": "\\pre wedding\\6a690f37e02d6841082ac4dc216d0007.webp",
+      "originalBytes": 48549,
+      "convertedBytes": 31146,
+      "savedBytes": 17403,
+      "reductionPct": "35.8",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\6d5d71eeff0b6e69343bb67097ab3fd7.jpg",
+      "out": "\\pre wedding\\6d5d71eeff0b6e69343bb67097ab3fd7.webp",
+      "originalBytes": 44156,
+      "convertedBytes": 30182,
+      "savedBytes": 13974,
+      "reductionPct": "31.6",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\6da7825dfa9c331f4e5b7676e229f486.jpg",
+      "out": "\\pre wedding\\6da7825dfa9c331f4e5b7676e229f486.webp",
+      "originalBytes": 52486,
+      "convertedBytes": 35430,
+      "savedBytes": 17056,
+      "reductionPct": "32.5",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\7039b22a3f627ac0ae9fff72dfa314b4.jpg",
+      "out": "\\pre wedding\\7039b22a3f627ac0ae9fff72dfa314b4.webp",
+      "originalBytes": 60524,
+      "convertedBytes": 41418,
+      "savedBytes": 19106,
+      "reductionPct": "31.6",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\7cc9dc6407bb84e122988d26beac0fae.jpg",
+      "out": "\\pre wedding\\7cc9dc6407bb84e122988d26beac0fae.webp",
+      "originalBytes": 61899,
+      "convertedBytes": 37920,
+      "savedBytes": 23979,
+      "reductionPct": "38.7",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\7e8da3dfe3a15d6cbc8e1fbb52a795dd.jpg",
+      "out": "\\pre wedding\\7e8da3dfe3a15d6cbc8e1fbb52a795dd.webp",
+      "originalBytes": 44117,
+      "convertedBytes": 27346,
+      "savedBytes": 16771,
+      "reductionPct": "38.0",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\7f7c158892968aee7309afb7fe975eff.jpg",
+      "out": "\\pre wedding\\7f7c158892968aee7309afb7fe975eff.webp",
+      "originalBytes": 75290,
+      "convertedBytes": 48602,
+      "savedBytes": 26688,
+      "reductionPct": "35.4",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\82047adf05e780282191310827734ee1.jpg",
+      "out": "\\pre wedding\\82047adf05e780282191310827734ee1.webp",
+      "originalBytes": 96403,
+      "convertedBytes": 67218,
+      "savedBytes": 29185,
+      "reductionPct": "30.3",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\82e92f6b8dcc3e876881096549b6ebfa.jpg",
+      "out": "\\pre wedding\\82e92f6b8dcc3e876881096549b6ebfa.webp",
+      "originalBytes": 30188,
+      "convertedBytes": 18310,
+      "savedBytes": 11878,
+      "reductionPct": "39.3",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\8b3957c2a79ad9111e8b9591ac9bd701.jpg",
+      "out": "\\pre wedding\\8b3957c2a79ad9111e8b9591ac9bd701.webp",
+      "originalBytes": 56945,
+      "convertedBytes": 33988,
+      "savedBytes": 22957,
+      "reductionPct": "40.3",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\8dc8abff2e5ef79516bca5addbcbbb91.jpg",
+      "out": "\\pre wedding\\8dc8abff2e5ef79516bca5addbcbbb91.webp",
+      "originalBytes": 55061,
+      "convertedBytes": 37172,
+      "savedBytes": 17889,
+      "reductionPct": "32.5",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\938c8c1993a15f50083bfde93cee79dc.jpg",
+      "out": "\\pre wedding\\938c8c1993a15f50083bfde93cee79dc.webp",
+      "originalBytes": 47133,
+      "convertedBytes": 31102,
+      "savedBytes": 16031,
+      "reductionPct": "34.0",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\9b6197f14a2732209366a1d1c71a97a9.jpg",
+      "out": "\\pre wedding\\9b6197f14a2732209366a1d1c71a97a9.webp",
+      "originalBytes": 159211,
+      "convertedBytes": 146640,
+      "savedBytes": 12571,
+      "reductionPct": "7.9",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\a0c9be97d954d71adee43c304d9b334d.jpg",
+      "out": "\\pre wedding\\a0c9be97d954d71adee43c304d9b334d.webp",
+      "originalBytes": 69626,
+      "convertedBytes": 47026,
+      "savedBytes": 22600,
+      "reductionPct": "32.5",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\a305318be5cb824d9809c7fbfb6ce800.jpg",
+      "out": "\\pre wedding\\a305318be5cb824d9809c7fbfb6ce800.webp",
+      "originalBytes": 66094,
+      "convertedBytes": 50216,
+      "savedBytes": 15878,
+      "reductionPct": "24.0",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\b5c2b75c601a51e28c0159b45b432a8f.jpg",
+      "out": "\\pre wedding\\b5c2b75c601a51e28c0159b45b432a8f.webp",
+      "originalBytes": 78979,
+      "convertedBytes": 56250,
+      "savedBytes": 22729,
+      "reductionPct": "28.8",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\b8b069c6ea996eb5e9f89a0801b8df23.jpg",
+      "out": "\\pre wedding\\b8b069c6ea996eb5e9f89a0801b8df23.webp",
+      "originalBytes": 86175,
+      "convertedBytes": 63638,
+      "savedBytes": 22537,
+      "reductionPct": "26.2",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\ba4d6b1fa84809940476192900f6b17c.jpg",
+      "out": "\\pre wedding\\ba4d6b1fa84809940476192900f6b17c.webp",
+      "originalBytes": 89164,
+      "convertedBytes": 68472,
+      "savedBytes": 20692,
+      "reductionPct": "23.2",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\c6d9f900bad2e08e6e14abe88f9d43b6.jpg",
+      "out": "\\pre wedding\\c6d9f900bad2e08e6e14abe88f9d43b6.webp",
+      "originalBytes": 44710,
+      "convertedBytes": 28022,
+      "savedBytes": 16688,
+      "reductionPct": "37.3",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\d15527a1f48b308eefabcc65eb6f106e.jpg",
+      "out": "\\pre wedding\\d15527a1f48b308eefabcc65eb6f106e.webp",
+      "originalBytes": 47399,
+      "convertedBytes": 31790,
+      "savedBytes": 15609,
+      "reductionPct": "32.9",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\dd842af27ce3a1cdc8593ab80d6fe382.jpg",
+      "out": "\\pre wedding\\dd842af27ce3a1cdc8593ab80d6fe382.webp",
+      "originalBytes": 62998,
+      "convertedBytes": 46652,
+      "savedBytes": 16346,
+      "reductionPct": "25.9",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\de75864e2003135e89f0c13d9583b990.jpg",
+      "out": "\\pre wedding\\de75864e2003135e89f0c13d9583b990.webp",
+      "originalBytes": 46694,
+      "convertedBytes": 32760,
+      "savedBytes": 13934,
+      "reductionPct": "29.8",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\dff5f8b004938556bb2eeb0c2569e1f1.jpg",
+      "out": "\\pre wedding\\dff5f8b004938556bb2eeb0c2569e1f1.webp",
+      "originalBytes": 79734,
+      "convertedBytes": 67374,
+      "savedBytes": 12360,
+      "reductionPct": "15.5",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\e20798ecd765d1f5c0934f8826587166.jpg",
+      "out": "\\pre wedding\\e20798ecd765d1f5c0934f8826587166.webp",
+      "originalBytes": 55555,
+      "convertedBytes": 38822,
+      "savedBytes": 16733,
+      "reductionPct": "30.1",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\e221e37623896202a2f1edb4e0dffeaf.jpg",
+      "out": "\\pre wedding\\e221e37623896202a2f1edb4e0dffeaf.webp",
+      "originalBytes": 46370,
+      "convertedBytes": 30022,
+      "savedBytes": 16348,
+      "reductionPct": "35.3",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\e4c8628a79b3659b4cc58a30625e868a.jpg",
+      "out": "\\pre wedding\\e4c8628a79b3659b4cc58a30625e868a.webp",
+      "originalBytes": 54736,
+      "convertedBytes": 38784,
+      "savedBytes": 15952,
+      "reductionPct": "29.1",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\e82c3c2ff5e91baaf87b900a302c3c29.jpg",
+      "out": "\\pre wedding\\e82c3c2ff5e91baaf87b900a302c3c29.webp",
+      "originalBytes": 85140,
+      "convertedBytes": 65732,
+      "savedBytes": 19408,
+      "reductionPct": "22.8",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\ef0c5c970be61aa4cb244e79ef03cb67.jpg",
+      "out": "\\pre wedding\\ef0c5c970be61aa4cb244e79ef03cb67.webp",
+      "originalBytes": 77281,
+      "convertedBytes": 46606,
+      "savedBytes": 30675,
+      "reductionPct": "39.7",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\f00fb66013401758c54cf7e519f7c636.jpg",
+      "out": "\\pre wedding\\f00fb66013401758c54cf7e519f7c636.webp",
+      "originalBytes": 42288,
+      "convertedBytes": 28424,
+      "savedBytes": 13864,
+      "reductionPct": "32.8",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\f58046a93e72ff6b9b3acd655aee7b90.jpg",
+      "out": "\\pre wedding\\f58046a93e72ff6b9b3acd655aee7b90.webp",
+      "originalBytes": 57217,
+      "convertedBytes": 38170,
+      "savedBytes": 19047,
+      "reductionPct": "33.3",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\f79263a65556eeff18629f7badd8046d.jpg",
+      "out": "\\pre wedding\\f79263a65556eeff18629f7badd8046d.webp",
+      "originalBytes": 87540,
+      "convertedBytes": 64410,
+      "savedBytes": 23130,
+      "reductionPct": "26.4",
+      "resized": false
+    },
+    {
+      "src": "\\pre wedding\\fbdccfa67c17cd55b51b3bada4eb16ab.jpg",
+      "out": "\\pre wedding\\fbdccfa67c17cd55b51b3bada4eb16ab.webp",
+      "originalBytes": 51535,
+      "convertedBytes": 36784,
+      "savedBytes": 14751,
+      "reductionPct": "28.6",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\GHANA\\IMG_4719.JPG",
+      "out": "\\weddings\\GHANA\\IMG_4719.webp",
+      "originalBytes": 657561,
+      "convertedBytes": 245812,
+      "savedBytes": 411749,
+      "reductionPct": "62.6",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\GHANA\\IMG_4720.JPG",
+      "out": "\\weddings\\GHANA\\IMG_4720.webp",
+      "originalBytes": 772484,
+      "convertedBytes": 339358,
+      "savedBytes": 433126,
+      "reductionPct": "56.1",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\GHANA\\IMG_4721.JPG",
+      "out": "\\weddings\\GHANA\\IMG_4721.webp",
+      "originalBytes": 404914,
+      "convertedBytes": 128562,
+      "savedBytes": 276352,
+      "reductionPct": "68.2",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\GHANA\\IMG_4722.JPG",
+      "out": "\\weddings\\GHANA\\IMG_4722.webp",
+      "originalBytes": 690743,
+      "convertedBytes": 296122,
+      "savedBytes": 394621,
+      "reductionPct": "57.1",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\GHANA\\IMG_4723.JPG",
+      "out": "\\weddings\\GHANA\\IMG_4723.webp",
+      "originalBytes": 672587,
+      "convertedBytes": 286516,
+      "savedBytes": 386071,
+      "reductionPct": "57.4",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\GHANA\\IMG_4724.JPG",
+      "out": "\\weddings\\GHANA\\IMG_4724.webp",
+      "originalBytes": 724484,
+      "convertedBytes": 347870,
+      "savedBytes": 376614,
+      "reductionPct": "52.0",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\GHANA\\IMG_4725.JPG",
+      "out": "\\weddings\\GHANA\\IMG_4725.webp",
+      "originalBytes": 584511,
+      "convertedBytes": 219320,
+      "savedBytes": 365191,
+      "reductionPct": "62.5",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\GHANA\\IMG_4726.JPG",
+      "out": "\\weddings\\GHANA\\IMG_4726.webp",
+      "originalBytes": 370234,
+      "convertedBytes": 0,
+      "savedBytes": 370234,
+      "reductionPct": "100.0",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\GHANA\\IMG_4727.JPG",
+      "out": "\\weddings\\GHANA\\IMG_4727.webp",
+      "originalBytes": 1263128,
+      "convertedBytes": 620258,
+      "savedBytes": 642870,
+      "reductionPct": "50.9",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\GHANA\\IMG_4729.JPG",
+      "out": "\\weddings\\GHANA\\IMG_4729.webp",
+      "originalBytes": 258198,
+      "convertedBytes": 86660,
+      "savedBytes": 171538,
+      "reductionPct": "66.4",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\GHANA\\IMG_4730.JPG",
+      "out": "\\weddings\\GHANA\\IMG_4730.webp",
+      "originalBytes": 381996,
+      "convertedBytes": 155426,
+      "savedBytes": 226570,
+      "reductionPct": "59.3",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\GHANA\\IMG_4731.JPG",
+      "out": "\\weddings\\GHANA\\IMG_4731.webp",
+      "originalBytes": 408280,
+      "convertedBytes": 163962,
+      "savedBytes": 244318,
+      "reductionPct": "59.8",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\GHANA\\IMG_4732.JPG",
+      "out": "\\weddings\\GHANA\\IMG_4732.webp",
+      "originalBytes": 506965,
+      "convertedBytes": 231638,
+      "savedBytes": 275327,
+      "reductionPct": "54.3",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\GHANA\\IMG_4733.JPG",
+      "out": "\\weddings\\GHANA\\IMG_4733.webp",
+      "originalBytes": 324132,
+      "convertedBytes": 120640,
+      "savedBytes": 203492,
+      "reductionPct": "62.8",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\GHANA\\IMG_4734.JPG",
+      "out": "\\weddings\\GHANA\\IMG_4734.webp",
+      "originalBytes": 694835,
+      "convertedBytes": 311056,
+      "savedBytes": 383779,
+      "reductionPct": "55.2",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\GHANA\\IMG_4735.JPG",
+      "out": "\\weddings\\GHANA\\IMG_4735.webp",
+      "originalBytes": 822533,
+      "convertedBytes": 354608,
+      "savedBytes": 467925,
+      "reductionPct": "56.9",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\GHANA\\IMG_4736.JPG",
+      "out": "\\weddings\\GHANA\\IMG_4736.webp",
+      "originalBytes": 684610,
+      "convertedBytes": 298198,
+      "savedBytes": 386412,
+      "reductionPct": "56.4",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\GHANA\\IMG_4737.JPG",
+      "out": "\\weddings\\GHANA\\IMG_4737.webp",
+      "originalBytes": 569449,
+      "convertedBytes": 227156,
+      "savedBytes": 342293,
+      "reductionPct": "60.1",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\GHANA\\IMG_4738.JPG",
+      "out": "\\weddings\\GHANA\\IMG_4738.webp",
+      "originalBytes": 572265,
+      "convertedBytes": 213850,
+      "savedBytes": 358415,
+      "reductionPct": "62.6",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\GHANA\\IMG_4739.JPG",
+      "out": "\\weddings\\GHANA\\IMG_4739.webp",
+      "originalBytes": 703031,
+      "convertedBytes": 295218,
+      "savedBytes": 407813,
+      "reductionPct": "58.0",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\GHANA\\IMG_4740.JPG",
+      "out": "\\weddings\\GHANA\\IMG_4740.webp",
+      "originalBytes": 424275,
+      "convertedBytes": 163126,
+      "savedBytes": 261149,
+      "reductionPct": "61.6",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\GHANA\\IMG_4741.JPG",
+      "out": "\\weddings\\GHANA\\IMG_4741.webp",
+      "originalBytes": 417670,
+      "convertedBytes": 160100,
+      "savedBytes": 257570,
+      "reductionPct": "61.7",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\GHANA\\IMG_4769.JPG",
+      "out": "\\weddings\\GHANA\\IMG_4769.webp",
+      "originalBytes": 1004076,
+      "convertedBytes": 439714,
+      "savedBytes": 564362,
+      "reductionPct": "56.2",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\GHANA\\IMG_4770.JPG",
+      "out": "\\weddings\\GHANA\\IMG_4770.webp",
+      "originalBytes": 967904,
+      "convertedBytes": 439826,
+      "savedBytes": 528078,
+      "reductionPct": "54.6",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\GHANA\\IMG_4771.JPG",
+      "out": "\\weddings\\GHANA\\IMG_4771.webp",
+      "originalBytes": 909482,
+      "convertedBytes": 415318,
+      "savedBytes": 494164,
+      "reductionPct": "54.3",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\GHANA\\IMG_4772.JPG",
+      "out": "\\weddings\\GHANA\\IMG_4772.webp",
+      "originalBytes": 902551,
+      "convertedBytes": 384638,
+      "savedBytes": 517913,
+      "reductionPct": "57.4",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\GHANA\\IMG_4774.JPG",
+      "out": "\\weddings\\GHANA\\IMG_4774.webp",
+      "originalBytes": 846144,
+      "convertedBytes": 346416,
+      "savedBytes": 499728,
+      "reductionPct": "59.1",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.02.jpg",
+      "out": "\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.02.webp",
+      "originalBytes": 674144,
+      "convertedBytes": 61268,
+      "savedBytes": 612876,
+      "reductionPct": "90.9",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.05.jpg",
+      "out": "\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.05.webp",
+      "originalBytes": 467540,
+      "convertedBytes": 59986,
+      "savedBytes": 407554,
+      "reductionPct": "87.2",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.11.jpg",
+      "out": "\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.11.webp",
+      "originalBytes": 847488,
+      "convertedBytes": 100848,
+      "savedBytes": 746640,
+      "reductionPct": "88.1",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.13.jpg",
+      "out": "\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.13.webp",
+      "originalBytes": 907417,
+      "convertedBytes": 94328,
+      "savedBytes": 813089,
+      "reductionPct": "89.6",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.15.jpg",
+      "out": "\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.15.webp",
+      "originalBytes": 828801,
+      "convertedBytes": 103266,
+      "savedBytes": 725535,
+      "reductionPct": "87.5",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.17.jpg",
+      "out": "\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.17.webp",
+      "originalBytes": 633616,
+      "convertedBytes": 63044,
+      "savedBytes": 570572,
+      "reductionPct": "90.1",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.22.jpg",
+      "out": "\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.22.webp",
+      "originalBytes": 600897,
+      "convertedBytes": 89386,
+      "savedBytes": 511511,
+      "reductionPct": "85.1",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.24.jpg",
+      "out": "\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.24.webp",
+      "originalBytes": 581989,
+      "convertedBytes": 79342,
+      "savedBytes": 502647,
+      "reductionPct": "86.4",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.37.jpg",
+      "out": "\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.37.webp",
+      "originalBytes": 558454,
+      "convertedBytes": 54808,
+      "savedBytes": 503646,
+      "reductionPct": "90.2",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.43.jpg",
+      "out": "\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.43.webp",
+      "originalBytes": 682907,
+      "convertedBytes": 117640,
+      "savedBytes": 565267,
+      "reductionPct": "82.8",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.45.jpg",
+      "out": "\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.45.webp",
+      "originalBytes": 633137,
+      "convertedBytes": 108742,
+      "savedBytes": 524395,
+      "reductionPct": "82.8",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.53.jpg",
+      "out": "\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.53.webp",
+      "originalBytes": 732776,
+      "convertedBytes": 236740,
+      "savedBytes": 496036,
+      "reductionPct": "67.7",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.57.jpg",
+      "out": "\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.57.webp",
+      "originalBytes": 795969,
+      "convertedBytes": 85224,
+      "savedBytes": 710745,
+      "reductionPct": "89.3",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.59-1080x1493.jpg",
+      "out": "\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.59-1080x1493.webp",
+      "originalBytes": 633110,
+      "convertedBytes": 80576,
+      "savedBytes": 552534,
+      "reductionPct": "87.3",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.63.jpg",
+      "out": "\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.63.webp",
+      "originalBytes": 1524040,
+      "convertedBytes": 375332,
+      "savedBytes": 1148708,
+      "reductionPct": "75.4",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.64.jpg",
+      "out": "\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.64.webp",
+      "originalBytes": 898485,
+      "convertedBytes": 108830,
+      "savedBytes": 789655,
+      "reductionPct": "87.9",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.66.jpg",
+      "out": "\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.66.webp",
+      "originalBytes": 810440,
+      "convertedBytes": 91860,
+      "savedBytes": 718580,
+      "reductionPct": "88.7",
+      "resized": false
+    },
+    {
+      "src": "\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.69.jpg",
+      "out": "\\weddings\\NIGERIA\\Anita-Emmanuel-BAE2020-BellaNaija-Weddings.69.webp",
+      "originalBytes": 690051,
+      "convertedBytes": 109882,
+      "savedBytes": 580169,
+      "reductionPct": "84.1",
+      "resized": false
+    }
+  ],
+  "skipped": [
+    {
+      "file": "\\events\\event-01.webp",
+      "reason": "already_webp"
+    },
+    {
+      "file": "\\events\\event-03.webp",
+      "reason": "already_webp"
+    },
+    {
+      "file": "\\logo\\snat logo .webp",
+      "reason": "already_webp"
+    },
+    {
+      "file": "\\packages\\09-commitments.jpg.webp",
+      "reason": "already_webp"
+    },
+    {
+      "file": "\\packages\\package -extras.jpg.webp",
+      "reason": "already_webp"
+    },
+    {
+      "file": "\\packages\\package 1.webp",
+      "reason": "already_webp"
+    },
+    {
+      "file": "\\packages\\package 2.webp",
+      "reason": "already_webp"
+    },
+    {
+      "file": "\\packages\\package 3.webp",
+      "reason": "already_webp"
+    },
+    {
+      "file": "\\packages\\package 44.webp",
+      "reason": "already_webp"
+    }
+  ],
+  "unsupportedFiles": [],
+  "failed": [],
+  "verificationFailed": [],
+  "summary": {
+    "totalOriginalMB": "294.99",
+    "totalConvertedMB": "33.25",
+    "savedMB": "261.74",
+    "savingPct": "88.7"
+  }
+}
