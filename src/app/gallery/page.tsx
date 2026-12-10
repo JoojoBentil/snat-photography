@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { GalleryClient } from "@/components/GalleryClient";
+import { GalleryClient, type GalleryLocationFilter } from "@/components/GalleryClient";
 import { SocialSection } from "@/components/SocialSection";
 import { getGalleryImages } from "@/lib/media";
 import type { GalleryCategory } from "@/types";
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 export const dynamic = "force-dynamic";
 
 interface GalleryPageProps {
-  searchParams: Promise<{ category?: string }>;
+  searchParams: Promise<{ category?: string; location?: string }>;
 }
 
 const VALID_CATEGORIES = new Set<GalleryCategory>([
@@ -25,6 +25,8 @@ const VALID_CATEGORIES = new Set<GalleryCategory>([
   "family",
   "events",
 ]);
+
+const VALID_LOCATIONS = new Set<GalleryLocationFilter>(["ghana", "nigeria"]);
 
 export default async function GalleryPage({ searchParams }: GalleryPageProps) {
   const params = await searchParams;
@@ -38,6 +40,12 @@ export default async function GalleryPage({ searchParams }: GalleryPageProps) {
   const initialCategory: "all" | GalleryCategory =
     normalizedCategory && VALID_CATEGORIES.has(normalizedCategory as GalleryCategory)
       ? (normalizedCategory as GalleryCategory)
+      : "all";
+
+  const rawLocation = params.location?.toLowerCase().trim();
+  const initialLocation: GalleryLocationFilter =
+    rawLocation && VALID_LOCATIONS.has(rawLocation as GalleryLocationFilter)
+      ? (rawLocation as GalleryLocationFilter)
       : "all";
 
   const images = getGalleryImages();
@@ -62,7 +70,11 @@ export default async function GalleryPage({ searchParams }: GalleryPageProps) {
 
       <section className="py-16 sm:py-24 bg-ivory">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
-          <GalleryClient images={images} initialCategory={initialCategory} />
+          <GalleryClient
+            images={images}
+            initialCategory={initialCategory}
+            initialLocation={initialLocation}
+          />
         </div>
       </section>
 

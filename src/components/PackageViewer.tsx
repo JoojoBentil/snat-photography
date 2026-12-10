@@ -76,7 +76,7 @@ export function PackageViewer({ service, packageImages }: PackageViewerProps) {
           {packageImages.map((pkg) => (
             <div
               key={pkg.id}
-              className={`group border border-hairline bg-white shadow-xs overflow-hidden flex flex-col snap-center shrink-0 md:shrink md:w-auto ${
+              className={`group border border-hairline bg-white dark:bg-stone shadow-xs overflow-hidden flex flex-col snap-center shrink-0 md:shrink md:w-auto ${
                 packageImages.length === 1 ? "w-full" : "w-[84%] sm:w-[62%]"
               }`}
             >
@@ -93,7 +93,7 @@ export function PackageViewer({ service, packageImages }: PackageViewerProps) {
                   alt={pkg.alt}
                   className="w-full h-auto max-h-[680px] object-contain mx-auto transition-transform duration-300 group-hover:scale-[1.01]"
                 />
-                <span className="absolute bottom-5 right-5 inline-flex items-center gap-1.5 bg-obsidian/85 text-ivory px-3 py-1.5 text-[11px] uppercase tracking-[0.16em]">
+                <span className="theme-fixed-dark absolute bottom-5 right-5 inline-flex items-center gap-1.5 bg-obsidian/85 text-ivory px-3 py-1.5 text-[11px] uppercase tracking-[0.16em]">
                   <ZoomIn className="w-3.5 h-3.5" aria-hidden="true" />
                   <span>Zoom</span>
                 </span>
@@ -159,7 +159,7 @@ export function PackageViewer({ service, packageImages }: PackageViewerProps) {
           role="dialog"
           aria-modal="true"
           aria-label={`Official package sheet: ${activePackage.label}`}
-          className="fixed inset-0 z-50 bg-obsidian/95 backdrop-blur-sm text-ivory flex flex-col p-4 pb-[max(1rem,env(safe-area-inset-bottom))] sm:p-6 animate-fade-in"
+          className="theme-fixed-dark fixed inset-0 z-50 bg-obsidian/95 backdrop-blur-sm text-ivory flex flex-col p-4 pb-[max(1rem,env(safe-area-inset-bottom))] sm:p-6 animate-fade-in"
         >
           <div className="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-ivory/15">
             <div>

@@ -6,6 +6,7 @@ import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { BrandLogo } from "@/components/BrandLogo";
+import { ThemeToggle } from "@/components/ThemeToggle";
 import { SITE_CONFIG } from "@/config/site";
 import { buildServiceEnquiryUrl } from "@/lib/whatsapp";
 
@@ -48,25 +49,29 @@ export function Navbar() {
       <header
         className={`fixed top-0 inset-x-0 z-40 transition-all duration-300 ${
           useTransparentHeroStyle
-            ? "bg-gradient-to-b from-obsidian/70 via-obsidian/35 to-transparent text-ivory"
+            ? "theme-fixed-dark bg-gradient-to-b from-obsidian/70 via-obsidian/35 to-transparent text-ivory"
             : "bg-ivory/95 backdrop-blur-md text-obsidian border-b border-hairline"
         }`}
       >
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
-          <div className="flex h-16 sm:h-20 items-center justify-between">
+          <div className="flex h-16 sm:h-20 items-center justify-between gap-4">
             <BrandLogo variant={useTransparentHeroStyle ? "light" : "dark"} />
 
-            <nav aria-label="Primary navigation" className="hidden lg:flex items-center gap-8">
+            <nav aria-label="Primary navigation" className="hidden lg:flex items-center gap-4 xl:gap-6 2xl:gap-7">
               {SITE_CONFIG.navigation.map((item) => {
                 const isActive =
-                  item.href === "/" ? pathname === "/" : pathname.startsWith(item.href);
+                  item.href === "/"
+                    ? pathname === "/"
+                    : item.href === "/services"
+                      ? pathname.startsWith("/services") || pathname.startsWith("/rates")
+                      : pathname.startsWith(item.href);
 
                 return (
                   <Link
                     key={item.href}
                     href={item.href}
                     aria-current={isActive ? "page" : undefined}
-                    className={`text-xs uppercase tracking-[0.2em] transition-colors duration-200 editorial-link ${
+                    className={`text-[11px] xl:text-xs uppercase tracking-[0.14em] xl:tracking-[0.18em] whitespace-nowrap transition-colors duration-200 editorial-link ${
                       isActive
                         ? useTransparentHeroStyle
                           ? "text-ivory font-semibold"
@@ -83,6 +88,7 @@ export function Navbar() {
             </nav>
 
             <div className="hidden lg:flex items-center gap-3">
+              <ThemeToggle variant={useTransparentHeroStyle ? "hero" : "default"} />
               <a
                 href={buildServiceEnquiryUrl()}
                 target="_blank"
@@ -108,24 +114,30 @@ export function Navbar() {
               </Link>
             </div>
 
-            <button
-              type="button"
-              onClick={() => setMobileOpen((prev) => !prev)}
-              aria-expanded={mobileOpen}
-              aria-controls="mobile-navigation-drawer"
-              aria-label={mobileOpen ? "Close navigation menu" : "Open navigation menu"}
-              className={`lg:hidden inline-flex items-center justify-center w-11 h-11 border transition-colors cursor-pointer ${
-                useTransparentHeroStyle
-                  ? "border-ivory/35 text-ivory hover:bg-ivory/10"
-                  : "border-hairline text-obsidian hover:bg-stone/70"
-              }`}
-            >
-              {mobileOpen ? (
-                <X className="w-5 h-5" aria-hidden="true" />
-              ) : (
-                <Menu className="w-5 h-5" aria-hidden="true" />
-              )}
-            </button>
+            <div className="lg:hidden flex items-center gap-2">
+              <ThemeToggle
+                variant={useTransparentHeroStyle ? "hero" : "default"}
+                className="w-11 h-11"
+              />
+              <button
+                type="button"
+                onClick={() => setMobileOpen((prev) => !prev)}
+                aria-expanded={mobileOpen}
+                aria-controls="mobile-navigation-drawer"
+                aria-label={mobileOpen ? "Close navigation menu" : "Open navigation menu"}
+                className={`inline-flex items-center justify-center w-11 h-11 border transition-colors cursor-pointer ${
+                  useTransparentHeroStyle
+                    ? "border-ivory/35 text-ivory hover:bg-ivory/10"
+                    : "border-hairline text-obsidian hover:bg-stone/70"
+                }`}
+              >
+                {mobileOpen ? (
+                  <X className="w-5 h-5" aria-hidden="true" />
+                ) : (
+                  <Menu className="w-5 h-5" aria-hidden="true" />
+                )}
+              </button>
+            </div>
           </div>
         </div>
       </header>
@@ -137,12 +149,16 @@ export function Navbar() {
           role="dialog"
           aria-modal="true"
           aria-label="Mobile navigation"
-          className="fixed inset-0 z-30 bg-obsidian text-ivory pt-20 pb-[max(2.5rem,env(safe-area-inset-bottom))] px-6 flex flex-col justify-between overflow-y-auto overscroll-contain lg:hidden animate-fade-in"
+          className="theme-fixed-dark fixed inset-0 z-30 bg-obsidian text-ivory pt-20 pb-[max(2.5rem,env(safe-area-inset-bottom))] px-6 flex flex-col justify-between overflow-y-auto overscroll-contain lg:hidden animate-fade-in"
         >
           <nav aria-label="Mobile navigation links" className="flex flex-col divide-y divide-ivory/10">
             {SITE_CONFIG.navigation.map((item) => {
               const isActive =
-                item.href === "/" ? pathname === "/" : pathname.startsWith(item.href);
+                item.href === "/"
+                  ? pathname === "/"
+                  : item.href === "/services"
+                    ? pathname.startsWith("/services") || pathname.startsWith("/rates")
+                    : pathname.startsWith(item.href);
 
               return (
                 <Link

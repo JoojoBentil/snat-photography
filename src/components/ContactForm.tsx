@@ -56,7 +56,7 @@ export function ContactForm() {
   };
 
   const inputBase =
-    "w-full bg-white border border-hairline px-4 py-3 text-sm text-obsidian placeholder:text-muted/65 focus:outline-none focus:border-obsidian transition-colors";
+    "w-full bg-white dark:bg-stone border border-hairline px-4 py-3 text-sm text-obsidian placeholder:text-muted/65 focus:outline-none focus:border-obsidian transition-colors";
   const errorInput = "border-red-700 focus:border-red-800";
 
   return (

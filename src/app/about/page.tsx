@@ -65,7 +65,7 @@ export default function AboutPage() {
                   </div>
                 </div>
               ) : (
-                <div className="border border-hairline bg-obsidian text-ivory p-8 sm:p-10 space-y-8">
+                <div className="theme-fixed-dark border border-hairline bg-obsidian text-ivory p-8 sm:p-10 space-y-8">
                   <div className="flex items-center justify-between border-b border-ivory/15 pb-6">
                     <span className="text-[11px] uppercase tracking-[0.26em] text-bronze-light">
                       Founder Profile

@@ -3,10 +3,11 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { ChevronLeft, ChevronRight, Expand, MapPin, X } from "lucide-react";
+import { ChevronLeft, ChevronRight, Expand, MapPin, RotateCcw, X } from "lucide-react";
 import type { GalleryCategory, GalleryImage } from "@/types";
 
 type FilterValue = "all" | GalleryCategory;
+export type GalleryLocationFilter = "all" | "ghana" | "nigeria";
 
 const FILTER_OPTIONS: { value: FilterValue; label: string }[] = [
   { value: "all", label: "All Works" },
@@ -17,6 +18,49 @@ const FILTER_OPTIONS: { value: FilterValue; label: string }[] = [
   { value: "family", label: "Family" },
   { value: "events", label: "Events" },
 ];
+
+const LOCATION_OPTIONS: { value: GalleryLocationFilter; label: string }[] = [
+  { value: "all", label: "All Locations" },
+  { value: "ghana", label: "Ghana" },
+  { value: "nigeria", label: "Nigeria" },
+];
+
+const GHANA_LOCATION_TOKENS = [
+  "ghana",
+  "accra",
+  "kumasi",
+  "takoradi",
+  "tema",
+  "cape coast",
+  "tamale",
+  "osu",
+];
+
+const NIGERIA_LOCATION_TOKENS = [
+  "nigeria",
+  "lagos",
+  "abuja",
+  "port harcourt",
+  "ibadan",
+  "kano",
+];
+
+/**
+ * Resolves a gallery image's country purely from its `location` metadata field.
+ * Images with missing or unrecognised locations return `null` and are never
+ * falsely assigned to Ghana or Nigeria.
+ */
+function resolveImageLocationCountry(location?: string): "ghana" | "nigeria" | null {
+  if (!location || !location.trim()) return null;
+  const normalized = location.toLowerCase();
+  if (GHANA_LOCATION_TOKENS.some((token) => normalized.includes(token))) {
+    return "ghana";
+  }
+  if (NIGERIA_LOCATION_TOKENS.some((token) => normalized.includes(token))) {
+    return "nigeria";
+  }
+  return null;
+}
 
 const CATEGORY_LABELS: Record<GalleryCategory, string> = {
   weddings: "Weddings",
@@ -30,17 +74,27 @@ const CATEGORY_LABELS: Record<GalleryCategory, string> = {
 interface GalleryClientProps {
   images: GalleryImage[];
   initialCategory?: FilterValue;
+  initialLocation?: GalleryLocationFilter;
 }
 
-export function GalleryClient({ images, initialCategory = "all" }: GalleryClientProps) {
+export function GalleryClient({
+  images,
+  initialCategory = "all",
+  initialLocation = "all",
+}: GalleryClientProps) {
   const [activeFilter, setActiveFilter] = useState<FilterValue>(initialCategory);
+  const [activeLocation, setActiveLocation] = useState<GalleryLocationFilter>(initialLocation);
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
   const touchStartX = useRef<number | null>(null);
 
   const filteredImages = useMemo(() => {
-    if (activeFilter === "all") return images;
-    return images.filter((img) => img.category === activeFilter);
-  }, [activeFilter, images]);
+    return images.filter((img) => {
+      const matchesCategory = activeFilter === "all" || img.category === activeFilter;
+      const matchesLocation =
+        activeLocation === "all" || resolveImageLocationCountry(img.location) === activeLocation;
+      return matchesCategory && matchesLocation;
+    });
+  }, [activeFilter, activeLocation, images]);
 
   const activeImage =
     lightboxIndex !== null && filteredImages[lightboxIndex]
@@ -91,41 +145,124 @@ export function GalleryClient({ images, initialCategory = "all" }: GalleryClient
     setLightboxIndex(null);
   };
 
+  const handleLocationChange = (nextLocation: GalleryLocationFilter) => {
+    setActiveLocation(nextLocation);
+    setLightboxIndex(null);
+  };
+
+  const handleResetFilters = () => {
+    setActiveFilter("all");
+    setActiveLocation("all");
+    setLightboxIndex(null);
+  };
+
+  const hasActiveFilters = activeFilter !== "all" || activeLocation !== "all";
+
   return (
     <div>
       {/* Filter Controls */}
-      <div
-        role="tablist"
-        aria-label="Gallery category filter"
-        className="grid grid-cols-2 sm:flex sm:flex-wrap items-center justify-center gap-2 sm:gap-3 mb-10 sm:mb-14"
-      >
-        {FILTER_OPTIONS.map((option) => {
-          const isSelected = activeFilter === option.value;
-          const count =
-            option.value === "all"
-              ? images.length
-              : images.filter((item) => item.category === option.value).length;
+      <div className="space-y-5 mb-10 sm:mb-14">
+        {/* Category Filters */}
+        <div
+          role="tablist"
+          aria-label="Gallery category filter"
+          className="grid grid-cols-2 sm:flex sm:flex-wrap items-center justify-center gap-2 sm:gap-3"
+        >
+          {FILTER_OPTIONS.map((option) => {
+            const isSelected = activeFilter === option.value;
+            const count = images.filter((item) => {
+              const matchesLocation =
+                activeLocation === "all" ||
+                resolveImageLocationCountry(item.location) === activeLocation;
+              const matchesCategory = option.value === "all" || item.category === option.value;
+              return matchesLocation && matchesCategory;
+            }).length;
 
-          return (
+            return (
+              <button
+                key={option.value}
+                type="button"
+                role="tab"
+                aria-selected={isSelected}
+                onClick={() => handleFilterChange(option.value)}
+                className={`px-3 sm:px-5 py-3.5 sm:py-2.5 text-[11px] sm:text-xs uppercase tracking-[0.14em] sm:tracking-[0.2em] border transition-all duration-300 cursor-pointer ${
+                  option.value === "all" ? "col-span-2 sm:col-span-1" : ""
+                } ${
+                  isSelected
+                    ? "bg-obsidian text-ivory border-obsidian"
+                    : "bg-transparent text-obsidian/80 border-hairline hover:border-obsidian hover:text-obsidian"
+                }`}
+              >
+                {option.label}
+                <span className="ml-2 opacity-60 tabular-nums">({count})</span>
+              </button>
+            );
+          })}
+        </div>
+
+        {/* Location Filters */}
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-1">
+          <div className="inline-flex items-center gap-1.5 text-[11px] uppercase tracking-[0.24em] text-muted">
+            <MapPin className="w-3.5 h-3.5 text-bronze" aria-hidden="true" />
+            <span>Location</span>
+          </div>
+          <div
+            role="group"
+            aria-label="Gallery location filter"
+            className="inline-flex flex-wrap items-center justify-center border border-hairline bg-stone/35 p-1 gap-1"
+          >
+            {LOCATION_OPTIONS.map((option) => {
+              const isSelected = activeLocation === option.value;
+              const count = images.filter((item) => {
+                const matchesCategory =
+                  activeFilter === "all" || item.category === activeFilter;
+                const matchesLocation =
+                  option.value === "all" ||
+                  resolveImageLocationCountry(item.location) === option.value;
+                return matchesCategory && matchesLocation;
+              }).length;
+
+              return (
+                <button
+                  key={option.value}
+                  type="button"
+                  aria-pressed={isSelected}
+                  onClick={() => handleLocationChange(option.value)}
+                  className={`px-3.5 sm:px-4 py-2 text-[11px] uppercase tracking-[0.18em] transition-all duration-300 cursor-pointer ${
+                    isSelected
+                      ? "bg-obsidian text-ivory"
+                      : "bg-transparent text-obsidian/80 hover:text-obsidian hover:bg-ivory/70"
+                  }`}
+                >
+                  {option.label}
+                  <span className="ml-1.5 opacity-60 tabular-nums">({count})</span>
+                </button>
+              );
+            })}
+          </div>
+        </div>
+
+        {/* Active Results Summary */}
+        <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-xs text-muted">
+          <p aria-live="polite" className="tabular-nums">
+            Showing <span className="text-obsidian font-medium">{filteredImages.length}</span>{" "}
+            {filteredImages.length === 1 ? "photograph" : "photographs"}
+            {activeFilter !== "all" ? ` · ${CATEGORY_LABELS[activeFilter]}` : ""}
+            {activeLocation !== "all"
+              ? ` · ${LOCATION_OPTIONS.find((o) => o.value === activeLocation)?.label}`
+              : ""}
+          </p>
+          {hasActiveFilters && (
             <button
-              key={option.value}
               type="button"
-              role="tab"
-              aria-selected={isSelected}
-              onClick={() => handleFilterChange(option.value)}
-              className={`px-3 sm:px-5 py-3.5 sm:py-2.5 text-[11px] sm:text-xs uppercase tracking-[0.14em] sm:tracking-[0.2em] border transition-all duration-300 cursor-pointer ${
-                option.value === "all" ? "col-span-2 sm:col-span-1" : ""
-              } ${
-                isSelected
-                  ? "bg-obsidian text-ivory border-obsidian"
-                  : "bg-transparent text-obsidian/80 border-hairline hover:border-obsidian hover:text-obsidian"
-              }`}
+              onClick={handleResetFilters}
+              className="inline-flex items-center gap-1.5 text-[11px] uppercase tracking-[0.18em] text-bronze hover:text-obsidian transition-colors cursor-pointer"
             >
-              {option.label}
-              <span className="ml-2 opacity-60 tabular-nums">({count})</span>
+              <RotateCcw className="w-3 h-3" aria-hidden="true" />
+              <span>Reset filters</span>
             </button>
-          );
-        })}
+          )}
+        </div>
       </div>
 
       {/* Editorial Masonry Grid */}
@@ -151,7 +288,7 @@ export function GalleryClient({ images, initialCategory = "all" }: GalleryClient
                     sizes="(max-width: 640px) 50vw, (max-width: 1024px) 50vw, 33vw"
                     className="w-full h-auto object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
                   />
-                  <div className="absolute inset-0 bg-obsidian/0 group-hover:bg-obsidian/25 transition-colors duration-500 flex items-end justify-between p-4 sm:p-5">
+                  <div className="theme-fixed-dark absolute inset-0 bg-obsidian/0 group-hover:bg-obsidian/25 transition-colors duration-500 flex items-end justify-between p-4 sm:p-5">
                     <div className="opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all duration-400 text-ivory">
                       <p className="text-[10px] uppercase tracking-[0.24em] text-ivory/80">
                         {CATEGORY_LABELS[image.category]}
@@ -183,17 +320,25 @@ export function GalleryClient({ images, initialCategory = "all" }: GalleryClient
         </div>
       ) : (
         <div className="border border-hairline bg-stone/40 px-6 py-16 text-center space-y-4">
-          <p className="font-serif text-2xl text-obsidian">
-            Curated photographs for this category are being prepared.
+          <p className="font-serif text-2xl sm:text-3xl text-obsidian">
+            No photographs found for this selection. Try another filter.
           </p>
           <p className="text-sm text-muted max-w-md mx-auto">
-            In the meantime, feel free to explore our full portfolio or reach out via WhatsApp
-            to request private client galleries.
+            Reset your filters to browse the full SNAT Photography portfolio, or reach out to
+            request private client galleries.
           </p>
-          <div className="pt-2">
+          <div className="pt-2 flex flex-wrap items-center justify-center gap-3">
+            <button
+              type="button"
+              onClick={handleResetFilters}
+              className="inline-flex items-center gap-2 bg-obsidian text-ivory px-6 py-3 text-xs uppercase tracking-[0.2em] hover:bg-charcoal transition-colors cursor-pointer"
+            >
+              <RotateCcw className="w-3.5 h-3.5" aria-hidden="true" />
+              <span>Reset Filters</span>
+            </button>
             <Link
               href="/contact"
-              className="inline-block border border-obsidian px-6 py-3 text-xs uppercase tracking-[0.2em] hover:bg-obsidian hover:text-ivory transition-colors"
+              className="inline-block border border-obsidian px-6 py-3 text-xs uppercase tracking-[0.2em] text-obsidian hover:bg-obsidian hover:text-ivory transition-colors"
             >
               Request Private Gallery
             </Link>
@@ -207,7 +352,7 @@ export function GalleryClient({ images, initialCategory = "all" }: GalleryClient
           role="dialog"
           aria-modal="true"
           aria-label={`${activeImage.title} lightbox viewer`}
-          className="fixed inset-0 z-50 bg-obsidian/95 backdrop-blur-sm text-ivory flex flex-col justify-between p-4 pb-[max(1rem,env(safe-area-inset-bottom))] sm:p-6 animate-fade-in touch-pan-y"
+          className="theme-fixed-dark fixed inset-0 z-50 bg-obsidian/95 backdrop-blur-sm text-ivory flex flex-col justify-between p-4 pb-[max(1rem,env(safe-area-inset-bottom))] sm:p-6 animate-fade-in touch-pan-y"
           onTouchStart={(e) => {
             touchStartX.current = e.changedTouches[0]?.clientX ?? null;
           }}

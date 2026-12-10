@@ -74,7 +74,7 @@ export default async function BookingPage({ searchParams }: BookingPageProps) {
                 </div>
               </div>
 
-              <div className="border border-hairline bg-obsidian text-ivory p-7 space-y-5">
+              <div className="theme-fixed-dark border border-hairline bg-obsidian text-ivory p-7 space-y-5">
                 <p className="text-[11px] uppercase tracking-[0.26em] text-bronze-light font-semibold">
                   Direct Assistance
                 </p>

@@ -10,7 +10,7 @@ export function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="bg-obsidian text-ivory border-t border-ivory/10">
+    <footer className="theme-fixed-dark bg-obsidian text-ivory border-t border-ivory/10">
       <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10 py-16 sm:py-20">
         <div className="grid gap-12 lg:grid-cols-12">
           {/* Brand Column */}

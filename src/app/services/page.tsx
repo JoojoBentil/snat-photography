@@ -1,23 +1,46 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowDownRight, CheckCircle2, Globe } from "lucide-react";
-import { PackageViewer } from "@/components/PackageViewer";
+import { ArrowDownRight, ArrowUpRight, CheckCircle2, Globe } from "lucide-react";
+import { EventRateCard } from "@/components/RateCardComponents";
 import { SocialSection } from "@/components/SocialSection";
+import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { SITE_CONFIG } from "@/config/site";
+import {
+  EVENT_CUSTOM_PACKAGE_NOTE,
+  EVENT_INTRO_PARAGRAPHS,
+  EVENT_PACKAGES,
+} from "@/data/rates";
 import { SERVICES } from "@/data/services";
-import { getGalleryImages, getOfficialPackageImages } from "@/lib/media";
+import { getGalleryImages } from "@/lib/media";
+import { buildServiceEnquiryUrl } from "@/lib/whatsapp";
 
 export const metadata: Metadata = {
-  title: "Services & Packages",
+  title: "Rate Card",
   description:
-    "Explore SNAT Photography services and official package sheets for Wedding Photography, Portrait Photography, and Event Photography in Accra, Ghana and internationally.",
+    "Explore SNAT Photography services and official rate cards for Wedding Photography, Portrait Photography, and Event Photography in Accra, Ghana and internationally.",
 };
 
 export const dynamic = "force-dynamic";
 
 export default function ServicesPage() {
-  const officialPackages = getOfficialPackageImages();
+  const rateMetaByService = {
+    weddings: {
+      summary: "Official Wedding & Film Rate Card",
+      ctaLabel: "Open Wedding Rate Card",
+      href: "/rates/weddings",
+    },
+    portraits: {
+      summary: "Official Portrait Rate Card",
+      ctaLabel: "Open Portrait Rate Card",
+      href: "/rates/portraits",
+    },
+    events: {
+      summary: "Event Rates from GH₵1,000 / Hour",
+      ctaLabel: "Open Event Rate Card",
+      href: "/rates/events",
+    },
+  } as const;
 
   return (
     <>
@@ -26,22 +49,69 @@ export default function ServicesPage() {
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10 space-y-8">
           <div className="max-w-3xl space-y-5 animate-fade-in">
             <p className="text-[11px] uppercase tracking-[0.28em] text-bronze font-medium">
-              Services &amp; Official Packages
+              Rate Card
             </p>
             <h1 className="font-serif text-4xl sm:text-6xl lg:text-7xl text-obsidian leading-[1.04]">
               Photography Crafted Around Your Story.
             </h1>
             <p className="text-sm sm:text-lg text-muted leading-relaxed">
-              Browse our three core photography disciplines below. Official package details
-              and pricing are presented directly through SNAT Photography&apos;s uploaded
-              package sheets—click any package image to zoom in and review every detail.
+              Browse our three core photography disciplines below, or view our interactive
+              official rate cards for Portrait Photography, Wedding Photography, Photography
+              &amp; Video Combos, Wedding Films, Full Video Coverage, and Extras.
             </p>
+            <div className="flex flex-wrap gap-3 pt-2">
+              <Link
+                href="/rates/portraits"
+                className="inline-flex items-center gap-2 bg-obsidian text-ivory px-6 py-3.5 text-xs uppercase tracking-[0.2em] font-medium hover:bg-charcoal transition-colors"
+              >
+                <span>Portrait Rates</span>
+                <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
+              </Link>
+              <Link
+                href="/rates/weddings"
+                className="inline-flex items-center gap-2 border border-obsidian text-obsidian px-6 py-3.5 text-xs uppercase tracking-[0.2em] font-medium hover:bg-obsidian hover:text-ivory transition-colors"
+              >
+                <span>Wedding &amp; Film Rates</span>
+                <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
+              </Link>
+              <Link
+                href="/rates/events"
+                className="inline-flex items-center gap-2 border border-obsidian text-obsidian px-6 py-3.5 text-xs uppercase tracking-[0.2em] font-medium hover:bg-obsidian hover:text-ivory transition-colors"
+              >
+                <span>Event Rates</span>
+                <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
+              </Link>
+              <Link
+                href="/rates/weddings#photo-video-combo"
+                className="inline-flex items-center gap-1.5 border border-hairline bg-ivory text-obsidian/85 px-4 py-3.5 text-[11px] uppercase tracking-[0.18em] hover:border-obsidian hover:text-obsidian transition-colors"
+              >
+                <span>Photo &amp; Video</span>
+              </Link>
+              <Link
+                href="/rates/weddings#wedding-films"
+                className="inline-flex items-center gap-1.5 border border-hairline bg-ivory text-obsidian/85 px-4 py-3.5 text-[11px] uppercase tracking-[0.18em] hover:border-obsidian hover:text-obsidian transition-colors"
+              >
+                <span>Wedding Films</span>
+              </Link>
+              <Link
+                href="/rates/weddings#full-video-coverage"
+                className="inline-flex items-center gap-1.5 border border-hairline bg-ivory text-obsidian/85 px-4 py-3.5 text-[11px] uppercase tracking-[0.18em] hover:border-obsidian hover:text-obsidian transition-colors"
+              >
+                <span>Full Video</span>
+              </Link>
+              <Link
+                href="/rates/weddings#wedding-extras"
+                className="inline-flex items-center gap-1.5 border border-hairline bg-ivory text-obsidian/85 px-4 py-3.5 text-[11px] uppercase tracking-[0.18em] hover:border-obsidian hover:text-obsidian transition-colors"
+              >
+                <span>Extras</span>
+              </Link>
+            </div>
           </div>
 
           {/* Quick Jump & Comparison Overview */}
           <div className="grid gap-4 md:grid-cols-3 pt-2">
             {SERVICES.map((service, index) => {
-              const sheetCount = officialPackages[service.id].length;
+              const rateMeta = rateMetaByService[service.id];
               return (
                 <a
                   key={service.id}
@@ -62,11 +132,7 @@ export default function ServicesPage() {
                     <p className="text-xs text-muted leading-relaxed">{service.subtitle}</p>
                   </div>
                   <div className="pt-3 border-t border-hairline flex items-center justify-between text-[11px] uppercase tracking-[0.16em]">
-                    <span className="text-obsidian/80">
-                      {sheetCount > 0
-                        ? `${sheetCount} Official Sheet${sheetCount > 1 ? "s" : ""}`
-                        : "Official Sheet via WhatsApp"}
-                    </span>
+                    <span className="text-obsidian/80">{rateMeta.summary}</span>
                     <span className="text-bronze group-hover:underline">View Section</span>
                   </div>
                 </a>
@@ -79,8 +145,12 @@ export default function ServicesPage() {
       {/* Dedicated Service Sections */}
       <div className="divide-y divide-hairline bg-ivory">
         {SERVICES.map((service, idx) => {
-          const categoryPhotos = getGalleryImages(service.id);
-          const packageSheets = officialPackages[service.id];
+          const allCategoryPhotos = getGalleryImages(service.id);
+          const categoryPhotos =
+            allCategoryPhotos.length >= 6
+              ? allCategoryPhotos.slice(3, 6)
+              : allCategoryPhotos.slice(0, 3);
+          const rateMeta = rateMetaByService[service.id];
 
           return (
             <section
@@ -162,8 +232,90 @@ export default function ServicesPage() {
                   </div>
                 )}
 
-                {/* Official Package Image Viewer + Actions */}
-                <PackageViewer service={service} packageImages={packageSheets} />
+                {/* Official Interactive Rate Card & Enquiry Actions */}
+                {service.id === "events" ? (
+                  <div className="space-y-8">
+                    <div className="border border-hairline bg-stone/35 p-6 sm:p-8 space-y-4">
+                      <p className="text-[11px] uppercase tracking-[0.24em] text-bronze font-medium">
+                        Official Rate Card · Event Photography
+                      </p>
+                      <h3 className="font-serif text-2xl sm:text-4xl text-obsidian">
+                        Event Photography Rates
+                      </h3>
+                      <div className="space-y-3 text-sm sm:text-base text-muted leading-relaxed max-w-3xl">
+                        {EVENT_INTRO_PARAGRAPHS.map((paragraph) => (
+                          <p key={paragraph}>{paragraph}</p>
+                        ))}
+                      </div>
+                    </div>
+
+                    <div className="grid gap-6 md:grid-cols-3">
+                      {EVENT_PACKAGES.map((pkg) => (
+                        <EventRateCard key={pkg.id} pkg={pkg} />
+                      ))}
+                    </div>
+
+                    <div className="border border-bronze/45 bg-stone/40 p-6 sm:p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+                      <p className="text-sm sm:text-base text-obsidian/90 leading-relaxed max-w-2xl">
+                        {EVENT_CUSTOM_PACKAGE_NOTE}
+                      </p>
+                      <div className="flex flex-col sm:flex-row sm:flex-wrap gap-3 shrink-0">
+                        <Link
+                          href={rateMeta.href}
+                          className="inline-flex items-center justify-center gap-2 bg-obsidian text-ivory px-6 py-3.5 text-xs uppercase tracking-[0.2em] font-medium hover:bg-charcoal transition-colors"
+                        >
+                          <span>{rateMeta.ctaLabel}</span>
+                          <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+                        </Link>
+                        <a
+                          href={buildServiceEnquiryUrl("Custom Event Photography Package")}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center justify-center gap-2 border border-obsidian text-obsidian px-6 py-3.5 text-xs uppercase tracking-[0.2em] font-medium hover:bg-obsidian hover:text-ivory transition-colors"
+                        >
+                          <WhatsAppIcon className="w-4 h-4" aria-hidden="true" />
+                          <span>WhatsApp Enquiry</span>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                ) : (
+                  <div className="border border-bronze/45 bg-stone/40 p-6 sm:p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+                    <div className="space-y-1.5">
+                      <p className="text-[11px] uppercase tracking-[0.24em] text-bronze font-medium">
+                        Official Interactive Rate Card
+                      </p>
+                      <h3 className="font-serif text-2xl sm:text-3xl text-obsidian">
+                        {service.id === "weddings"
+                          ? "View Full Wedding Photography, Film & Video Rates"
+                          : "View Full Portrait Photography Rates & Extras"}
+                      </h3>
+                      <p className="text-sm text-muted max-w-2xl">
+                        {service.id === "weddings"
+                          ? "Compare Traditional & White Wedding, Kings, Ohemaa, Queens, Royals, Photo & Video Combos, Wedding Films, Full Video Coverage, and Wedding Extras."
+                          : "Compare Studio & On-Location Single, Couples, and Family portrait packages (starting from GH₵1,500) plus Portrait Extras."}
+                      </p>
+                    </div>
+                    <div className="flex flex-col sm:flex-row sm:flex-wrap gap-3 shrink-0">
+                      <Link
+                        href={rateMeta.href}
+                        className="inline-flex items-center justify-center gap-2 bg-obsidian text-ivory px-6 py-3.5 text-xs uppercase tracking-[0.2em] font-medium hover:bg-charcoal transition-colors"
+                      >
+                        <span>{rateMeta.ctaLabel}</span>
+                        <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+                      </Link>
+                      <a
+                        href={buildServiceEnquiryUrl(service.title)}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center justify-center gap-2 border border-obsidian text-obsidian px-6 py-3.5 text-xs uppercase tracking-[0.2em] font-medium hover:bg-obsidian hover:text-ivory transition-colors"
+                      >
+                        <WhatsAppIcon className="w-4 h-4" aria-hidden="true" />
+                        <span>WhatsApp Enquiry</span>
+                      </a>
+                    </div>
+                  </div>
+                )}
               </div>
             </section>
           );

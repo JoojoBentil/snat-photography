@@ -100,7 +100,7 @@ export function SocialLinks({ variant = "dark", showHandles = true }: SocialLink
   const baseClasses =
     variant === "light"
       ? "border-ivory/20 text-ivory/85 hover:border-bronze-light hover:text-ivory"
-      : "border-hairline text-obsidian/85 hover:border-bronze hover:text-obsidian bg-white/60";
+      : "border-hairline text-obsidian/85 hover:border-bronze hover:text-obsidian bg-white/60 dark:bg-stone/60";
 
   const handleCopyHandle = async (social: SocialPlatformConfig) => {
     try {

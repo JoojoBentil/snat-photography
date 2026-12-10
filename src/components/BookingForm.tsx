@@ -96,7 +96,7 @@ export function BookingForm({ initialService = "" }: BookingFormProps) {
   };
 
   const inputBase =
-    "w-full bg-white border border-hairline px-4 py-3 text-sm text-obsidian placeholder:text-muted/65 focus:outline-none focus:border-obsidian transition-colors";
+    "w-full bg-white dark:bg-stone border border-hairline px-4 py-3 text-sm text-obsidian placeholder:text-muted/65 focus:outline-none focus:border-obsidian transition-colors";
 
   const errorInput = "border-red-700 focus:border-red-800";
 
@@ -135,7 +135,7 @@ export function BookingForm({ initialService = "" }: BookingFormProps) {
             <button
               type="button"
               onClick={handleCopySummary}
-              className="inline-flex items-center gap-2 border border-obsidian/30 bg-white px-4 py-2.5 text-xs uppercase tracking-[0.18em] text-obsidian hover:border-obsidian transition-colors cursor-pointer"
+              className="inline-flex items-center gap-2 border border-obsidian/30 bg-white dark:bg-stone px-4 py-2.5 text-xs uppercase tracking-[0.18em] text-obsidian hover:border-obsidian transition-colors cursor-pointer"
             >
               {copied ? (
                 <>

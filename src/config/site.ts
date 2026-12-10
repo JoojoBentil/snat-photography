@@ -20,10 +20,11 @@ export const SITE_CONFIG = {
   navigation: [
     { label: "Home", href: "/" },
     { label: "About Us", href: "/about" },
-    { label: "Services & Packages", href: "/services" },
+    { label: "Rate Card", href: "/services" },
     { label: "Gallery", href: "/gallery" },
     { label: "Booking", href: "/booking" },
     { label: "Contact", href: "/contact" },
+    { label: "FAQ", href: "/faq" },
   ],
   /**
    * Configurable social profile URLs for @snatstudios.
@@ -57,8 +58,10 @@ export const SITE_CONFIG = {
     {
       id: "youtube",
       name: "YouTube",
-      handle: "@snatstudios",
-      url: process.env.NEXT_PUBLIC_YOUTUBE_URL ?? "",
+      handle: "@SNAT_PHOTOGRAPHY",
+      url:
+        process.env.NEXT_PUBLIC_YOUTUBE_URL ||
+        "https://www.youtube.com/@SNAT_PHOTOGRAPHY",
     },
   ] satisfies SocialPlatformConfig[],
 } as const;

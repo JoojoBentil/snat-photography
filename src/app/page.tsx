@@ -6,7 +6,7 @@ import { SocialSection } from "@/components/SocialSection";
 import { SITE_CONFIG } from "@/config/site";
 import { SERVICES } from "@/data/services";
 import { TESTIMONIALS } from "@/data/testimonials";
-import { getGalleryImages, getOfficialPackageImages } from "@/lib/media";
+import { getGalleryImages } from "@/lib/media";
 import { buildServiceEnquiryUrl } from "@/lib/whatsapp";
 
 export const dynamic = "force-dynamic";
@@ -15,7 +15,6 @@ export default function HomePage() {
   const weddings = getGalleryImages("weddings");
   const portraits = getGalleryImages("portraits");
   const events = getGalleryImages("events");
-  const officialPackages = getOfficialPackageImages();
 
   const heroImage =
     weddings.find((item) => item.aspectRatio === "landscape") ??
@@ -33,7 +32,7 @@ export default function HomePage() {
   return (
     <>
       {/* 1. Cinematic Hero */}
-      <section className="relative min-h-[88svh] sm:min-h-[92vh] flex items-end bg-obsidian text-ivory overflow-hidden">
+      <section className="theme-fixed-dark relative min-h-[88svh] sm:min-h-[92vh] flex items-end bg-obsidian text-ivory overflow-hidden">
         {heroImage && (
           <Image
             src={heroImage.src}
@@ -329,12 +328,12 @@ export default function HomePage() {
       </section>
 
       {/* 6. Featured Photography Packages */}
-      <section className="py-20 sm:py-28 bg-obsidian text-ivory">
+      <section className="theme-fixed-dark py-20 sm:py-28 bg-obsidian text-ivory dark:border-y dark:border-ivory/10">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10 space-y-12">
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 border-b border-ivory/15 pb-8">
             <div className="space-y-3 max-w-2xl">
               <p className="text-[11px] uppercase tracking-[0.28em] text-bronze-light font-medium">
-                Services &amp; Official Packages
+                Rate Card
               </p>
               <h2 className="font-serif text-3xl sm:text-5xl text-ivory">
                 Tailored Coverage Across Three Disciplines
@@ -351,8 +350,18 @@ export default function HomePage() {
 
           <div className="grid gap-8 md:grid-cols-3">
             {SERVICES.map((service) => {
-              const sheetCount = officialPackages[service.id].length;
-              const previewSheet = officialPackages[service.id][0];
+              const rateCardHref =
+                service.id === "weddings"
+                  ? "/rates/weddings"
+                  : service.id === "portraits"
+                    ? "/rates/portraits"
+                    : "/rates/events";
+              const rateNote =
+                service.id === "weddings"
+                  ? "Official wedding photography, combo, film & video rate card."
+                  : service.id === "portraits"
+                    ? "Studio, on-location, couples & family portrait rates from GH₵1,500."
+                    : "Hourly event photography rates starting from GH₵1,000 per hour.";
 
               return (
                 <article
@@ -367,33 +376,17 @@ export default function HomePage() {
                     <p className="text-sm text-ivory/75 leading-relaxed">
                       {service.introduction}
                     </p>
-
-                    {previewSheet ? (
-                      <div className="border border-ivory/15 bg-obsidian/60 p-2">
-                        {/* eslint-disable-next-line @next/next/no-img-element */}
-                        <img
-                          src={previewSheet.src}
-                          alt={previewSheet.alt}
-                          className="w-full h-48 object-contain"
-                        />
-                        <p className="text-[11px] text-ivory/65 text-center pt-2">
-                          {sheetCount} official package sheet{sheetCount > 1 ? "s" : ""} available
-                        </p>
-                      </div>
-                    ) : (
-                      <p className="text-xs text-ivory/60 border-t border-ivory/10 pt-4">
-                        Official rate cards are displayed on our Services &amp; Packages
-                        page and available directly on WhatsApp.
-                      </p>
-                    )}
+                    <p className="text-xs text-ivory/65 border-t border-ivory/10 pt-4">
+                      {rateNote}
+                    </p>
                   </div>
 
                   <div className="flex flex-col gap-2.5 pt-2">
                     <Link
-                      href={`/services#${service.slug}`}
+                      href={rateCardHref}
                       className="text-center border border-ivory/35 text-ivory py-3 px-4 text-xs uppercase tracking-[0.18em] hover:bg-ivory hover:text-obsidian transition-colors"
                     >
-                      Explore Packages
+                      View Official Rates
                     </Link>
                     <Link
                       href={`/booking?service=${encodeURIComponent(service.bookingServiceValue)}`}

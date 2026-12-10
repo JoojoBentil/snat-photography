@@ -24,6 +24,27 @@ export function buildWhatsAppUrl(
   return `https://wa.me/${target}?text=${encodeURIComponent(message)}`;
 }
 
+export const FLOATING_WHATSAPP_MESSAGE =
+  "Hello SNAT Photography, I visited your website and would like to make an enquiry about your photography services.";
+
+/**
+ * Builds the pre-filled WhatsApp URL for the floating contact button.
+ */
+export function buildFloatingWhatsAppUrl(): string {
+  return buildWhatsAppUrl(FLOATING_WHATSAPP_MESSAGE);
+}
+
+/**
+ * Builds a package-specific WhatsApp enquiry URL matching the official rate-card message format.
+ */
+export function buildPackageEnquiryUrl(
+  packageName: string,
+  photographyCategory: string
+): string {
+  const message = `Hello SNAT Photography, I am interested in the ${packageName} under ${photographyCategory}. Please provide more information about availability and booking.`;
+  return buildWhatsAppUrl(message);
+}
+
 /**
  * Formats a general or service-specific WhatsApp enquiry message.
  */
