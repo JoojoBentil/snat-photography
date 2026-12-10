@@ -302,13 +302,15 @@ export default function HomePage() {
                 href="/gallery?category=events"
                 className="group overflow-hidden border border-hairline bg-stone/30 flex flex-col"
               >
-                <div className="aspect-[3/2] relative overflow-hidden">
+                <div className="aspect-[4/3] relative overflow-hidden">
                   <Image
                     src={item.src}
                     alt={item.alt}
                     fill
                     sizes="(max-width: 768px) 100vw, 50vw"
-                    className="object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+                    className={`object-cover transition-transform duration-700 group-hover:scale-[1.03] ${
+                      item.aspectRatio === "portrait" ? "object-[50%_15%]" : "object-center"
+                    }`}
                   />
                 </div>
                 <div className="p-5 flex items-center justify-between bg-ivory border-t border-hairline">
