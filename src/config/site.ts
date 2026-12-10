@@ -34,10 +34,10 @@ export const SITE_CONFIG = {
     {
       id: "instagram",
       name: "Instagram",
-      handle: "@snatstudios",
+      handle: "@snat_phootography",
       url:
         process.env.NEXT_PUBLIC_INSTAGRAM_URL ||
-        "https://www.instagram.com/snat_studios/?hl=en",
+        "https://www.instagram.com/snat_phootography?dmpr=ZnE0eWlyNDMwZzQ1&utm_source=qr",
     },
     {
       id: "facebook",
