@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { CalendarClock, Images, Sparkles } from "lucide-react";
 import { EventRateCard, RateCardNavigation } from "@/components/RateCardComponents";
@@ -8,6 +9,7 @@ import {
   EVENT_CUSTOM_PACKAGE_NOTE,
   EVENT_INTRO_PARAGRAPHS,
   EVENT_PACKAGES,
+  EVENT_SHOWCASE_IMAGE,
 } from "@/data/rates";
 import { buildServiceEnquiryUrl } from "@/lib/whatsapp";
 
@@ -23,17 +25,35 @@ export default function EventRatesPage() {
       {/* Page Header */}
       <section className="pt-32 pb-14 sm:pt-40 sm:pb-16 border-b border-hairline bg-stone/35">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
-          <div className="max-w-3xl space-y-5 animate-fade-in">
-            <p className="text-[11px] uppercase tracking-[0.28em] text-bronze font-medium">
-              Official Rate Card · Events
-            </p>
-            <h1 className="font-serif text-4xl sm:text-6xl lg:text-7xl text-obsidian leading-[1.04]">
-              Event Photography Rates
-            </h1>
-            <div className="space-y-3.5 text-sm sm:text-base text-muted leading-relaxed pt-1">
-              {EVENT_INTRO_PARAGRAPHS.map((paragraph) => (
-                <p key={paragraph}>{paragraph}</p>
-              ))}
+          <div className="grid gap-10 lg:grid-cols-12 lg:items-end animate-fade-in">
+            <div className="lg:col-span-7 space-y-5">
+              <p className="text-[11px] uppercase tracking-[0.28em] text-bronze font-medium">
+                Official Rate Card · Events
+              </p>
+              <h1 className="font-serif text-4xl sm:text-6xl lg:text-7xl text-obsidian leading-[1.04]">
+                Event Photography Rates
+              </h1>
+              <div className="space-y-3.5 text-sm sm:text-base text-muted leading-relaxed pt-1">
+                {EVENT_INTRO_PARAGRAPHS.map((paragraph) => (
+                  <p key={paragraph}>{paragraph}</p>
+                ))}
+              </div>
+            </div>
+
+            <div className="lg:col-span-5">
+              <div className="aspect-[16/10] relative overflow-hidden border border-hairline bg-stone">
+                <Image
+                  src={EVENT_SHOWCASE_IMAGE.src}
+                  alt={EVENT_SHOWCASE_IMAGE.alt}
+                  fill
+                  priority
+                  sizes="(max-width: 1024px) 100vw, 42vw"
+                  style={{
+                    objectPosition: EVENT_SHOWCASE_IMAGE.objectPosition,
+                  }}
+                  className="object-cover"
+                />
+              </div>
             </div>
           </div>
 

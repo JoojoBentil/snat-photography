@@ -386,40 +386,57 @@ export function EventRateCard({ pkg }: EventRateCardProps) {
   const bookingUrl = `/booking?service=${encodeURIComponent(pkg.bookingServiceValue)}`;
 
   return (
-    <article className="border border-hairline bg-ivory p-6 sm:p-8 flex flex-col justify-between gap-7 hover:border-bronze/60 transition-colors">
-      <div className="space-y-5">
-        <div className="space-y-3 border-b border-hairline pb-5">
-          <p className="text-[10px] uppercase tracking-[0.24em] text-bronze font-medium">
-            {pkg.categoryLabel}
-          </p>
-          <h3 className="font-serif text-2xl sm:text-3xl text-obsidian leading-tight">
-            {pkg.name}
-          </h3>
-          <p className="font-serif text-2xl sm:text-3xl text-obsidian font-semibold tabular-nums">
-            {pkg.price}
-          </p>
+    <article className="border border-hairline bg-ivory overflow-hidden flex flex-col justify-between hover:border-bronze/60 transition-colors">
+      <div>
+        {pkg.image && (
+          <div className="aspect-[16/10] relative overflow-hidden bg-stone">
+            <Image
+              src={pkg.image.src}
+              alt={pkg.image.alt}
+              fill
+              sizes="(max-width: 768px) 100vw, 33vw"
+              style={{
+                objectPosition: pkg.image.objectPosition ?? "50% 25%",
+              }}
+              className="object-cover"
+            />
+          </div>
+        )}
+
+        <div className="p-6 sm:p-8 space-y-5">
+          <div className="space-y-3 border-b border-hairline pb-5">
+            <p className="text-[10px] uppercase tracking-[0.24em] text-bronze font-medium">
+              {pkg.categoryLabel}
+            </p>
+            <h3 className="font-serif text-2xl sm:text-3xl text-obsidian leading-tight">
+              {pkg.name}
+            </h3>
+            <p className="font-serif text-2xl sm:text-3xl text-obsidian font-semibold tabular-nums">
+              {pkg.price}
+            </p>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-2 text-xs">
+            <span className="inline-flex items-center gap-1.5 border border-hairline bg-stone/40 px-3 py-1.5 text-obsidian/85">
+              <Users className="w-3.5 h-3.5 text-bronze shrink-0" aria-hidden="true" />
+              <span>{pkg.guestCapacity}</span>
+            </span>
+          </div>
+
+          <p className="text-sm text-muted leading-relaxed">{pkg.description}</p>
+
+          <ul className="space-y-2.5 text-sm text-obsidian/85">
+            {pkg.inclusions.map((item) => (
+              <li key={item} className="flex items-start gap-2.5 leading-relaxed">
+                <Check className="w-4 h-4 text-bronze shrink-0 mt-0.5" aria-hidden="true" />
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
         </div>
-
-        <div className="flex flex-wrap items-center gap-2 text-xs">
-          <span className="inline-flex items-center gap-1.5 border border-hairline bg-stone/40 px-3 py-1.5 text-obsidian/85">
-            <Users className="w-3.5 h-3.5 text-bronze shrink-0" aria-hidden="true" />
-            <span>{pkg.guestCapacity}</span>
-          </span>
-        </div>
-
-        <p className="text-sm text-muted leading-relaxed">{pkg.description}</p>
-
-        <ul className="space-y-2.5 text-sm text-obsidian/85">
-          {pkg.inclusions.map((item) => (
-            <li key={item} className="flex items-start gap-2.5 leading-relaxed">
-              <Check className="w-4 h-4 text-bronze shrink-0 mt-0.5" aria-hidden="true" />
-              <span>{item}</span>
-            </li>
-          ))}
-        </ul>
       </div>
 
-      <div className="pt-5 border-t border-hairline flex flex-col gap-2.5">
+      <div className="px-6 sm:px-8 pb-6 sm:pb-8 pt-5 border-t border-hairline flex flex-col gap-2.5">
         <a
           href={whatsappUrl}
           target="_blank"

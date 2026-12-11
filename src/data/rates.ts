@@ -813,9 +813,20 @@ export interface EventRatePackage {
   guestCapacity: string;
   description: string;
   inclusions: string[];
+  image?: {
+    src: string;
+    alt: string;
+    objectPosition?: string;
+  };
   categoryLabel: string;
   bookingServiceValue: string;
 }
+
+export const EVENT_SHOWCASE_IMAGE = {
+  src: "/images/events/IMG_2990.webp",
+  alt: "Business leaders onstage during a corporate summit panel discussion captured by SNAT Photography",
+  objectPosition: "50% 55%",
+};
 
 export const EVENT_INTRO_PARAGRAPHS: string[] = [
   "If you’re planning an elegant milestone, a birthday party, corporate event, and want those fun moments documented — this session is perfect for you.",
@@ -831,6 +842,11 @@ export const EVENT_PACKAGES: EventRatePackage[] = [
     guestCapacity: "40 guests or less",
     description:
       "For events such as intimate dinners, baby showers, bachelorettes, baby christenings, etc.",
+    image: {
+      src: "/images/events/IMG_2993.webp",
+      alt: "Expectant parents celebrating joyfully with fireworks at an intimate baby shower and gender reveal",
+      objectPosition: "50% 35%",
+    },
     inclusions: [
       "Ideal for 40 guests or less.",
       "Online Gallery.",
@@ -846,6 +862,11 @@ export const EVENT_PACKAGES: EventRatePackage[] = [
     guestCapacity: "50–150 guests",
     description:
       "For events such as intimate parties, baby christenings, office events, celebrations, etc.",
+    image: {
+      src: "/images/events/IMG_2983.webp",
+      alt: "Parents in white attire smiling tenderly over their baby girl at a christening celebration",
+      objectPosition: "50% 22%",
+    },
     inclusions: [
       "Ideal for 50–150 guests.",
       "Online Gallery.",
@@ -861,6 +882,11 @@ export const EVENT_PACKAGES: EventRatePackage[] = [
     guestCapacity: "150–400+ guests",
     description:
       "For events such as large parties, corporate events, celebrations, etc.",
+    image: {
+      src: "/images/events/IMG_2989.webp",
+      alt: "Panelists speaking together onstage during a large corporate conference main stage session",
+      objectPosition: "50% 35%",
+    },
     inclusions: [
       "Ideal for 150–400 guests+.",
       "Online Gallery.",
