@@ -87,7 +87,12 @@ export function Footer() {
           <p>
             &copy; {currentYear} {SITE_CONFIG.brandName}. All rights reserved.
           </p>
-          <p>Created by JBen IT Consultant</p>
+          <a
+            href="mailto:bentilowususamuel@gmail.com"
+            className="hover:text-ivory transition-colors"
+          >
+            Created by JBen IT Consultant
+          </a>
           <p>{SITE_CONFIG.displayDomain}</p>
         </div>
       </div>
