@@ -87,6 +87,7 @@ export function Footer() {
           <p>
             &copy; {currentYear} {SITE_CONFIG.brandName}. All rights reserved.
           </p>
+          <p>Created by JBen IT Consultant</p>
           <p>{SITE_CONFIG.displayDomain}</p>
         </div>
       </div>
